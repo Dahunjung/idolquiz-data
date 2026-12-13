@@ -1,0 +1,179 @@
+[
+  {
+    "id": "bts_g01",
+    "category": "데뷔",
+    "text": "방탄소년단이 데뷔한 해는?",
+    "options": [
+      "2011년",
+      "2012년",
+      "2013년",
+      "2014년"
+    ],
+    "answer": "2013년"
+  },
+  {
+    "id": "bts_g02",
+    "category": "그룹",
+    "text": "방탄소년단의 소속사는?",
+    "options": [
+      "빅히트 뮤직",
+      "빌리프랩",
+      "SM",
+      "안테나"
+    ],
+    "answer": "빅히트 뮤직"
+  },
+  {
+    "id": "bts_g03",
+    "category": "그룹",
+    "text": "방탄소년단의 팬덤 이름은?",
+    "options": [
+      "ARMY",
+      "ONCE",
+      "ReVeluv",
+      "버니즈 (Bunnies)"
+    ],
+    "answer": "ARMY"
+  },
+  {
+    "id": "bts_g04",
+    "category": "노래",
+    "text": "방탄소년단의 데뷔곡은?",
+    "options": [
+      "No More Dream",
+      "쩔어",
+      "Butter",
+      "IDOL"
+    ],
+    "answer": "No More Dream"
+  },
+  {
+    "id": "bts_g05",
+    "category": "노래",
+    "text": "다음 중 방탄소년단의 노래는?",
+    "options": [
+      "Dynamite",
+      "Bloom Bloom",
+      "Impossible",
+      "Polaroid Love"
+    ],
+    "answer": "Dynamite"
+  },
+  {
+    "id": "bts_g06",
+    "category": "노래",
+    "text": "다음 중 방탄소년단의 노래가 아닌 것은?",
+    "options": [
+      "Butter",
+      "작은 것들을 위한 시",
+      "No More Dream",
+      "What You Want"
+    ],
+    "answer": "What You Want"
+  },
+  {
+    "id": "bts_g07",
+    "category": "노래",
+    "text": "다음 중 방탄소년단의 노래는?",
+    "options": [
+      "Butter",
+      "One and Only",
+      "WAY 4 LUV",
+      "Bloom Bloom"
+    ],
+    "answer": "Butter"
+  },
+  {
+    "id": "bts_t01",
+    "category": "멤버",
+    "text": "방탄소년단의 리더는 누구일까요?",
+    "options": [
+      "RM",
+      "진",
+      "슈가",
+      "지민"
+    ],
+    "answer": "RM"
+  },
+  {
+    "id": "bts_t02",
+    "category": "멤버",
+    "text": "방탄소년단은 모두 몇 명일까요?",
+    "options": [
+      "5명",
+      "6명",
+      "7명",
+      "9명"
+    ],
+    "answer": "7명",
+    "explanation": "RM, 진, 슈가, 제이홉, 지민, 뷔, 정국 7명이에요."
+  },
+  {
+    "id": "bts_t03",
+    "category": "멤버",
+    "text": "방탄소년단의 막내는 누구일까요?",
+    "options": [
+      "정국",
+      "뷔",
+      "지민",
+      "제이홉"
+    ],
+    "answer": "정국"
+  },
+  {
+    "id": "bts_t04",
+    "category": "기록",
+    "text": "방탄소년단이 미국 빌보드 '핫 100' 1위를 처음 차지한 곡은?",
+    "options": [
+      "Dynamite",
+      "Butter",
+      "DNA",
+      "IDOL"
+    ],
+    "answer": "Dynamite",
+    "explanation": "2020년 'Dynamite'로 한국 가수 최초 핫 100 1위를 했어요."
+  },
+  {
+    "id": "bts_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "No More Dream",
+      "IDOL",
+      "Dynamite",
+      "Butter"
+    ],
+    "answer": "No More Dream",
+    "audio": "audio/bts_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "bts_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Dynamite",
+      "No More Dream",
+      "봄날",
+      "작은 것들을 위한 시"
+    ],
+    "answer": "Dynamite",
+    "audio": "audio/bts_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "bts_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "No More Dream",
+      "IDOL",
+      "FAKE LOVE",
+      "Dynamite"
+    ],
+    "answer": "No More Dream",
+    "image": "images/bts_mv1.jpg"
+  }
+]

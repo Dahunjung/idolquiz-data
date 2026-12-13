@@ -1,0 +1,154 @@
+[
+  {
+    "id": "idle_g01",
+    "category": "데뷔",
+    "text": "아이들이 데뷔한 해는?",
+    "options": [
+      "2016년",
+      "2017년",
+      "2018년",
+      "2019년"
+    ],
+    "answer": "2018년"
+  },
+  {
+    "id": "idle_g02",
+    "category": "그룹",
+    "text": "아이들의 소속사는?",
+    "options": [
+      "큐브",
+      "YG",
+      "플레디스",
+      "빅히트 뮤직"
+    ],
+    "answer": "큐브"
+  },
+  {
+    "id": "idle_g03",
+    "category": "그룹",
+    "text": "아이들의 팬덤 이름은?",
+    "options": [
+      "Neverland",
+      "MY",
+      "ONCE",
+      "리마인"
+    ],
+    "answer": "Neverland"
+  },
+  {
+    "id": "idle_g04",
+    "category": "노래",
+    "text": "아이들의 데뷔곡은?",
+    "options": [
+      "LATATA",
+      "Senorita",
+      "퀸카 (Queencard)",
+      "TOMBOY"
+    ],
+    "answer": "LATATA"
+  },
+  {
+    "id": "idle_g05",
+    "category": "노래",
+    "text": "다음 중 아이들의 노래는?",
+    "options": [
+      "퀸카 (Queencard)",
+      "Psycho",
+      "Shut Down",
+      "Supernova"
+    ],
+    "answer": "퀸카 (Queencard)"
+  },
+  {
+    "id": "idle_g06",
+    "category": "노래",
+    "text": "다음 중 아이들의 노래가 아닌 것은?",
+    "options": [
+      "Senorita",
+      "퀸카 (Queencard)",
+      "Nxde",
+      "The Feels"
+    ],
+    "answer": "The Feels"
+  },
+  {
+    "id": "idle_g07",
+    "category": "노래",
+    "text": "다음 중 아이들의 노래는?",
+    "options": [
+      "TOMBOY",
+      "Shhh",
+      "Pink Venom",
+      "I AM"
+    ],
+    "answer": "TOMBOY"
+  },
+  {
+    "id": "idle_t01",
+    "category": "멤버",
+    "text": "아이들의 리더는 누구일까요?",
+    "options": [
+      "소연",
+      "미연",
+      "민니",
+      "우기"
+    ],
+    "answer": "소연"
+  },
+  {
+    "id": "idle_t02",
+    "category": "그룹",
+    "text": "2025년 아이들이 그룹명에서 뺀 부분은?",
+    "options": [
+      "(G)",
+      "-",
+      "I",
+      "LE"
+    ],
+    "answer": "(G)",
+    "explanation": "(G)I-DLE에서 i-dle로 이름을 바꿨어요."
+  },
+  {
+    "id": "idle_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "LATATA",
+      "한(一)",
+      "Senorita",
+      "LION"
+    ],
+    "answer": "LATATA",
+    "audio": "audio/idle_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "idle_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "퀸카 (Queencard)",
+      "한(一)",
+      "LATATA",
+      "Nxde"
+    ],
+    "answer": "퀸카 (Queencard)",
+    "audio": "audio/idle_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "idle_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "LATATA",
+      "한(一)",
+      "Nxde",
+      "Senorita"
+    ],
+    "answer": "LATATA",
+    "image": "images/idle_mv1.jpg"
+  }
+]

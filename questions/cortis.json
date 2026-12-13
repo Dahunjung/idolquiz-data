@@ -1,0 +1,78 @@
+[
+  {
+    "id": "cortis_g01",
+    "category": "데뷔",
+    "text": "코르티스가 데뷔한 해는?",
+    "options": [
+      "2023년",
+      "2024년",
+      "2025년",
+      "2026년"
+    ],
+    "answer": "2025년"
+  },
+  {
+    "id": "cortis_g02",
+    "category": "그룹",
+    "text": "코르티스의 소속사는?",
+    "options": [
+      "빅히트 뮤직",
+      "JYP",
+      "원헌드레드",
+      "큐브"
+    ],
+    "answer": "빅히트 뮤직"
+  },
+  {
+    "id": "cortis_g04",
+    "category": "노래",
+    "text": "코르티스의 데뷔곡은?",
+    "options": [
+      "What You Want",
+      "Bloom Bloom",
+      "영웅 (英雄; Kick It)",
+      "마지막 축제"
+    ],
+    "answer": "What You Want"
+  },
+  {
+    "id": "cortis_t01",
+    "category": "멤버",
+    "text": "코르티스는 모두 몇 명일까요?",
+    "options": [
+      "4명",
+      "5명",
+      "6명",
+      "7명"
+    ],
+    "answer": "5명"
+  },
+  {
+    "id": "cortis_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "What You Want",
+      "0X1=LOVESONG",
+      "Chk Chk Boom",
+      "오늘만 I LOVE YOU"
+    ],
+    "answer": "What You Want",
+    "audio": "audio/cortis_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "cortis_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "What You Want",
+      "In Bloom",
+      "기다릴게",
+      "영웅 (英雄; Kick It)"
+    ],
+    "answer": "What You Want",
+    "image": "images/cortis_mv1.jpg"
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "nmixx_g01",
+    "category": "데뷔",
+    "text": "엔믹스가 데뷔한 해는?",
+    "options": [
+      "2020년",
+      "2021년",
+      "2022년",
+      "2023년"
+    ],
+    "answer": "2022년"
+  },
+  {
+    "id": "nmixx_g02",
+    "category": "그룹",
+    "text": "엔믹스의 소속사는?",
+    "options": [
+      "JYP",
+      "어도어",
+      "빌리프랩",
+      "빅히트 뮤직"
+    ],
+    "answer": "JYP"
+  },
+  {
+    "id": "nmixx_g03",
+    "category": "그룹",
+    "text": "엔믹스의 팬덤 이름은?",
+    "options": [
+      "NSWER",
+      "BRIIZE",
+      "ONCE",
+      "STAY"
+    ],
+    "answer": "NSWER"
+  },
+  {
+    "id": "nmixx_g04",
+    "category": "노래",
+    "text": "엔믹스의 데뷔곡은?",
+    "options": [
+      "O.O",
+      "Know About Me",
+      "Love Me Like This",
+      "Party O'Clock"
+    ],
+    "answer": "O.O"
+  },
+  {
+    "id": "nmixx_g05",
+    "category": "노래",
+    "text": "다음 중 엔믹스의 노래는?",
+    "options": [
+      "DICE",
+      "Sticky",
+      "Ditto",
+      "Supernova"
+    ],
+    "answer": "DICE"
+  },
+  {
+    "id": "nmixx_g06",
+    "category": "노래",
+    "text": "다음 중 엔믹스의 노래가 아닌 것은?",
+    "options": [
+      "DASH",
+      "Party O'Clock",
+      "O.O",
+      "Glow Up"
+    ],
+    "answer": "Glow Up"
+  },
+  {
+    "id": "nmixx_g07",
+    "category": "노래",
+    "text": "다음 중 엔믹스의 노래는?",
+    "options": [
+      "Love Me Like This",
+      "휘파람",
+      "The Chase",
+      "After LIKE"
+    ],
+    "answer": "Love Me Like This"
+  },
+  {
+    "id": "nmixx_t01",
+    "category": "그룹",
+    "text": "엔믹스가 내세운 자신들만의 음악 장르 이름은?",
+    "options": [
+      "MIXX POP",
+      "NEW POP",
+      "JYP POP",
+      "FUSION POP"
+    ],
+    "answer": "MIXX POP"
+  },
+  {
+    "id": "nmixx_t02",
+    "category": "멤버",
+    "text": "엔믹스의 리더는 누구일까요?",
+    "options": [
+      "해원",
+      "릴리",
+      "설윤",
+      "지우"
+    ],
+    "answer": "해원"
+  },
+  {
+    "id": "nmixx_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "O.O",
+      "Know About Me",
+      "Love Me Like This",
+      "DICE"
+    ],
+    "answer": "O.O",
+    "audio": "audio/nmixx_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "nmixx_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "DICE",
+      "Party O'Clock",
+      "O.O",
+      "Know About Me"
+    ],
+    "answer": "DICE",
+    "audio": "audio/nmixx_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "nmixx_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "O.O",
+      "Know About Me",
+      "DICE",
+      "Party O'Clock"
+    ],
+    "answer": "O.O",
+    "image": "images/nmixx_mv1.jpg"
+  }
+]

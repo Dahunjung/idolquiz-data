@@ -1,0 +1,130 @@
+[
+  {
+    "id": "kissoflife_g01",
+    "category": "데뷔",
+    "text": "키스오브라이프가 데뷔한 해는?",
+    "options": [
+      "2021년",
+      "2022년",
+      "2023년",
+      "2024년"
+    ],
+    "answer": "2023년"
+  },
+  {
+    "id": "kissoflife_g02",
+    "category": "그룹",
+    "text": "키스오브라이프의 소속사는?",
+    "options": [
+      "S2엔터테인먼트",
+      "빅히트 뮤직",
+      "RBW",
+      "VLAST"
+    ],
+    "answer": "S2엔터테인먼트"
+  },
+  {
+    "id": "kissoflife_g03",
+    "category": "그룹",
+    "text": "키스오브라이프의 팬덤 이름은?",
+    "options": [
+      "KISSY",
+      "ZEROSE",
+      "BRIIZE",
+      "ONCE"
+    ],
+    "answer": "KISSY"
+  },
+  {
+    "id": "kissoflife_g04",
+    "category": "노래",
+    "text": "키스오브라이프의 데뷔곡은?",
+    "options": [
+      "Shhh",
+      "Sticky",
+      "Get Loud",
+      "Midas Touch"
+    ],
+    "answer": "Shhh"
+  },
+  {
+    "id": "kissoflife_g05",
+    "category": "노래",
+    "text": "다음 중 키스오브라이프의 노래는?",
+    "options": [
+      "Midas Touch",
+      "EASY",
+      "Pretty Girl",
+      "Busy Boy"
+    ],
+    "answer": "Midas Touch"
+  },
+  {
+    "id": "kissoflife_g06",
+    "category": "노래",
+    "text": "다음 중 키스오브라이프의 노래가 아닌 것은?",
+    "options": [
+      "Midas Touch",
+      "Get Loud",
+      "Shhh",
+      "UhUh"
+    ],
+    "answer": "UhUh"
+  },
+  {
+    "id": "kissoflife_t01",
+    "category": "멤버",
+    "text": "키스오브라이프는 모두 몇 명일까요?",
+    "options": [
+      "3명",
+      "4명",
+      "5명",
+      "6명"
+    ],
+    "answer": "4명",
+    "explanation": "쥴리, 나띠, 벨, 하늘 4명이에요."
+  },
+  {
+    "id": "kissoflife_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Shhh",
+      "Midas Touch",
+      "Get Loud",
+      "Sticky"
+    ],
+    "answer": "Shhh",
+    "audio": "audio/kissoflife_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "kissoflife_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Midas Touch",
+      "Get Loud",
+      "Shhh",
+      "Sticky"
+    ],
+    "answer": "Midas Touch",
+    "audio": "audio/kissoflife_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "kissoflife_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Shhh",
+      "Midas Touch",
+      "Get Loud",
+      "Sticky"
+    ],
+    "answer": "Shhh",
+    "image": "images/kissoflife_mv1.jpg"
+  }
+]

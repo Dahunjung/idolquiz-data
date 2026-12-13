@@ -1,0 +1,142 @@
+[
+  {
+    "id": "riize_g01",
+    "category": "데뷔",
+    "text": "라이즈가 데뷔한 해는?",
+    "options": [
+      "2021년",
+      "2022년",
+      "2023년",
+      "2024년"
+    ],
+    "answer": "2023년"
+  },
+  {
+    "id": "riize_g02",
+    "category": "그룹",
+    "text": "라이즈의 소속사는?",
+    "options": [
+      "SM",
+      "큐브",
+      "안테나",
+      "FNC"
+    ],
+    "answer": "SM"
+  },
+  {
+    "id": "riize_g03",
+    "category": "그룹",
+    "text": "라이즈의 팬덤 이름은?",
+    "options": [
+      "BRIIZE",
+      "DIVE",
+      "FEARNOT",
+      "GLLIT"
+    ],
+    "answer": "BRIIZE"
+  },
+  {
+    "id": "riize_g04",
+    "category": "노래",
+    "text": "라이즈의 데뷔곡은?",
+    "options": [
+      "Get A Guitar",
+      "Impossible",
+      "Boom Boom Bass",
+      "Talk Saxy"
+    ],
+    "answer": "Get A Guitar"
+  },
+  {
+    "id": "riize_g05",
+    "category": "노래",
+    "text": "다음 중 라이즈의 노래는?",
+    "options": [
+      "Talk Saxy",
+      "아낀다",
+      "MELTING POINT",
+      "Chewing Gum"
+    ],
+    "answer": "Talk Saxy"
+  },
+  {
+    "id": "riize_g06",
+    "category": "노래",
+    "text": "다음 중 라이즈의 노래가 아닌 것은?",
+    "options": [
+      "Impossible",
+      "Talk Saxy",
+      "Love 119",
+      "봄날"
+    ],
+    "answer": "봄날"
+  },
+  {
+    "id": "riize_g07",
+    "category": "노래",
+    "text": "다음 중 라이즈의 노래는?",
+    "options": [
+      "Boom Boom Bass",
+      "What You Want",
+      "THE STEALER",
+      "0X1=LOVESONG"
+    ],
+    "answer": "Boom Boom Bass"
+  },
+  {
+    "id": "riize_t01",
+    "category": "그룹",
+    "text": "RIIZE라는 그룹명에 담긴 두 단어는?",
+    "options": [
+      "Rise + Realize",
+      "Rise + Size",
+      "Rich + Ize",
+      "Ride + Rise"
+    ],
+    "answer": "Rise + Realize",
+    "explanation": "함께 성장하고(Rise) 꿈을 실현한다(Realize)는 뜻이에요."
+  },
+  {
+    "id": "riize_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Get A Guitar",
+      "Talk Saxy",
+      "Love 119",
+      "Impossible"
+    ],
+    "answer": "Get A Guitar",
+    "audio": "audio/riize_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "riize_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Talk Saxy",
+      "Siren",
+      "Boom Boom Bass",
+      "Get A Guitar"
+    ],
+    "answer": "Talk Saxy",
+    "audio": "audio/riize_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "riize_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Get A Guitar",
+      "Love 119",
+      "Siren",
+      "Talk Saxy"
+    ],
+    "answer": "Get A Guitar",
+    "image": "images/riize_mv1.jpg"
+  }
+]

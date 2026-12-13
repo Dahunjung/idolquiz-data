@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tws_g01",
+    "category": "데뷔",
+    "text": "투어스가 데뷔한 해는?",
+    "options": [
+      "2022년",
+      "2023년",
+      "2024년",
+      "2025년"
+    ],
+    "answer": "2024년"
+  },
+  {
+    "id": "tws_g02",
+    "category": "그룹",
+    "text": "투어스의 소속사는?",
+    "options": [
+      "플레디스",
+      "울림",
+      "KOZ엔터테인먼트",
+      "JYP"
+    ],
+    "answer": "플레디스"
+  },
+  {
+    "id": "tws_g03",
+    "category": "그룹",
+    "text": "투어스의 팬덤 이름은?",
+    "options": [
+      "42 (사이)",
+      "MOA",
+      "KISSY",
+      "ATINY"
+    ],
+    "answer": "42 (사이)"
+  },
+  {
+    "id": "tws_g04",
+    "category": "노래",
+    "text": "투어스의 데뷔곡은?",
+    "options": [
+      "첫 만남은 계획대로 되지 않아",
+      "Sugar Rush Ride",
+      "HOT",
+      "MANIAC"
+    ],
+    "answer": "첫 만남은 계획대로 되지 않아"
+  },
+  {
+    "id": "tws_g05",
+    "category": "노래",
+    "text": "다음 중 투어스의 노래는?",
+    "options": [
+      "내가 S면 넌 나의 N이 되어줘",
+      "GOOD SO BAD",
+      "DNA",
+      "Dash"
+    ],
+    "answer": "내가 S면 넌 나의 N이 되어줘"
+  },
+  {
+    "id": "tws_t01",
+    "category": "그룹",
+    "text": "TWS(투어스)의 정식 이름은?",
+    "options": [
+      "TWENTY FOUR SEVEN WITH US",
+      "TOGETHER WITH STARS",
+      "TWO WAYS SHINE",
+      "TEAM WITH SEVENTEEN"
+    ],
+    "answer": "TWENTY FOUR SEVEN WITH US"
+  },
+  {
+    "id": "tws_t02",
+    "category": "그룹",
+    "text": "투어스와 같은 소속사(플레디스)의 선배 그룹은?",
+    "options": [
+      "세븐틴",
+      "엔하이픈",
+      "에이티즈",
+      "더보이즈"
+    ],
+    "answer": "세븐틴"
+  },
+  {
+    "id": "tws_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "첫 만남은 계획대로 되지 않아",
+      "마지막 축제",
+      "내가 S면 넌 나의 N이 되어줘",
+      "HOT"
+    ],
+    "answer": "첫 만남은 계획대로 되지 않아",
+    "audio": "audio/tws_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "tws_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "첫 만남은 계획대로 되지 않아",
+      "아주 NICE",
+      "박수",
+      "No More Dream"
+    ],
+    "answer": "첫 만남은 계획대로 되지 않아",
+    "image": "images/tws_mv1.jpg"
+  }
+]

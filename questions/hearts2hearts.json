@@ -1,0 +1,78 @@
+[
+  {
+    "id": "hearts2hearts_g01",
+    "category": "데뷔",
+    "text": "하츠투하츠가 데뷔한 해는?",
+    "options": [
+      "2023년",
+      "2024년",
+      "2025년",
+      "2026년"
+    ],
+    "answer": "2025년"
+  },
+  {
+    "id": "hearts2hearts_g02",
+    "category": "그룹",
+    "text": "하츠투하츠의 소속사는?",
+    "options": [
+      "SM",
+      "빅히트 뮤직",
+      "웨이크원",
+      "원헌드레드"
+    ],
+    "answer": "SM"
+  },
+  {
+    "id": "hearts2hearts_g04",
+    "category": "노래",
+    "text": "하츠투하츠의 데뷔곡은?",
+    "options": [
+      "The Chase",
+      "HOT",
+      "Shut Down",
+      "한(一)"
+    ],
+    "answer": "The Chase"
+  },
+  {
+    "id": "hearts2hearts_t01",
+    "category": "멤버",
+    "text": "하츠투하츠는 모두 몇 명일까요?",
+    "options": [
+      "6명",
+      "7명",
+      "8명",
+      "9명"
+    ],
+    "answer": "8명"
+  },
+  {
+    "id": "hearts2hearts_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "The Chase",
+      "Know About Me",
+      "Heart Drop",
+      "Feel My Rhythm"
+    ],
+    "answer": "The Chase",
+    "audio": "audio/hearts2hearts_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "hearts2hearts_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "The Chase",
+      "Glow Up",
+      "FANCY",
+      "EASY"
+    ],
+    "answer": "The Chase",
+    "image": "images/hearts2hearts_mv1.jpg"
+  }
+]

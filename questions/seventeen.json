@@ -1,0 +1,167 @@
+[
+  {
+    "id": "seventeen_g01",
+    "category": "데뷔",
+    "text": "세븐틴이 데뷔한 해는?",
+    "options": [
+      "2013년",
+      "2014년",
+      "2015년",
+      "2016년"
+    ],
+    "answer": "2015년"
+  },
+  {
+    "id": "seventeen_g02",
+    "category": "그룹",
+    "text": "세븐틴의 소속사는?",
+    "options": [
+      "플레디스",
+      "JYP",
+      "원헌드레드",
+      "스타쉽"
+    ],
+    "answer": "플레디스"
+  },
+  {
+    "id": "seventeen_g03",
+    "category": "그룹",
+    "text": "세븐틴의 팬덤 이름은?",
+    "options": [
+      "CARAT",
+      "42 (사이)",
+      "ENGENE",
+      "Neverland"
+    ],
+    "answer": "CARAT"
+  },
+  {
+    "id": "seventeen_g04",
+    "category": "노래",
+    "text": "세븐틴의 데뷔곡은?",
+    "options": [
+      "아낀다",
+      "MAESTRO",
+      "박수",
+      "아주 NICE"
+    ],
+    "answer": "아낀다"
+  },
+  {
+    "id": "seventeen_g05",
+    "category": "노래",
+    "text": "다음 중 세븐틴의 노래는?",
+    "options": [
+      "아주 NICE",
+      "GOOD SO BAD",
+      "락 (樂)",
+      "뭣 같아"
+    ],
+    "answer": "아주 NICE"
+  },
+  {
+    "id": "seventeen_g06",
+    "category": "노래",
+    "text": "다음 중 세븐틴의 노래가 아닌 것은?",
+    "options": [
+      "MAESTRO",
+      "손오공",
+      "박수",
+      "No More Dream"
+    ],
+    "answer": "No More Dream"
+  },
+  {
+    "id": "seventeen_g07",
+    "category": "노래",
+    "text": "다음 중 세븐틴의 노래는?",
+    "options": [
+      "손오공",
+      "One and Only",
+      "THE STEALER",
+      "WONDERLAND"
+    ],
+    "answer": "손오공"
+  },
+  {
+    "id": "seventeen_t01",
+    "category": "멤버",
+    "text": "세븐틴은 모두 몇 명일까요?",
+    "options": [
+      "9명",
+      "11명",
+      "13명",
+      "17명"
+    ],
+    "answer": "13명",
+    "explanation": "13명 + 3유닛 + 1팀 = 17(세븐틴)이라는 뜻이에요."
+  },
+  {
+    "id": "seventeen_t02",
+    "category": "그룹",
+    "text": "세븐틴의 3개 유닛이 아닌 것은?",
+    "options": [
+      "힙합팀",
+      "보컬팀",
+      "퍼포먼스팀",
+      "댄스팀"
+    ],
+    "answer": "댄스팀",
+    "explanation": "힙합팀·보컬팀·퍼포먼스팀으로 나뉘어요."
+  },
+  {
+    "id": "seventeen_t03",
+    "category": "멤버",
+    "text": "세븐틴의 리더는 누구일까요?",
+    "options": [
+      "에스쿱스",
+      "우지",
+      "호시",
+      "정한"
+    ],
+    "answer": "에스쿱스"
+  },
+  {
+    "id": "seventeen_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "아낀다",
+      "박수",
+      "음악의 신",
+      "HOT"
+    ],
+    "answer": "아낀다",
+    "audio": "audio/seventeen_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "seventeen_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "아주 NICE",
+      "박수",
+      "울고 싶지 않아",
+      "MAESTRO"
+    ],
+    "answer": "아주 NICE",
+    "audio": "audio/seventeen_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "seventeen_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "아낀다",
+      "음악의 신",
+      "HOT",
+      "MAESTRO"
+    ],
+    "answer": "아낀다",
+    "image": "images/seventeen_mv1.jpg"
+  }
+]

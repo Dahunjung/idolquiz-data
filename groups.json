@@ -1,0 +1,300 @@
+[
+  {
+    "id": "bts",
+    "name": "BTS",
+    "koName": "방탄소년단",
+    "type": "boy",
+    "agency": "빅히트 뮤직",
+    "debutYear": 2013,
+    "fandom": "ARMY",
+    "color": "#7B4FD0"
+  },
+  {
+    "id": "seventeen",
+    "name": "SEVENTEEN",
+    "koName": "세븐틴",
+    "type": "boy",
+    "agency": "플레디스",
+    "debutYear": 2015,
+    "fandom": "CARAT",
+    "color": "#E89AB0"
+  },
+  {
+    "id": "straykids",
+    "name": "Stray Kids",
+    "koName": "스트레이 키즈",
+    "type": "boy",
+    "agency": "JYP",
+    "debutYear": 2018,
+    "fandom": "STAY",
+    "color": "#E2231A"
+  },
+  {
+    "id": "enhypen",
+    "name": "ENHYPEN",
+    "koName": "엔하이픈",
+    "type": "boy",
+    "agency": "빌리프랩",
+    "debutYear": 2020,
+    "fandom": "ENGENE",
+    "color": "#B91C1C"
+  },
+  {
+    "id": "txt",
+    "name": "TOMORROW X TOGETHER",
+    "koName": "투모로우바이투게더",
+    "type": "boy",
+    "agency": "빅히트 뮤직",
+    "debutYear": 2019,
+    "fandom": "MOA",
+    "color": "#5DADE2"
+  },
+  {
+    "id": "ateez",
+    "name": "ATEEZ",
+    "koName": "에이티즈",
+    "type": "boy",
+    "agency": "KQ엔터테인먼트",
+    "debutYear": 2018,
+    "fandom": "ATINY",
+    "color": "#F39C12"
+  },
+  {
+    "id": "nct127",
+    "name": "NCT 127",
+    "koName": "엔시티 127",
+    "type": "boy",
+    "agency": "SM",
+    "debutYear": 2016,
+    "fandom": "NCTzen",
+    "color": "#22C55E"
+  },
+  {
+    "id": "nctdream",
+    "name": "NCT DREAM",
+    "koName": "엔시티 드림",
+    "type": "boy",
+    "agency": "SM",
+    "debutYear": 2016,
+    "fandom": "NCTzen",
+    "color": "#84CC16"
+  },
+  {
+    "id": "riize",
+    "name": "RIIZE",
+    "koName": "라이즈",
+    "type": "boy",
+    "agency": "SM",
+    "debutYear": 2023,
+    "fandom": "BRIIZE",
+    "color": "#FF7A00"
+  },
+  {
+    "id": "zb1",
+    "name": "ZEROBASEONE",
+    "koName": "제로베이스원",
+    "type": "boy",
+    "agency": "웨이크원",
+    "debutYear": 2023,
+    "fandom": "ZEROSE",
+    "color": "#3B82F6"
+  },
+  {
+    "id": "boynextdoor",
+    "name": "BOYNEXTDOOR",
+    "koName": "보이넥스트도어",
+    "type": "boy",
+    "agency": "KOZ엔터테인먼트",
+    "debutYear": 2023,
+    "fandom": "ONEDOOR",
+    "color": "#16A34A"
+  },
+  {
+    "id": "tws",
+    "name": "TWS",
+    "koName": "투어스",
+    "type": "boy",
+    "agency": "플레디스",
+    "debutYear": 2024,
+    "fandom": "42 (사이)",
+    "color": "#38BDF8"
+  },
+  {
+    "id": "cortis",
+    "name": "CORTIS",
+    "koName": "코르티스",
+    "type": "boy",
+    "agency": "빅히트 뮤직",
+    "debutYear": 2025,
+    "color": "#1F2937"
+  },
+  {
+    "id": "plave",
+    "name": "PLAVE",
+    "koName": "플레이브",
+    "type": "boy",
+    "agency": "VLAST",
+    "debutYear": 2023,
+    "fandom": "PLLI (플리)",
+    "color": "#6366F1"
+  },
+  {
+    "id": "theboyz",
+    "name": "THE BOYZ",
+    "koName": "더보이즈",
+    "type": "boy",
+    "agency": "원헌드레드",
+    "debutYear": 2017,
+    "fandom": "THE B",
+    "color": "#EF4444"
+  },
+  {
+    "id": "blackpink",
+    "name": "BLACKPINK",
+    "koName": "블랙핑크",
+    "type": "girl",
+    "agency": "YG",
+    "debutYear": 2016,
+    "fandom": "BLINK",
+    "color": "#F472B6"
+  },
+  {
+    "id": "twice",
+    "name": "TWICE",
+    "koName": "트와이스",
+    "type": "girl",
+    "agency": "JYP",
+    "debutYear": 2015,
+    "fandom": "ONCE",
+    "color": "#FF5FA2"
+  },
+  {
+    "id": "aespa",
+    "name": "aespa",
+    "koName": "에스파",
+    "type": "girl",
+    "agency": "SM",
+    "debutYear": 2020,
+    "fandom": "MY",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": "ive",
+    "name": "IVE",
+    "koName": "아이브",
+    "type": "girl",
+    "agency": "스타쉽",
+    "debutYear": 2021,
+    "fandom": "DIVE",
+    "color": "#E11D48"
+  },
+  {
+    "id": "lesserafim",
+    "name": "LE SSERAFIM",
+    "koName": "르세라핌",
+    "type": "girl",
+    "agency": "쏘스뮤직",
+    "debutYear": 2022,
+    "fandom": "FEARNOT",
+    "color": "#0EA5E9"
+  },
+  {
+    "id": "newjeans",
+    "name": "NewJeans",
+    "koName": "뉴진스",
+    "type": "girl",
+    "agency": "어도어",
+    "debutYear": 2022,
+    "fandom": "버니즈 (Bunnies)",
+    "color": "#2563EB"
+  },
+  {
+    "id": "idle",
+    "name": "i-dle",
+    "koName": "아이들",
+    "type": "girl",
+    "agency": "큐브",
+    "debutYear": 2018,
+    "fandom": "Neverland",
+    "color": "#DC2626"
+  },
+  {
+    "id": "itzy",
+    "name": "ITZY",
+    "koName": "있지",
+    "type": "girl",
+    "agency": "JYP",
+    "debutYear": 2019,
+    "fandom": "MIDZY",
+    "color": "#F43F5E"
+  },
+  {
+    "id": "nmixx",
+    "name": "NMIXX",
+    "koName": "엔믹스",
+    "type": "girl",
+    "agency": "JYP",
+    "debutYear": 2022,
+    "fandom": "NSWER",
+    "color": "#14B8A6"
+  },
+  {
+    "id": "babymonster",
+    "name": "BABYMONSTER",
+    "koName": "베이비몬스터",
+    "type": "girl",
+    "agency": "YG",
+    "debutYear": 2023,
+    "fandom": "MONSTIEZ",
+    "color": "#DB2777"
+  },
+  {
+    "id": "illit",
+    "name": "ILLIT",
+    "koName": "아일릿",
+    "type": "girl",
+    "agency": "빌리프랩",
+    "debutYear": 2024,
+    "fandom": "GLLIT",
+    "color": "#F9A8D4"
+  },
+  {
+    "id": "kissoflife",
+    "name": "KISS OF LIFE",
+    "koName": "키스오브라이프",
+    "type": "girl",
+    "agency": "S2엔터테인먼트",
+    "debutYear": 2023,
+    "fandom": "KISSY",
+    "color": "#EF4444"
+  },
+  {
+    "id": "hearts2hearts",
+    "name": "Hearts2Hearts",
+    "koName": "하츠투하츠",
+    "type": "girl",
+    "agency": "SM",
+    "debutYear": 2025,
+    "color": "#F472B6"
+  },
+  {
+    "id": "rescene",
+    "name": "RESCENE",
+    "koName": "리센느",
+    "type": "girl",
+    "agency": "더뮤즈엔터테인먼트",
+    "debutYear": 2024,
+    "fandom": "리마인",
+    "color": "#FF8FA3"
+  },
+  {
+    "id": "redvelvet",
+    "name": "Red Velvet",
+    "koName": "레드벨벳",
+    "type": "girl",
+    "agency": "SM",
+    "debutYear": 2014,
+    "fandom": "ReVeluv",
+    "color": "#DC2626"
+  }
+]

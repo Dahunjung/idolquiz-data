@@ -1,0 +1,153 @@
+[
+  {
+    "id": "enhypen_g01",
+    "category": "데뷔",
+    "text": "엔하이픈이 데뷔한 해는?",
+    "options": [
+      "2018년",
+      "2019년",
+      "2020년",
+      "2021년"
+    ],
+    "answer": "2020년"
+  },
+  {
+    "id": "enhypen_g02",
+    "category": "그룹",
+    "text": "엔하이픈의 소속사는?",
+    "options": [
+      "빌리프랩",
+      "큐브",
+      "웨이크원",
+      "스타쉽"
+    ],
+    "answer": "빌리프랩"
+  },
+  {
+    "id": "enhypen_g03",
+    "category": "그룹",
+    "text": "엔하이픈의 팬덤 이름은?",
+    "options": [
+      "ENGENE",
+      "MY",
+      "ZEROSE",
+      "FEARNOT"
+    ],
+    "answer": "ENGENE"
+  },
+  {
+    "id": "enhypen_g04",
+    "category": "노래",
+    "text": "엔하이픈의 데뷔곡은?",
+    "options": [
+      "Given-Taken",
+      "XO (Only If You Say Yes)",
+      "Bite Me",
+      "Drunk-Dazed"
+    ],
+    "answer": "Given-Taken"
+  },
+  {
+    "id": "enhypen_g05",
+    "category": "노래",
+    "text": "다음 중 엔하이픈의 노래는?",
+    "options": [
+      "Drunk-Dazed",
+      "Candy",
+      "울고 싶지 않아",
+      "GOOD SO BAD"
+    ],
+    "answer": "Drunk-Dazed"
+  },
+  {
+    "id": "enhypen_g06",
+    "category": "노래",
+    "text": "다음 중 엔하이픈의 노래가 아닌 것은?",
+    "options": [
+      "XO (Only If You Say Yes)",
+      "Future Perfect",
+      "Sweet Venom",
+      "Sticker"
+    ],
+    "answer": "Sticker"
+  },
+  {
+    "id": "enhypen_g07",
+    "category": "노래",
+    "text": "다음 중 엔하이픈의 노래는?",
+    "options": [
+      "Polaroid Love",
+      "Siren",
+      "Chasing That Feeling",
+      "We Go Up"
+    ],
+    "answer": "Polaroid Love"
+  },
+  {
+    "id": "enhypen_t01",
+    "category": "데뷔",
+    "text": "엔하이픈을 탄생시킨 서바이벌 프로그램은?",
+    "options": [
+      "I-LAND",
+      "보이즈 플래닛",
+      "프로듀스 101",
+      "SIXTEEN"
+    ],
+    "answer": "I-LAND"
+  },
+  {
+    "id": "enhypen_t02",
+    "category": "멤버",
+    "text": "엔하이픈의 리더는 누구일까요?",
+    "options": [
+      "정원",
+      "희승",
+      "제이",
+      "성훈"
+    ],
+    "answer": "정원"
+  },
+  {
+    "id": "enhypen_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Given-Taken",
+      "Polaroid Love",
+      "Bite Me",
+      "Sweet Venom"
+    ],
+    "answer": "Given-Taken",
+    "audio": "audio/enhypen_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "enhypen_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Drunk-Dazed",
+      "Polaroid Love",
+      "XO (Only If You Say Yes)",
+      "Given-Taken"
+    ],
+    "answer": "Drunk-Dazed",
+    "audio": "audio/enhypen_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "enhypen_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Given-Taken",
+      "Sweet Venom",
+      "Future Perfect",
+      "Polaroid Love"
+    ],
+    "answer": "Given-Taken",
+    "image": "images/enhypen_mv1.jpg"
+  }
+]

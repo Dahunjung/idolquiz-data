@@ -1,0 +1,177 @@
+[
+  {
+    "id": "twice_g01",
+    "category": "데뷔",
+    "text": "트와이스가 데뷔한 해는?",
+    "options": [
+      "2013년",
+      "2014년",
+      "2015년",
+      "2016년"
+    ],
+    "answer": "2015년"
+  },
+  {
+    "id": "twice_g02",
+    "category": "그룹",
+    "text": "트와이스의 소속사는?",
+    "options": [
+      "JYP",
+      "어도어",
+      "KQ엔터테인먼트",
+      "원헌드레드"
+    ],
+    "answer": "JYP"
+  },
+  {
+    "id": "twice_g03",
+    "category": "그룹",
+    "text": "트와이스의 팬덤 이름은?",
+    "options": [
+      "ONCE",
+      "ReVeluv",
+      "DIVE",
+      "ATINY"
+    ],
+    "answer": "ONCE"
+  },
+  {
+    "id": "twice_g04",
+    "category": "노래",
+    "text": "트와이스의 데뷔곡은?",
+    "options": [
+      "OOH-AHH하게",
+      "CHEER UP",
+      "Feel Special",
+      "What is Love?"
+    ],
+    "answer": "OOH-AHH하게"
+  },
+  {
+    "id": "twice_g05",
+    "category": "노래",
+    "text": "다음 중 트와이스의 노래는?",
+    "options": [
+      "CHEER UP",
+      "Whiplash",
+      "피카부",
+      "Pretty Girl"
+    ],
+    "answer": "CHEER UP"
+  },
+  {
+    "id": "twice_g06",
+    "category": "노래",
+    "text": "다음 중 트와이스의 노래가 아닌 것은?",
+    "options": [
+      "FANCY",
+      "SIGNAL",
+      "Knock Knock",
+      "Supernova"
+    ],
+    "answer": "Supernova"
+  },
+  {
+    "id": "twice_g07",
+    "category": "노래",
+    "text": "다음 중 트와이스의 노래는?",
+    "options": [
+      "TT",
+      "Feel My Rhythm",
+      "LOVE ATTACK",
+      "뚜두뚜두 (DDU-DU DDU-DU)"
+    ],
+    "answer": "TT"
+  },
+  {
+    "id": "twice_t01",
+    "category": "데뷔",
+    "text": "트와이스를 탄생시킨 서바이벌 프로그램은?",
+    "options": [
+      "SIXTEEN",
+      "프로듀스 101",
+      "I-LAND",
+      "R U Next?"
+    ],
+    "answer": "SIXTEEN"
+  },
+  {
+    "id": "twice_t02",
+    "category": "멤버",
+    "text": "트와이스의 리더는 누구일까요?",
+    "options": [
+      "지효",
+      "나연",
+      "정연",
+      "사나"
+    ],
+    "answer": "지효"
+  },
+  {
+    "id": "twice_t03",
+    "category": "멤버",
+    "text": "트와이스는 모두 몇 명일까요?",
+    "options": [
+      "7명",
+      "8명",
+      "9명",
+      "10명"
+    ],
+    "answer": "9명"
+  },
+  {
+    "id": "twice_t04",
+    "category": "그룹",
+    "text": "미나·사나·모모로 이루어진 트와이스의 유닛 이름은?",
+    "options": [
+      "MISAMO",
+      "SAMOMI",
+      "TRIPLE J",
+      "MSM"
+    ],
+    "answer": "MISAMO"
+  },
+  {
+    "id": "twice_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "OOH-AHH하게",
+      "FANCY",
+      "The Feels",
+      "What is Love?"
+    ],
+    "answer": "OOH-AHH하게",
+    "audio": "audio/twice_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "twice_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "CHEER UP",
+      "FANCY",
+      "Feel Special",
+      "SIGNAL"
+    ],
+    "answer": "CHEER UP",
+    "audio": "audio/twice_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "twice_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "OOH-AHH하게",
+      "CHEER UP",
+      "TT",
+      "Feel Special"
+    ],
+    "answer": "OOH-AHH하게",
+    "image": "images/twice_mv1.jpg"
+  }
+]

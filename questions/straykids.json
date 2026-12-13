@@ -1,0 +1,165 @@
+[
+  {
+    "id": "straykids_g01",
+    "category": "데뷔",
+    "text": "스트레이 키즈가 데뷔한 해는?",
+    "options": [
+      "2016년",
+      "2017년",
+      "2018년",
+      "2019년"
+    ],
+    "answer": "2018년"
+  },
+  {
+    "id": "straykids_g02",
+    "category": "그룹",
+    "text": "스트레이 키즈의 소속사는?",
+    "options": [
+      "JYP",
+      "웨이크원",
+      "울림",
+      "FNC"
+    ],
+    "answer": "JYP"
+  },
+  {
+    "id": "straykids_g03",
+    "category": "그룹",
+    "text": "스트레이 키즈의 팬덤 이름은?",
+    "options": [
+      "STAY",
+      "MOA",
+      "CARAT",
+      "ONEDOOR"
+    ],
+    "answer": "STAY"
+  },
+  {
+    "id": "straykids_g04",
+    "category": "노래",
+    "text": "스트레이 키즈의 데뷔곡은?",
+    "options": [
+      "District 9",
+      "神메뉴",
+      "락 (樂)",
+      "특"
+    ],
+    "answer": "District 9"
+  },
+  {
+    "id": "straykids_g05",
+    "category": "노래",
+    "text": "다음 중 스트레이 키즈의 노래는?",
+    "options": [
+      "神메뉴",
+      "Future Perfect",
+      "XO (Only If You Say Yes)",
+      "Hello Future"
+    ],
+    "answer": "神메뉴"
+  },
+  {
+    "id": "straykids_g06",
+    "category": "노래",
+    "text": "다음 중 스트레이 키즈의 노래가 아닌 것은?",
+    "options": [
+      "District 9",
+      "神메뉴",
+      "소리꾼",
+      "영웅 (英雄; Kick It)"
+    ],
+    "answer": "영웅 (英雄; Kick It)"
+  },
+  {
+    "id": "straykids_g07",
+    "category": "노래",
+    "text": "다음 중 스트레이 키즈의 노래는?",
+    "options": [
+      "소리꾼",
+      "Future Perfect",
+      "오늘만 I LOVE YOU",
+      "아낀다"
+    ],
+    "answer": "소리꾼"
+  },
+  {
+    "id": "straykids_t01",
+    "category": "멤버",
+    "text": "스트레이 키즈의 리더는 누구일까요?",
+    "options": [
+      "방찬",
+      "현진",
+      "필릭스",
+      "한"
+    ],
+    "answer": "방찬"
+  },
+  {
+    "id": "straykids_t02",
+    "category": "그룹",
+    "text": "방찬·창빈·한으로 이루어진 스트레이 키즈의 프로듀싱 유닛 이름은?",
+    "options": [
+      "3RACHA",
+      "BOOMBOX",
+      "SKZ PRODUCE",
+      "DANCERACHA"
+    ],
+    "answer": "3RACHA"
+  },
+  {
+    "id": "straykids_t03",
+    "category": "멤버",
+    "text": "스트레이 키즈는 모두 몇 명일까요?",
+    "options": [
+      "6명",
+      "7명",
+      "8명",
+      "9명"
+    ],
+    "answer": "8명"
+  },
+  {
+    "id": "straykids_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "District 9",
+      "락 (樂)",
+      "神메뉴",
+      "특"
+    ],
+    "answer": "District 9",
+    "audio": "audio/straykids_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "straykids_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "神메뉴",
+      "District 9",
+      "소리꾼",
+      "특"
+    ],
+    "answer": "神메뉴",
+    "audio": "audio/straykids_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "straykids_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "District 9",
+      "특",
+      "Back Door",
+      "神메뉴"
+    ],
+    "answer": "District 9",
+    "image": "images/straykids_mv1.jpg"
+  }
+]

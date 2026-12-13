@@ -1,0 +1,153 @@
+[
+  {
+    "id": "ateez_g01",
+    "category": "데뷔",
+    "text": "에이티즈가 데뷔한 해는?",
+    "options": [
+      "2016년",
+      "2017년",
+      "2018년",
+      "2019년"
+    ],
+    "answer": "2018년"
+  },
+  {
+    "id": "ateez_g02",
+    "category": "그룹",
+    "text": "에이티즈의 소속사는?",
+    "options": [
+      "KQ엔터테인먼트",
+      "VLAST",
+      "RBW",
+      "원헌드레드"
+    ],
+    "answer": "KQ엔터테인먼트"
+  },
+  {
+    "id": "ateez_g03",
+    "category": "그룹",
+    "text": "에이티즈의 팬덤 이름은?",
+    "options": [
+      "ATINY",
+      "THE B",
+      "ARMY",
+      "GLLIT"
+    ],
+    "answer": "ATINY"
+  },
+  {
+    "id": "ateez_g04",
+    "category": "노래",
+    "text": "에이티즈의 데뷔곡은?",
+    "options": [
+      "Pirate King",
+      "멋",
+      "WORK",
+      "BOUNCY"
+    ],
+    "answer": "Pirate King"
+  },
+  {
+    "id": "ateez_g05",
+    "category": "노래",
+    "text": "다음 중 에이티즈의 노래는?",
+    "options": [
+      "Say My Name",
+      "어느날 머리에서 뿔이 자랐다 (CROWN)",
+      "Chasing That Feeling",
+      "소리꾼"
+    ],
+    "answer": "Say My Name"
+  },
+  {
+    "id": "ateez_g06",
+    "category": "노래",
+    "text": "다음 중 에이티즈의 노래가 아닌 것은?",
+    "options": [
+      "BOUNCY",
+      "HALAZIA",
+      "Say My Name",
+      "뭣 같아"
+    ],
+    "answer": "뭣 같아"
+  },
+  {
+    "id": "ateez_g07",
+    "category": "노래",
+    "text": "다음 중 에이티즈의 노래는?",
+    "options": [
+      "WONDERLAND",
+      "맛 (Hot Sauce)",
+      "0X1=LOVESONG",
+      "MANIAC"
+    ],
+    "answer": "WONDERLAND"
+  },
+  {
+    "id": "ateez_t01",
+    "category": "멤버",
+    "text": "에이티즈의 리더는 누구일까요?",
+    "options": [
+      "홍중",
+      "성화",
+      "윤호",
+      "산"
+    ],
+    "answer": "홍중"
+  },
+  {
+    "id": "ateez_t02",
+    "category": "멤버",
+    "text": "에이티즈는 모두 몇 명일까요?",
+    "options": [
+      "6명",
+      "7명",
+      "8명",
+      "9명"
+    ],
+    "answer": "8명"
+  },
+  {
+    "id": "ateez_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Pirate King",
+      "Say My Name",
+      "Guerrilla",
+      "BOUNCY"
+    ],
+    "answer": "Pirate King",
+    "audio": "audio/ateez_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "ateez_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Say My Name",
+      "Guerrilla",
+      "멋",
+      "HALAZIA"
+    ],
+    "answer": "Say My Name",
+    "audio": "audio/ateez_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "ateez_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Pirate King",
+      "WORK",
+      "WONDERLAND",
+      "멋"
+    ],
+    "answer": "Pirate King",
+    "image": "images/ateez_mv1.jpg"
+  }
+]

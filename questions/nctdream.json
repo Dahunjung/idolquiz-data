@@ -1,0 +1,153 @@
+[
+  {
+    "id": "nctdream_g01",
+    "category": "데뷔",
+    "text": "엔시티 드림이 데뷔한 해는?",
+    "options": [
+      "2014년",
+      "2015년",
+      "2016년",
+      "2017년"
+    ],
+    "answer": "2016년"
+  },
+  {
+    "id": "nctdream_g02",
+    "category": "그룹",
+    "text": "엔시티 드림의 소속사는?",
+    "options": [
+      "SM",
+      "KOZ엔터테인먼트",
+      "VLAST",
+      "안테나"
+    ],
+    "answer": "SM"
+  },
+  {
+    "id": "nctdream_g03",
+    "category": "그룹",
+    "text": "엔시티 드림의 팬덤 이름은?",
+    "options": [
+      "NCTzen",
+      "KISSY",
+      "ATINY",
+      "버니즈 (Bunnies)"
+    ],
+    "answer": "NCTzen"
+  },
+  {
+    "id": "nctdream_g04",
+    "category": "노래",
+    "text": "엔시티 드림의 데뷔곡은?",
+    "options": [
+      "Chewing Gum",
+      "Smoothie",
+      "Hello Future",
+      "버퍼링 (Glitch Mode)"
+    ],
+    "answer": "Chewing Gum"
+  },
+  {
+    "id": "nctdream_g05",
+    "category": "노래",
+    "text": "다음 중 엔시티 드림의 노래는?",
+    "options": [
+      "맛 (Hot Sauce)",
+      "피 땀 눈물",
+      "소년 (Boy)",
+      "박수"
+    ],
+    "answer": "맛 (Hot Sauce)"
+  },
+  {
+    "id": "nctdream_g06",
+    "category": "노래",
+    "text": "다음 중 엔시티 드림의 노래가 아닌 것은?",
+    "options": [
+      "Candy",
+      "Hello Future",
+      "버퍼링 (Glitch Mode)",
+      "Talk Saxy"
+    ],
+    "answer": "Talk Saxy"
+  },
+  {
+    "id": "nctdream_g07",
+    "category": "노래",
+    "text": "다음 중 엔시티 드림의 노래는?",
+    "options": [
+      "Hello Future",
+      "HOT",
+      "Dash",
+      "DNA"
+    ],
+    "answer": "Hello Future"
+  },
+  {
+    "id": "nctdream_t01",
+    "category": "멤버",
+    "text": "NCT DREAM의 리더는 누구일까요?",
+    "options": [
+      "마크",
+      "런쥔",
+      "제노",
+      "해찬"
+    ],
+    "answer": "마크"
+  },
+  {
+    "id": "nctdream_t02",
+    "category": "멤버",
+    "text": "NCT DREAM은 모두 몇 명일까요?",
+    "options": [
+      "5명",
+      "6명",
+      "7명",
+      "8명"
+    ],
+    "answer": "7명"
+  },
+  {
+    "id": "nctdream_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Chewing Gum",
+      "버퍼링 (Glitch Mode)",
+      "맛 (Hot Sauce)",
+      "Candy"
+    ],
+    "answer": "Chewing Gum",
+    "audio": "audio/nctdream_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "nctdream_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "맛 (Hot Sauce)",
+      "Smoothie",
+      "Chewing Gum",
+      "ISTJ"
+    ],
+    "answer": "맛 (Hot Sauce)",
+    "audio": "audio/nctdream_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "nctdream_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Chewing Gum",
+      "ISTJ",
+      "맛 (Hot Sauce)",
+      "Candy"
+    ],
+    "answer": "Chewing Gum",
+    "image": "images/nctdream_mv1.jpg"
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "lesserafim_g01",
+    "category": "데뷔",
+    "text": "르세라핌이 데뷔한 해는?",
+    "options": [
+      "2020년",
+      "2021년",
+      "2022년",
+      "2023년"
+    ],
+    "answer": "2022년"
+  },
+  {
+    "id": "lesserafim_g02",
+    "category": "그룹",
+    "text": "르세라핌의 소속사는?",
+    "options": [
+      "쏘스뮤직",
+      "원헌드레드",
+      "KQ엔터테인먼트",
+      "KOZ엔터테인먼트"
+    ],
+    "answer": "쏘스뮤직"
+  },
+  {
+    "id": "lesserafim_g03",
+    "category": "그룹",
+    "text": "르세라핌의 팬덤 이름은?",
+    "options": [
+      "FEARNOT",
+      "STAY",
+      "42 (사이)",
+      "ONEDOOR"
+    ],
+    "answer": "FEARNOT"
+  },
+  {
+    "id": "lesserafim_g04",
+    "category": "노래",
+    "text": "르세라핌의 데뷔곡은?",
+    "options": [
+      "FEARLESS",
+      "Perfect Night",
+      "EASY",
+      "ANTIFRAGILE"
+    ],
+    "answer": "FEARLESS"
+  },
+  {
+    "id": "lesserafim_g05",
+    "category": "노래",
+    "text": "다음 중 르세라핌의 노래는?",
+    "options": [
+      "ANTIFRAGILE",
+      "I AM",
+      "OMG",
+      "Attention"
+    ],
+    "answer": "ANTIFRAGILE"
+  },
+  {
+    "id": "lesserafim_g06",
+    "category": "노래",
+    "text": "다음 중 르세라핌의 노래가 아닌 것은?",
+    "options": [
+      "FEARLESS",
+      "UNFORGIVEN",
+      "Perfect Night",
+      "ELEVEN"
+    ],
+    "answer": "ELEVEN"
+  },
+  {
+    "id": "lesserafim_g07",
+    "category": "노래",
+    "text": "다음 중 르세라핌의 노래는?",
+    "options": [
+      "UNFORGIVEN",
+      "Pink Venom",
+      "SHEESH",
+      "Next Level"
+    ],
+    "answer": "UNFORGIVEN"
+  },
+  {
+    "id": "lesserafim_t01",
+    "category": "그룹",
+    "text": "LE SSERAFIM은 어떤 문장의 철자를 바꾼 이름일까요?",
+    "options": [
+      "I'M FEARLESS",
+      "I AM SERAPH",
+      "LESS IS MORE",
+      "FEAR IS LESS"
+    ],
+    "answer": "I'M FEARLESS"
+  },
+  {
+    "id": "lesserafim_t02",
+    "category": "멤버",
+    "text": "르세라핌은 모두 몇 명일까요?",
+    "options": [
+      "4명",
+      "5명",
+      "6명",
+      "7명"
+    ],
+    "answer": "5명"
+  },
+  {
+    "id": "lesserafim_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "FEARLESS",
+      "Perfect Night",
+      "EASY",
+      "CRAZY"
+    ],
+    "answer": "FEARLESS",
+    "audio": "audio/lesserafim_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "lesserafim_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "ANTIFRAGILE",
+      "Perfect Night",
+      "UNFORGIVEN",
+      "HOT"
+    ],
+    "answer": "ANTIFRAGILE",
+    "audio": "audio/lesserafim_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "lesserafim_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "FEARLESS",
+      "EASY",
+      "Perfect Night",
+      "ANTIFRAGILE"
+    ],
+    "answer": "FEARLESS",
+    "image": "images/lesserafim_mv1.jpg"
+  }
+]

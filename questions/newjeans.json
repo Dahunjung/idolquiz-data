@@ -1,0 +1,142 @@
+[
+  {
+    "id": "newjeans_g01",
+    "category": "데뷔",
+    "text": "뉴진스가 데뷔한 해는?",
+    "options": [
+      "2020년",
+      "2021년",
+      "2022년",
+      "2023년"
+    ],
+    "answer": "2022년"
+  },
+  {
+    "id": "newjeans_g02",
+    "category": "그룹",
+    "text": "뉴진스의 소속사는?",
+    "options": [
+      "어도어",
+      "큐브",
+      "안테나",
+      "FNC"
+    ],
+    "answer": "어도어"
+  },
+  {
+    "id": "newjeans_g03",
+    "category": "그룹",
+    "text": "뉴진스의 팬덤 이름은?",
+    "options": [
+      "버니즈 (Bunnies)",
+      "리마인",
+      "NSWER",
+      "ATINY"
+    ],
+    "answer": "버니즈 (Bunnies)"
+  },
+  {
+    "id": "newjeans_g04",
+    "category": "노래",
+    "text": "뉴진스의 데뷔곡은?",
+    "options": [
+      "Attention",
+      "Hype Boy",
+      "Cookie",
+      "How Sweet"
+    ],
+    "answer": "Attention"
+  },
+  {
+    "id": "newjeans_g05",
+    "category": "노래",
+    "text": "다음 중 뉴진스의 노래는?",
+    "options": [
+      "Hype Boy",
+      "Lip Bomb",
+      "OOH-AHH하게",
+      "After LIKE"
+    ],
+    "answer": "Hype Boy"
+  },
+  {
+    "id": "newjeans_g06",
+    "category": "노래",
+    "text": "다음 중 뉴진스의 노래가 아닌 것은?",
+    "options": [
+      "Attention",
+      "Cookie",
+      "Ditto",
+      "Love Me Like This"
+    ],
+    "answer": "Love Me Like This"
+  },
+  {
+    "id": "newjeans_g07",
+    "category": "노래",
+    "text": "다음 중 뉴진스의 노래는?",
+    "options": [
+      "Ditto",
+      "Dumb Dumb",
+      "Nxde",
+      "LOVE DIVE"
+    ],
+    "answer": "Ditto"
+  },
+  {
+    "id": "newjeans_t01",
+    "category": "멤버",
+    "text": "뉴진스는 모두 몇 명일까요?",
+    "options": [
+      "4명",
+      "5명",
+      "6명",
+      "7명"
+    ],
+    "answer": "5명",
+    "explanation": "민지, 하니, 다니엘, 해린, 혜인 5명이에요."
+  },
+  {
+    "id": "newjeans_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Attention",
+      "Ditto",
+      "OMG",
+      "ETA"
+    ],
+    "answer": "Attention",
+    "audio": "audio/newjeans_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "newjeans_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Hype Boy",
+      "ETA",
+      "Ditto",
+      "OMG"
+    ],
+    "answer": "Hype Boy",
+    "audio": "audio/newjeans_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "newjeans_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Attention",
+      "How Sweet",
+      "ETA",
+      "OMG"
+    ],
+    "answer": "Attention",
+    "image": "images/newjeans_mv1.jpg"
+  }
+]

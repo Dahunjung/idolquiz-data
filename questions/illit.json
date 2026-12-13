@@ -1,0 +1,141 @@
+[
+  {
+    "id": "illit_g01",
+    "category": "데뷔",
+    "text": "아일릿이 데뷔한 해는?",
+    "options": [
+      "2022년",
+      "2023년",
+      "2024년",
+      "2025년"
+    ],
+    "answer": "2024년"
+  },
+  {
+    "id": "illit_g02",
+    "category": "그룹",
+    "text": "아일릿의 소속사는?",
+    "options": [
+      "빌리프랩",
+      "VLAST",
+      "YG",
+      "안테나"
+    ],
+    "answer": "빌리프랩"
+  },
+  {
+    "id": "illit_g03",
+    "category": "그룹",
+    "text": "아일릿의 팬덤 이름은?",
+    "options": [
+      "GLLIT",
+      "Neverland",
+      "MOA",
+      "CARAT"
+    ],
+    "answer": "GLLIT"
+  },
+  {
+    "id": "illit_g04",
+    "category": "노래",
+    "text": "아일릿의 데뷔곡은?",
+    "options": [
+      "Magnetic",
+      "빌려온 고양이 (Do the Dance)",
+      "Cherish (My Love)",
+      "Lucky Girl Syndrome"
+    ],
+    "answer": "Magnetic"
+  },
+  {
+    "id": "illit_g05",
+    "category": "노래",
+    "text": "다음 중 아일릿의 노래는?",
+    "options": [
+      "Lucky Girl Syndrome",
+      "ICY",
+      "Next Level",
+      "FANCY"
+    ],
+    "answer": "Lucky Girl Syndrome"
+  },
+  {
+    "id": "illit_g06",
+    "category": "노래",
+    "text": "다음 중 아일릿의 노래가 아닌 것은?",
+    "options": [
+      "Cherish (My Love)",
+      "Magnetic",
+      "Lucky Girl Syndrome",
+      "How You Like That"
+    ],
+    "answer": "How You Like That"
+  },
+  {
+    "id": "illit_t01",
+    "category": "데뷔",
+    "text": "아일릿을 탄생시킨 서바이벌 프로그램은?",
+    "options": [
+      "R U Next?",
+      "I-LAND 2",
+      "아이랜드",
+      "걸스 플래닛 999"
+    ],
+    "answer": "R U Next?"
+  },
+  {
+    "id": "illit_t02",
+    "category": "멤버",
+    "text": "아일릿은 모두 몇 명일까요?",
+    "options": [
+      "4명",
+      "5명",
+      "6명",
+      "7명"
+    ],
+    "answer": "5명"
+  },
+  {
+    "id": "illit_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Magnetic",
+      "Cherish (My Love)",
+      "Lucky Girl Syndrome",
+      "빌려온 고양이 (Do the Dance)"
+    ],
+    "answer": "Magnetic",
+    "audio": "audio/illit_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "illit_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Lucky Girl Syndrome",
+      "Magnetic",
+      "빌려온 고양이 (Do the Dance)",
+      "Cherish (My Love)"
+    ],
+    "answer": "Lucky Girl Syndrome",
+    "audio": "audio/illit_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "illit_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Magnetic",
+      "Cherish (My Love)",
+      "빌려온 고양이 (Do the Dance)",
+      "Lucky Girl Syndrome"
+    ],
+    "answer": "Magnetic",
+    "image": "images/illit_mv1.jpg"
+  }
+]

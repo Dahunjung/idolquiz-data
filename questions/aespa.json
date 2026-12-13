@@ -1,0 +1,166 @@
+[
+  {
+    "id": "aespa_g01",
+    "category": "데뷔",
+    "text": "에스파가 데뷔한 해는?",
+    "options": [
+      "2018년",
+      "2019년",
+      "2020년",
+      "2021년"
+    ],
+    "answer": "2020년"
+  },
+  {
+    "id": "aespa_g02",
+    "category": "그룹",
+    "text": "에스파의 소속사는?",
+    "options": [
+      "SM",
+      "FNC",
+      "스타쉽",
+      "쏘스뮤직"
+    ],
+    "answer": "SM"
+  },
+  {
+    "id": "aespa_g03",
+    "category": "그룹",
+    "text": "에스파의 팬덤 이름은?",
+    "options": [
+      "MY",
+      "ReVeluv",
+      "ARMY",
+      "ONCE"
+    ],
+    "answer": "MY"
+  },
+  {
+    "id": "aespa_g04",
+    "category": "노래",
+    "text": "에스파의 데뷔곡은?",
+    "options": [
+      "Black Mamba",
+      "Spicy",
+      "Drama",
+      "Savage"
+    ],
+    "answer": "Black Mamba"
+  },
+  {
+    "id": "aespa_g05",
+    "category": "노래",
+    "text": "다음 중 에스파의 노래는?",
+    "options": [
+      "Next Level",
+      "Sticky",
+      "OOH-AHH하게",
+      "휘파람"
+    ],
+    "answer": "Next Level"
+  },
+  {
+    "id": "aespa_g06",
+    "category": "노래",
+    "text": "다음 중 에스파의 노래가 아닌 것은?",
+    "options": [
+      "Black Mamba",
+      "Drama",
+      "Spicy",
+      "Kill This Love"
+    ],
+    "answer": "Kill This Love"
+  },
+  {
+    "id": "aespa_g07",
+    "category": "노래",
+    "text": "다음 중 에스파의 노래는?",
+    "options": [
+      "Savage",
+      "Super Shy",
+      "Bad Boy",
+      "ANTIFRAGILE"
+    ],
+    "answer": "Savage"
+  },
+  {
+    "id": "aespa_t01",
+    "category": "멤버",
+    "text": "에스파는 모두 몇 명일까요?",
+    "options": [
+      "3명",
+      "4명",
+      "5명",
+      "6명"
+    ],
+    "answer": "4명",
+    "explanation": "카리나, 지젤, 윈터, 닝닝 4명이에요."
+  },
+  {
+    "id": "aespa_t02",
+    "category": "그룹",
+    "text": "에스파 세계관에 등장하는 공간의 이름은?",
+    "options": [
+      "광야 (KWANGYA)",
+      "메타버스 시티",
+      "드림랜드",
+      "에덴"
+    ],
+    "answer": "광야 (KWANGYA)"
+  },
+  {
+    "id": "aespa_t03",
+    "category": "멤버",
+    "text": "다음 중 에스파 멤버가 아닌 사람은?",
+    "options": [
+      "카리나",
+      "윈터",
+      "닝닝",
+      "유나"
+    ],
+    "answer": "유나"
+  },
+  {
+    "id": "aespa_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Black Mamba",
+      "Savage",
+      "Supernova",
+      "Next Level"
+    ],
+    "answer": "Black Mamba",
+    "audio": "audio/aespa_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "aespa_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Next Level",
+      "Armageddon",
+      "Spicy",
+      "Black Mamba"
+    ],
+    "answer": "Next Level",
+    "audio": "audio/aespa_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "aespa_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Black Mamba",
+      "Next Level",
+      "Drama",
+      "Armageddon"
+    ],
+    "answer": "Black Mamba",
+    "image": "images/aespa_mv1.jpg"
+  }
+]

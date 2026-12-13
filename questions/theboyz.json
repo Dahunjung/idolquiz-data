@@ -1,0 +1,129 @@
+[
+  {
+    "id": "theboyz_g01",
+    "category": "데뷔",
+    "text": "더보이즈가 데뷔한 해는?",
+    "options": [
+      "2015년",
+      "2016년",
+      "2017년",
+      "2018년"
+    ],
+    "answer": "2017년"
+  },
+  {
+    "id": "theboyz_g02",
+    "category": "그룹",
+    "text": "더보이즈의 소속사는?",
+    "options": [
+      "원헌드레드",
+      "플레디스",
+      "큐브",
+      "울림"
+    ],
+    "answer": "원헌드레드"
+  },
+  {
+    "id": "theboyz_g03",
+    "category": "그룹",
+    "text": "더보이즈의 팬덤 이름은?",
+    "options": [
+      "THE B",
+      "버니즈 (Bunnies)",
+      "MOA",
+      "ONCE"
+    ],
+    "answer": "THE B"
+  },
+  {
+    "id": "theboyz_g04",
+    "category": "노래",
+    "text": "더보이즈의 데뷔곡은?",
+    "options": [
+      "소년 (Boy)",
+      "Bloom Bloom",
+      "Maverick",
+      "THE STEALER"
+    ],
+    "answer": "소년 (Boy)"
+  },
+  {
+    "id": "theboyz_g05",
+    "category": "노래",
+    "text": "다음 중 더보이즈의 노래는?",
+    "options": [
+      "THE STEALER",
+      "음악의 신",
+      "Pirate King",
+      "Fact Check"
+    ],
+    "answer": "THE STEALER"
+  },
+  {
+    "id": "theboyz_g06",
+    "category": "노래",
+    "text": "다음 중 더보이즈의 노래가 아닌 것은?",
+    "options": [
+      "Maverick",
+      "THE STEALER",
+      "Bloom Bloom",
+      "오늘만 I LOVE YOU"
+    ],
+    "answer": "오늘만 I LOVE YOU"
+  },
+  {
+    "id": "theboyz_t01",
+    "category": "기록",
+    "text": "더보이즈가 2020년에 우승한 Mnet 경연 프로그램은?",
+    "options": [
+      "로드 투 킹덤",
+      "킹덤",
+      "퀸덤",
+      "보이즈 플래닛"
+    ],
+    "answer": "로드 투 킹덤"
+  },
+  {
+    "id": "theboyz_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "소년 (Boy)",
+      "Maverick",
+      "THE STEALER",
+      "Bloom Bloom"
+    ],
+    "answer": "소년 (Boy)",
+    "audio": "audio/theboyz_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "theboyz_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "THE STEALER",
+      "Bloom Bloom",
+      "소년 (Boy)",
+      "Maverick"
+    ],
+    "answer": "THE STEALER",
+    "audio": "audio/theboyz_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "theboyz_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "소년 (Boy)",
+      "THE STEALER",
+      "Maverick",
+      "Bloom Bloom"
+    ],
+    "answer": "소년 (Boy)",
+    "image": "images/theboyz_mv1.jpg"
+  }
+]

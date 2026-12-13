@@ -1,0 +1,142 @@
+[
+  {
+    "id": "zb1_g01",
+    "category": "데뷔",
+    "text": "제로베이스원이 데뷔한 해는?",
+    "options": [
+      "2021년",
+      "2022년",
+      "2023년",
+      "2024년"
+    ],
+    "answer": "2023년"
+  },
+  {
+    "id": "zb1_g02",
+    "category": "그룹",
+    "text": "제로베이스원의 소속사는?",
+    "options": [
+      "웨이크원",
+      "빌리프랩",
+      "KOZ엔터테인먼트",
+      "빅히트 뮤직"
+    ],
+    "answer": "웨이크원"
+  },
+  {
+    "id": "zb1_g03",
+    "category": "그룹",
+    "text": "제로베이스원의 팬덤 이름은?",
+    "options": [
+      "ZEROSE",
+      "ATINY",
+      "FEARNOT",
+      "ReVeluv"
+    ],
+    "answer": "ZEROSE"
+  },
+  {
+    "id": "zb1_g04",
+    "category": "노래",
+    "text": "제로베이스원의 데뷔곡은?",
+    "options": [
+      "In Bloom",
+      "CRUSH (가시)",
+      "GOOD SO BAD",
+      "Feel the POP"
+    ],
+    "answer": "In Bloom"
+  },
+  {
+    "id": "zb1_g05",
+    "category": "노래",
+    "text": "다음 중 제로베이스원의 노래는?",
+    "options": [
+      "CRUSH (가시)",
+      "Back Door",
+      "피 땀 눈물",
+      "Cherry Bomb"
+    ],
+    "answer": "CRUSH (가시)"
+  },
+  {
+    "id": "zb1_g06",
+    "category": "노래",
+    "text": "다음 중 제로베이스원의 노래가 아닌 것은?",
+    "options": [
+      "In Bloom",
+      "GOOD SO BAD",
+      "MELTING POINT",
+      "쩔어"
+    ],
+    "answer": "쩔어"
+  },
+  {
+    "id": "zb1_g07",
+    "category": "노래",
+    "text": "다음 중 제로베이스원의 노래는?",
+    "options": [
+      "MELTING POINT",
+      "MANIAC",
+      "Candy",
+      "맛 (Hot Sauce)"
+    ],
+    "answer": "MELTING POINT"
+  },
+  {
+    "id": "zb1_t01",
+    "category": "데뷔",
+    "text": "제로베이스원을 탄생시킨 서바이벌 프로그램은?",
+    "options": [
+      "보이즈 플래닛",
+      "I-LAND",
+      "프로듀스 X 101",
+      "로드 투 킹덤"
+    ],
+    "answer": "보이즈 플래닛",
+    "explanation": "2023년 Mnet '보이즈 플래닛'으로 결성됐어요."
+  },
+  {
+    "id": "zb1_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "In Bloom",
+      "Feel the POP",
+      "GOOD SO BAD",
+      "MELTING POINT"
+    ],
+    "answer": "In Bloom",
+    "audio": "audio/zb1_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "zb1_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "CRUSH (가시)",
+      "MELTING POINT",
+      "Feel the POP",
+      "In Bloom"
+    ],
+    "answer": "CRUSH (가시)",
+    "audio": "audio/zb1_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "zb1_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "In Bloom",
+      "Feel the POP",
+      "GOOD SO BAD",
+      "CRUSH (가시)"
+    ],
+    "answer": "In Bloom",
+    "image": "images/zb1_mv1.jpg"
+  }
+]

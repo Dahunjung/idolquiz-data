@@ -1,0 +1,142 @@
+[
+  {
+    "id": "plave_g01",
+    "category": "데뷔",
+    "text": "플레이브가 데뷔한 해는?",
+    "options": [
+      "2021년",
+      "2022년",
+      "2023년",
+      "2024년"
+    ],
+    "answer": "2023년"
+  },
+  {
+    "id": "plave_g02",
+    "category": "그룹",
+    "text": "플레이브의 소속사는?",
+    "options": [
+      "VLAST",
+      "스타쉽",
+      "웨이크원",
+      "FNC"
+    ],
+    "answer": "VLAST"
+  },
+  {
+    "id": "plave_g03",
+    "category": "그룹",
+    "text": "플레이브의 팬덤 이름은?",
+    "options": [
+      "PLLI (플리)",
+      "ONCE",
+      "ATINY",
+      "ONEDOOR"
+    ],
+    "answer": "PLLI (플리)"
+  },
+  {
+    "id": "plave_g04",
+    "category": "노래",
+    "text": "플레이브의 데뷔곡은?",
+    "options": [
+      "기다릴게",
+      "WAY 4 LUV",
+      "여섯 번째 여름",
+      "Dash"
+    ],
+    "answer": "기다릴게"
+  },
+  {
+    "id": "plave_g05",
+    "category": "노래",
+    "text": "다음 중 플레이브의 노래는?",
+    "options": [
+      "WAY 4 LUV",
+      "Nice Guy",
+      "MAESTRO",
+      "Feel the POP"
+    ],
+    "answer": "WAY 4 LUV"
+  },
+  {
+    "id": "plave_g06",
+    "category": "노래",
+    "text": "다음 중 플레이브의 노래가 아닌 것은?",
+    "options": [
+      "Dash",
+      "기다릴게",
+      "여섯 번째 여름",
+      "Chk Chk Boom"
+    ],
+    "answer": "Chk Chk Boom"
+  },
+  {
+    "id": "plave_t01",
+    "category": "그룹",
+    "text": "플레이브는 어떤 형태의 아이돌일까요?",
+    "options": [
+      "버추얼 아이돌",
+      "밴드",
+      "혼성 그룹",
+      "솔로 프로젝트"
+    ],
+    "answer": "버추얼 아이돌"
+  },
+  {
+    "id": "plave_t02",
+    "category": "멤버",
+    "text": "플레이브는 모두 몇 명일까요?",
+    "options": [
+      "4명",
+      "5명",
+      "6명",
+      "7명"
+    ],
+    "answer": "5명",
+    "explanation": "예준, 노아, 밤비, 은호, 하민 5명이에요."
+  },
+  {
+    "id": "plave_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "기다릴게",
+      "WAY 4 LUV",
+      "Dash",
+      "여섯 번째 여름"
+    ],
+    "answer": "기다릴게",
+    "audio": "audio/plave_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "plave_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "WAY 4 LUV",
+      "Dash",
+      "여섯 번째 여름",
+      "기다릴게"
+    ],
+    "answer": "WAY 4 LUV",
+    "audio": "audio/plave_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "plave_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "기다릴게",
+      "WAY 4 LUV",
+      "여섯 번째 여름",
+      "Dash"
+    ],
+    "answer": "기다릴게",
+    "image": "images/plave_mv1.jpg"
+  }
+]

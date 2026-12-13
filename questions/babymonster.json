@@ -1,0 +1,141 @@
+[
+  {
+    "id": "babymonster_g01",
+    "category": "데뷔",
+    "text": "베이비몬스터가 데뷔한 해는?",
+    "options": [
+      "2021년",
+      "2022년",
+      "2023년",
+      "2024년"
+    ],
+    "answer": "2023년"
+  },
+  {
+    "id": "babymonster_g02",
+    "category": "그룹",
+    "text": "베이비몬스터의 소속사는?",
+    "options": [
+      "YG",
+      "FNC",
+      "쏘스뮤직",
+      "안테나"
+    ],
+    "answer": "YG"
+  },
+  {
+    "id": "babymonster_g03",
+    "category": "그룹",
+    "text": "베이비몬스터의 팬덤 이름은?",
+    "options": [
+      "MONSTIEZ",
+      "PLLI (플리)",
+      "STAY",
+      "THE B"
+    ],
+    "answer": "MONSTIEZ"
+  },
+  {
+    "id": "babymonster_g04",
+    "category": "노래",
+    "text": "베이비몬스터의 데뷔곡은?",
+    "options": [
+      "BATTER UP",
+      "DRIP",
+      "FOREVER",
+      "CLIK CLAK"
+    ],
+    "answer": "BATTER UP"
+  },
+  {
+    "id": "babymonster_g05",
+    "category": "노래",
+    "text": "다음 중 베이비몬스터의 노래는?",
+    "options": [
+      "SHEESH",
+      "Bad Boy",
+      "퀸카 (Queencard)",
+      "ANTIFRAGILE"
+    ],
+    "answer": "SHEESH"
+  },
+  {
+    "id": "babymonster_g06",
+    "category": "노래",
+    "text": "다음 중 베이비몬스터의 노래가 아닌 것은?",
+    "options": [
+      "SHEESH",
+      "BATTER UP",
+      "DRIP",
+      "ANTIFRAGILE"
+    ],
+    "answer": "ANTIFRAGILE"
+  },
+  {
+    "id": "babymonster_g07",
+    "category": "노래",
+    "text": "다음 중 베이비몬스터의 노래는?",
+    "options": [
+      "FOREVER",
+      "After LIKE",
+      "WANNABE",
+      "ELEVEN"
+    ],
+    "answer": "FOREVER"
+  },
+  {
+    "id": "babymonster_t01",
+    "category": "멤버",
+    "text": "베이비몬스터는 모두 몇 명일까요?",
+    "options": [
+      "5명",
+      "6명",
+      "7명",
+      "8명"
+    ],
+    "answer": "7명"
+  },
+  {
+    "id": "babymonster_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "BATTER UP",
+      "DRIP",
+      "FOREVER",
+      "CLIK CLAK"
+    ],
+    "answer": "BATTER UP",
+    "audio": "audio/babymonster_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "babymonster_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "SHEESH",
+      "FOREVER",
+      "BATTER UP",
+      "DRIP"
+    ],
+    "answer": "SHEESH",
+    "audio": "audio/babymonster_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "babymonster_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "BATTER UP",
+      "FOREVER",
+      "DRIP",
+      "SHEESH"
+    ],
+    "answer": "BATTER UP",
+    "image": "images/babymonster_mv1.jpg"
+  }
+]

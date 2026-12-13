@@ -1,0 +1,153 @@
+[
+  {
+    "id": "boynextdoor_g01",
+    "category": "데뷔",
+    "text": "보이넥스트도어가 데뷔한 해는?",
+    "options": [
+      "2021년",
+      "2022년",
+      "2023년",
+      "2024년"
+    ],
+    "answer": "2023년"
+  },
+  {
+    "id": "boynextdoor_g02",
+    "category": "그룹",
+    "text": "보이넥스트도어의 소속사는?",
+    "options": [
+      "KOZ엔터테인먼트",
+      "쏘스뮤직",
+      "큐브",
+      "YG"
+    ],
+    "answer": "KOZ엔터테인먼트"
+  },
+  {
+    "id": "boynextdoor_g03",
+    "category": "그룹",
+    "text": "보이넥스트도어의 팬덤 이름은?",
+    "options": [
+      "ONEDOOR",
+      "ENGENE",
+      "FEARNOT",
+      "Neverland"
+    ],
+    "answer": "ONEDOOR"
+  },
+  {
+    "id": "boynextdoor_g04",
+    "category": "노래",
+    "text": "보이넥스트도어의 데뷔곡은?",
+    "options": [
+      "One and Only",
+      "오늘만 I LOVE YOU",
+      "뭣 같아",
+      "Earth, Wind & Fire"
+    ],
+    "answer": "One and Only"
+  },
+  {
+    "id": "boynextdoor_g05",
+    "category": "노래",
+    "text": "다음 중 보이넥스트도어의 노래는?",
+    "options": [
+      "뭣 같아",
+      "Maverick",
+      "Impossible",
+      "Sticker"
+    ],
+    "answer": "뭣 같아"
+  },
+  {
+    "id": "boynextdoor_g06",
+    "category": "노래",
+    "text": "다음 중 보이넥스트도어의 노래가 아닌 것은?",
+    "options": [
+      "뭣 같아",
+      "One and Only",
+      "Nice Guy",
+      "HALAZIA"
+    ],
+    "answer": "HALAZIA"
+  },
+  {
+    "id": "boynextdoor_g07",
+    "category": "노래",
+    "text": "다음 중 보이넥스트도어의 노래는?",
+    "options": [
+      "Earth, Wind & Fire",
+      "Given-Taken",
+      "Limitless",
+      "봄날"
+    ],
+    "answer": "Earth, Wind & Fire"
+  },
+  {
+    "id": "boynextdoor_t01",
+    "category": "그룹",
+    "text": "보이넥스트도어의 소속사 KOZ엔터테인먼트를 세운 가수는?",
+    "options": [
+      "지코",
+      "박재범",
+      "싸이",
+      "타이거JK"
+    ],
+    "answer": "지코"
+  },
+  {
+    "id": "boynextdoor_t02",
+    "category": "그룹",
+    "text": "BOYNEXTDOOR라는 이름의 뜻에 가장 가까운 것은?",
+    "options": [
+      "옆집 소년들",
+      "다음 문의 소년",
+      "문 앞의 소년",
+      "소년의 다음 장"
+    ],
+    "answer": "옆집 소년들"
+  },
+  {
+    "id": "boynextdoor_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "One and Only",
+      "뭣 같아",
+      "오늘만 I LOVE YOU",
+      "Earth, Wind & Fire"
+    ],
+    "answer": "One and Only",
+    "audio": "audio/boynextdoor_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "boynextdoor_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "뭣 같아",
+      "Earth, Wind & Fire",
+      "One and Only",
+      "오늘만 I LOVE YOU"
+    ],
+    "answer": "뭣 같아",
+    "audio": "audio/boynextdoor_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "boynextdoor_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "One and Only",
+      "뭣 같아",
+      "Earth, Wind & Fire",
+      "오늘만 I LOVE YOU"
+    ],
+    "answer": "One and Only",
+    "image": "images/boynextdoor_mv1.jpg"
+  }
+]

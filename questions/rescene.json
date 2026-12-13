@@ -1,0 +1,238 @@
+[
+  {
+    "id": "rescene_g01",
+    "category": "데뷔",
+    "text": "리센느가 데뷔한 해는?",
+    "options": [
+      "2022년",
+      "2023년",
+      "2024년",
+      "2025년"
+    ],
+    "answer": "2024년"
+  },
+  {
+    "id": "rescene_g02",
+    "category": "그룹",
+    "text": "리센느의 소속사는?",
+    "options": [
+      "더뮤즈엔터테인먼트",
+      "RBW",
+      "어도어",
+      "KQ엔터테인먼트"
+    ],
+    "answer": "더뮤즈엔터테인먼트"
+  },
+  {
+    "id": "rescene_g03",
+    "category": "그룹",
+    "text": "리센느의 팬덤 이름은?",
+    "options": [
+      "리마인",
+      "BLINK",
+      "ONCE",
+      "BRIIZE"
+    ],
+    "answer": "리마인"
+  },
+  {
+    "id": "rescene_g04",
+    "category": "노래",
+    "text": "리센느의 데뷔곡은?",
+    "options": [
+      "UhUh",
+      "Lip Bomb",
+      "Busy Boy",
+      "Heart Drop"
+    ],
+    "answer": "UhUh"
+  },
+  {
+    "id": "rescene_g05",
+    "category": "노래",
+    "text": "다음 중 리센느의 노래는?",
+    "options": [
+      "LOVE ATTACK",
+      "ELEVEN",
+      "LOCO",
+      "Whiplash"
+    ],
+    "answer": "LOVE ATTACK"
+  },
+  {
+    "id": "rescene_g06",
+    "category": "노래",
+    "text": "다음 중 리센느의 노래가 아닌 것은?",
+    "options": [
+      "Heart Drop",
+      "UhUh",
+      "Lip Bomb",
+      "Dumb Dumb"
+    ],
+    "answer": "Dumb Dumb"
+  },
+  {
+    "id": "rescene_g07",
+    "category": "노래",
+    "text": "다음 중 리센느의 노래는?",
+    "options": [
+      "Glow Up",
+      "How Sweet",
+      "Bad Boy",
+      "Whiplash"
+    ],
+    "answer": "Glow Up"
+  },
+  {
+    "id": "rescene_t01",
+    "category": "멤버",
+    "text": "리센느는 모두 몇 명일까요?",
+    "options": [
+      "4명",
+      "5명",
+      "6명",
+      "7명"
+    ],
+    "answer": "5명",
+    "explanation": "원이, 리브, 미나미, 메이, 제나 5명이에요."
+  },
+  {
+    "id": "rescene_t02",
+    "category": "멤버",
+    "text": "리센느의 리더는 누구일까요?",
+    "options": [
+      "원이",
+      "리브",
+      "메이",
+      "미나미"
+    ],
+    "answer": "원이"
+  },
+  {
+    "id": "rescene_t03",
+    "category": "멤버",
+    "text": "리센느의 막내는 누구일까요?",
+    "options": [
+      "제나",
+      "메이",
+      "리브",
+      "미나미"
+    ],
+    "answer": "제나"
+  },
+  {
+    "id": "rescene_t04",
+    "category": "멤버",
+    "text": "리센느 멤버 중 일본 출신 멤버는?",
+    "options": [
+      "미나미",
+      "메이",
+      "제나",
+      "리브"
+    ],
+    "answer": "미나미"
+  },
+  {
+    "id": "rescene_t05",
+    "category": "데뷔",
+    "text": "리센느가 데뷔 전에 먼저 공개한 선공개곡은?",
+    "options": [
+      "YoYo",
+      "UhUh",
+      "LOVE ATTACK",
+      "Glow Up"
+    ],
+    "answer": "YoYo"
+  },
+  {
+    "id": "rescene_t06",
+    "category": "데뷔",
+    "text": "리센느의 데뷔 싱글 앨범 이름은?",
+    "options": [
+      "Re:Scene",
+      "SCENEDROME",
+      "Glow Up",
+      "Lip Bomb"
+    ],
+    "answer": "Re:Scene"
+  },
+  {
+    "id": "rescene_t07",
+    "category": "기록",
+    "text": "역주행으로 멜론 TOP100 1위에 오른 리센느의 곡은?",
+    "options": [
+      "LOVE ATTACK",
+      "UhUh",
+      "YoYo",
+      "Glow Up"
+    ],
+    "answer": "LOVE ATTACK"
+  },
+  {
+    "id": "rescene_t08",
+    "category": "그룹",
+    "text": "리센느를 상징하는 대표 콘셉트 키워드는?",
+    "options": [
+      "향기",
+      "우주",
+      "바다",
+      "꿈"
+    ],
+    "answer": "향기"
+  },
+  {
+    "id": "rescene_t09",
+    "category": "멤버",
+    "text": "'거제 야호'를 외쳐 밈이 된 멤버는?",
+    "options": [
+      "미나미",
+      "원이",
+      "제나",
+      "메이"
+    ],
+    "answer": "미나미"
+  },
+  {
+    "id": "rescene_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "UhUh",
+      "Heart Drop",
+      "Glow Up",
+      "LOVE ATTACK"
+    ],
+    "answer": "UhUh",
+    "audio": "audio/rescene_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "rescene_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "LOVE ATTACK",
+      "Heart Drop",
+      "Glow Up",
+      "Busy Boy"
+    ],
+    "answer": "LOVE ATTACK",
+    "audio": "audio/rescene_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "rescene_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "UhUh",
+      "LOVE ATTACK",
+      "Heart Drop",
+      "Busy Boy"
+    ],
+    "answer": "UhUh",
+    "image": "images/rescene_mv1.jpg"
+  }
+]

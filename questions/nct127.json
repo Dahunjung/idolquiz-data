@@ -1,0 +1,142 @@
+[
+  {
+    "id": "nct127_g01",
+    "category": "데뷔",
+    "text": "엔시티 127가 데뷔한 해는?",
+    "options": [
+      "2014년",
+      "2015년",
+      "2016년",
+      "2017년"
+    ],
+    "answer": "2016년"
+  },
+  {
+    "id": "nct127_g02",
+    "category": "그룹",
+    "text": "엔시티 127의 소속사는?",
+    "options": [
+      "SM",
+      "쏘스뮤직",
+      "웨이크원",
+      "스타쉽"
+    ],
+    "answer": "SM"
+  },
+  {
+    "id": "nct127_g03",
+    "category": "그룹",
+    "text": "엔시티 127의 팬덤 이름은?",
+    "options": [
+      "NCTzen",
+      "ENGENE",
+      "ZEROSE",
+      "ATINY"
+    ],
+    "answer": "NCTzen"
+  },
+  {
+    "id": "nct127_g04",
+    "category": "노래",
+    "text": "엔시티 127의 데뷔곡은?",
+    "options": [
+      "Fire Truck",
+      "영웅 (英雄; Kick It)",
+      "Limitless",
+      "Sticker"
+    ],
+    "answer": "Fire Truck"
+  },
+  {
+    "id": "nct127_g05",
+    "category": "노래",
+    "text": "다음 중 엔시티 127의 노래는?",
+    "options": [
+      "영웅 (英雄; Kick It)",
+      "Impossible",
+      "손오공",
+      "뭣 같아"
+    ],
+    "answer": "영웅 (英雄; Kick It)"
+  },
+  {
+    "id": "nct127_g06",
+    "category": "노래",
+    "text": "다음 중 엔시티 127의 노래가 아닌 것은?",
+    "options": [
+      "영웅 (英雄; Kick It)",
+      "Fact Check",
+      "Sticker",
+      "WAY 4 LUV"
+    ],
+    "answer": "WAY 4 LUV"
+  },
+  {
+    "id": "nct127_g07",
+    "category": "노래",
+    "text": "다음 중 엔시티 127의 노래는?",
+    "options": [
+      "Cherry Bomb",
+      "멋",
+      "아주 NICE",
+      "Talk Saxy"
+    ],
+    "answer": "Cherry Bomb"
+  },
+  {
+    "id": "nct127_t01",
+    "category": "그룹",
+    "text": "NCT 127의 '127'은 무엇을 뜻할까요?",
+    "options": [
+      "서울의 경도",
+      "멤버들의 생일 합",
+      "연습실 호수",
+      "데뷔 날짜"
+    ],
+    "answer": "서울의 경도",
+    "explanation": "서울의 경도 127°에서 따왔어요."
+  },
+  {
+    "id": "nct127_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Fire Truck",
+      "Cherry Bomb",
+      "Sticker",
+      "질주 (2 Baddies)"
+    ],
+    "answer": "Fire Truck",
+    "audio": "audio/nct127_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "nct127_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "영웅 (英雄; Kick It)",
+      "Sticker",
+      "Fire Truck",
+      "질주 (2 Baddies)"
+    ],
+    "answer": "영웅 (英雄; Kick It)",
+    "audio": "audio/nct127_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "nct127_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Fire Truck",
+      "Sticker",
+      "Fact Check",
+      "질주 (2 Baddies)"
+    ],
+    "answer": "Fire Truck",
+    "image": "images/nct127_mv1.jpg"
+  }
+]

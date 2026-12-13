@@ -1,0 +1,153 @@
+[
+  {
+    "id": "ive_g01",
+    "category": "데뷔",
+    "text": "아이브가 데뷔한 해는?",
+    "options": [
+      "2019년",
+      "2020년",
+      "2021년",
+      "2022년"
+    ],
+    "answer": "2021년"
+  },
+  {
+    "id": "ive_g02",
+    "category": "그룹",
+    "text": "아이브의 소속사는?",
+    "options": [
+      "스타쉽",
+      "웨이크원",
+      "원헌드레드",
+      "VLAST"
+    ],
+    "answer": "스타쉽"
+  },
+  {
+    "id": "ive_g03",
+    "category": "그룹",
+    "text": "아이브의 팬덤 이름은?",
+    "options": [
+      "DIVE",
+      "Neverland",
+      "ENGENE",
+      "MY"
+    ],
+    "answer": "DIVE"
+  },
+  {
+    "id": "ive_g04",
+    "category": "노래",
+    "text": "아이브의 데뷔곡은?",
+    "options": [
+      "ELEVEN",
+      "LOVE DIVE",
+      "Kitsch",
+      "해야 (HEYA)"
+    ],
+    "answer": "ELEVEN"
+  },
+  {
+    "id": "ive_g05",
+    "category": "노래",
+    "text": "다음 중 아이브의 노래는?",
+    "options": [
+      "LOVE DIVE",
+      "Not Shy",
+      "Hype Boy",
+      "CHEER UP"
+    ],
+    "answer": "LOVE DIVE"
+  },
+  {
+    "id": "ive_g06",
+    "category": "노래",
+    "text": "다음 중 아이브의 노래가 아닌 것은?",
+    "options": [
+      "After LIKE",
+      "해야 (HEYA)",
+      "LOVE DIVE",
+      "Magnetic"
+    ],
+    "answer": "Magnetic"
+  },
+  {
+    "id": "ive_g07",
+    "category": "노래",
+    "text": "다음 중 아이브의 노래는?",
+    "options": [
+      "After LIKE",
+      "Not Shy",
+      "LATATA",
+      "붐바야"
+    ],
+    "answer": "After LIKE"
+  },
+  {
+    "id": "ive_t01",
+    "category": "멤버",
+    "text": "아이브의 리더는 누구일까요?",
+    "options": [
+      "안유진",
+      "장원영",
+      "가을",
+      "레이"
+    ],
+    "answer": "안유진"
+  },
+  {
+    "id": "ive_t02",
+    "category": "멤버",
+    "text": "아이브는 모두 몇 명일까요?",
+    "options": [
+      "4명",
+      "5명",
+      "6명",
+      "7명"
+    ],
+    "answer": "6명"
+  },
+  {
+    "id": "ive_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "ELEVEN",
+      "해야 (HEYA)",
+      "I AM",
+      "Baddie"
+    ],
+    "answer": "ELEVEN",
+    "audio": "audio/ive_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "ive_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "LOVE DIVE",
+      "Baddie",
+      "REBEL HEART",
+      "After LIKE"
+    ],
+    "answer": "LOVE DIVE",
+    "audio": "audio/ive_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "ive_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "ELEVEN",
+      "REBEL HEART",
+      "해야 (HEYA)",
+      "Kitsch"
+    ],
+    "answer": "ELEVEN",
+    "image": "images/ive_mv1.jpg"
+  }
+]
