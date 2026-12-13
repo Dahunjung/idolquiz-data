@@ -70,16 +70,6 @@
     "color": "#22C55E"
   },
   {
-    "id": "nctdream",
-    "name": "NCT DREAM",
-    "koName": "엔시티 드림",
-    "type": "boy",
-    "agency": "SM",
-    "debutYear": 2016,
-    "fandom": "NCTzen",
-    "color": "#84CC16"
-  },
-  {
     "id": "riize",
     "name": "RIIZE",
     "koName": "라이즈",
@@ -127,26 +117,6 @@
     "agency": "빅히트 뮤직",
     "debutYear": 2025,
     "color": "#1F2937"
-  },
-  {
-    "id": "plave",
-    "name": "PLAVE",
-    "koName": "플레이브",
-    "type": "boy",
-    "agency": "VLAST",
-    "debutYear": 2023,
-    "fandom": "PLLI (플리)",
-    "color": "#6366F1"
-  },
-  {
-    "id": "theboyz",
-    "name": "THE BOYZ",
-    "koName": "더보이즈",
-    "type": "boy",
-    "agency": "원헌드레드",
-    "debutYear": 2017,
-    "fandom": "THE B",
-    "color": "#EF4444"
   },
   {
     "id": "blackpink",
@@ -199,16 +169,6 @@
     "color": "#0EA5E9"
   },
   {
-    "id": "newjeans",
-    "name": "NewJeans",
-    "koName": "뉴진스",
-    "type": "girl",
-    "agency": "어도어",
-    "debutYear": 2022,
-    "fandom": "버니즈 (Bunnies)",
-    "color": "#2563EB"
-  },
-  {
     "id": "idle",
     "name": "i-dle",
     "koName": "아이들",
@@ -259,16 +219,6 @@
     "color": "#F9A8D4"
   },
   {
-    "id": "kissoflife",
-    "name": "KISS OF LIFE",
-    "koName": "키스오브라이프",
-    "type": "girl",
-    "agency": "S2엔터테인먼트",
-    "debutYear": 2023,
-    "fandom": "KISSY",
-    "color": "#EF4444"
-  },
-  {
     "id": "hearts2hearts",
     "name": "Hearts2Hearts",
     "koName": "하츠투하츠",
@@ -286,15 +236,5 @@
     "debutYear": 2024,
     "fandom": "리마인",
     "color": "#FF8FA3"
-  },
-  {
-    "id": "redvelvet",
-    "name": "Red Velvet",
-    "koName": "레드벨벳",
-    "type": "girl",
-    "agency": "SM",
-    "debutYear": 2014,
-    "fandom": "ReVeluv",
-    "color": "#DC2626"
   }
 ]
