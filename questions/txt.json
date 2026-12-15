@@ -500,5 +500,226 @@
     ],
     "answer": "롤라팔루자",
     "explanation": "2022년 롤라팔루자 시카고에 한국 보이그룹 최초로 출연했어요."
+  },
+  {
+    "id": "txt_m01",
+    "category": "활동",
+    "text": "투모로우바이투게더가 데뷔 다음 날인 2019년 3월 5일 첫 쇼케이스 공연 'STAR in Seoul'을 연 곳은?",
+    "options": [
+      "YES24 라이브홀",
+      "고척스카이돔",
+      "KSPO DOME",
+      "올림픽홀"
+    ],
+    "answer": "YES24 라이브홀",
+    "explanation": "데뷔 쇼케이스 공연 STAR in Seoul은 YES24 라이브홀에서 열렸어요."
+  },
+  {
+    "id": "txt_m02",
+    "category": "활동",
+    "text": "투모로우바이투게더의 첫 월드투어(2022) 이름은?",
+    "options": [
+      "ACT : LOVE SICK",
+      "ACT : SWEET MIRAGE",
+      "ACT : PROMISE",
+      "NEO CITY"
+    ],
+    "answer": "ACT : LOVE SICK",
+    "explanation": "2022년 7월 시작한 첫 월드투어는 ACT : LOVE SICK이에요."
+  },
+  {
+    "id": "txt_m03",
+    "category": "활동",
+    "text": "투모로우바이투게더가 2023년 연 두 번째 월드투어 이름은?",
+    "options": [
+      "ACT : SWEET MIRAGE",
+      "ACT : LOVE SICK",
+      "ACT : PROMISE",
+      "ACT : TOMORROW"
+    ],
+    "answer": "ACT : SWEET MIRAGE",
+    "explanation": "2023년 월드투어는 ACT : SWEET MIRAGE예요."
+  },
+  {
+    "id": "txt_m04",
+    "category": "앨범",
+    "text": "'0X1=LOVESONG (I Know I Love You)'가 타이틀곡인 정규 2집은?",
+    "options": [
+      "혼돈의 장: FREEZE",
+      "혼돈의 장: FIGHT OR ESCAPE",
+      "꿈의 장: MAGIC",
+      "이름의 장: FREEFALL"
+    ],
+    "answer": "혼돈의 장: FREEZE",
+    "explanation": "2021년 5월 정규 2집 《혼돈의 장: FREEZE》의 타이틀곡이에요."
+  },
+  {
+    "id": "txt_m05",
+    "category": "노래",
+    "text": "2024년 4월 발매된 《minisode 3: TOMORROW》의 타이틀곡은?",
+    "options": [
+      "Deja Vu",
+      "Over The Moon",
+      "Chasing That Feeling",
+      "Good Boy Gone Bad"
+    ],
+    "answer": "Deja Vu",
+    "explanation": "《minisode 3: TOMORROW》의 타이틀곡은 Deja Vu예요."
+  },
+  {
+    "id": "txt_m06",
+    "category": "멤버",
+    "text": "연준의 첫 솔로 미니앨범 《NO LABELS: PART 01》(2025)의 타이틀곡은?",
+    "options": [
+      "Talk to You",
+      "GGUM",
+      "Panic",
+      "Ghost Girl"
+    ],
+    "answer": "Talk to You",
+    "explanation": "2025년 11월 발매된 연준의 첫 솔로 미니앨범 타이틀곡은 Talk to You예요."
+  },
+  {
+    "id": "txt_m07",
+    "category": "멤버",
+    "text": "범규가 2025년 3월 발매한 솔로 싱글 앨범의 이름은?",
+    "options": [
+      "Panic",
+      "GGUM",
+      "Talk to You",
+      "Bird of Night"
+    ],
+    "answer": "Panic",
+    "explanation": "범규는 2025년 3월 싱글 앨범 《Panic》을 발매했어요."
+  },
+  {
+    "id": "txt_m08",
+    "category": "앨범",
+    "text": "수빈·범규·태현이 처음으로 작사·작곡에 참여한 곡 'Maze in the Mirror'가 실린 앨범은?",
+    "options": [
+      "꿈의 장: ETERNITY",
+      "꿈의 장: MAGIC",
+      "minisode1 : Blue Hour",
+      "혼돈의 장: FREEZE"
+    ],
+    "answer": "꿈의 장: ETERNITY",
+    "explanation": "Maze in the Mirror는 2020년 《꿈의 장: ETERNITY》 수록곡이에요."
+  },
+  {
+    "id": "txt_m09",
+    "category": "멤버",
+    "text": "수빈이 2020~2021년 KBS 《뮤직뱅크》 MC를 함께 맡은 사람은?",
+    "options": [
+      "오마이걸 아린",
+      "아이브 장원영",
+      "있지 류진",
+      "스테이씨 수민"
+    ],
+    "answer": "오마이걸 아린",
+    "explanation": "수빈은 오마이걸 아린과 뮤직뱅크 MC를 맡아 2020 KBS 연예대상 베스트 커플상을 받았어요."
+  },
+  {
+    "id": "txt_m10",
+    "category": "노래",
+    "text": "투모로우바이투게더가 2023년 조나스 브라더스와 함께 발표한 곡은?",
+    "options": [
+      "Do It Like That",
+      "Back for More",
+      "PS5",
+      "Valley of Lies"
+    ],
+    "answer": "Do It Like That",
+    "explanation": "2023년 7월 조나스 브라더스와 Do It Like That을 발표했어요."
+  },
+  {
+    "id": "txt_m11",
+    "category": "노래",
+    "text": "투모로우바이투게더가 2023년 브라질 가수 아니타(Anitta)와 함께 부른 곡은?",
+    "options": [
+      "Back for More",
+      "Do It Like That",
+      "PS5",
+      "Valley of Lies"
+    ],
+    "answer": "Back for More",
+    "explanation": "2023년 9월 아니타와 Back for More를 발표했어요."
+  },
+  {
+    "id": "txt_m12",
+    "category": "앨범",
+    "text": "투모로우바이투게더가 2023년 7월 발매한 일본 정규 2집은?",
+    "options": [
+      "SWEET",
+      "Still Dreaming",
+      "Chaotic Wonderland",
+      "Starkissed"
+    ],
+    "answer": "SWEET",
+    "explanation": "일본 정규 2집은 2023년 7월 발매된 《SWEET》예요."
+  },
+  {
+    "id": "txt_m13",
+    "category": "노래",
+    "text": "투모로우바이투게더가 부른 드라마 《어느 날 우리 집 현관으로 멸망이 들어왔다》 OST는?",
+    "options": [
+      "Love Sight",
+      "Your Light",
+      "Ring",
+      "Force"
+    ],
+    "answer": "Love Sight",
+    "explanation": "2021년 5월 이 드라마 OST로 Love Sight를 불렀어요."
+  },
+  {
+    "id": "txt_m14",
+    "category": "멤버",
+    "text": "연준이 태어난 해는?",
+    "options": [
+      "1999년",
+      "1998년",
+      "2000년",
+      "2001년"
+    ],
+    "answer": "1999년",
+    "explanation": "연준은 1999년 9월 13일에 태어났어요."
+  },
+  {
+    "id": "txt_m15",
+    "category": "멤버",
+    "text": "연준이 빅히트 이전에 연습생으로 있었던 소속사는?",
+    "options": [
+      "큐브엔터테인먼트",
+      "JYP엔터테인먼트",
+      "YG엔터테인먼트",
+      "플레디스"
+    ],
+    "answer": "큐브엔터테인먼트",
+    "explanation": "연준은 빅히트에 오기 전 큐브엔터테인먼트 연습생이었어요."
+  },
+  {
+    "id": "txt_m16",
+    "category": "노래",
+    "text": "'Happy Fools'(《이름의 장: TEMPTATION》 수록)에 피처링한 미국 래퍼는?",
+    "options": [
+      "Coi Leray",
+      "Iann Dior",
+      "Salem Ilese",
+      "Anitta"
+    ],
+    "answer": "Coi Leray",
+    "explanation": "Happy Fools는 Coi Leray가 피처링한 곡이에요."
+  },
+  {
+    "id": "txt_m17",
+    "category": "멤버",
+    "text": "수빈의 고향은?",
+    "options": [
+      "경기도 안산",
+      "대구",
+      "서울",
+      "경기도 성남"
+    ],
+    "answer": "경기도 안산",
+    "explanation": "수빈은 경기도 안산에서 태어났어요."
   }
 ]

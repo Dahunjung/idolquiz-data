@@ -498,5 +498,226 @@
     ],
     "answer": "정연·지효·채영",
     "explanation": "정연, 지효, 채영이 'TAKEDOWN' 엔딩 크레디트 버전을 불렀어요."
+  },
+  {
+    "id": "twice_m01",
+    "category": "데뷔",
+    "text": "SIXTEEN이 끝난 뒤 박진영이 직접 트와이스에 추가로 합류시킨 멤버는?",
+    "options": [
+      "모모",
+      "사나",
+      "다현",
+      "채영"
+    ],
+    "answer": "모모",
+    "explanation": "모모는 SIXTEEN에서 탈락했지만 박진영이 직접 합류시켰어요."
+  },
+  {
+    "id": "twice_m02",
+    "category": "활동",
+    "text": "트와이스의 첫 단독 콘서트 투어 이름은?",
+    "options": [
+      "TWICELAND",
+      "TWICELIGHTS",
+      "READY TO BE",
+      "III"
+    ],
+    "answer": "TWICELAND",
+    "explanation": "트와이스의 첫 투어는 2017년 2월 서울에서 시작한 'TWICELAND'예요."
+  },
+  {
+    "id": "twice_m03",
+    "category": "노래",
+    "text": "스페셜 앨범 'TWICEcoaster : LANE 2'(2017)의 타이틀곡은?",
+    "options": [
+      "KNOCK KNOCK",
+      "TT",
+      "SIGNAL",
+      "Heart Shaker"
+    ],
+    "answer": "KNOCK KNOCK",
+    "explanation": "'TWICEcoaster : LANE 2'의 타이틀곡은 'KNOCK KNOCK'이에요."
+  },
+  {
+    "id": "twice_m04",
+    "category": "노래",
+    "text": "2017년 12월에 나온 리패키지 앨범 'Merry & Happy'의 타이틀곡은?",
+    "options": [
+      "Heart Shaker",
+      "LIKEY",
+      "KNOCK KNOCK",
+      "YES or YES"
+    ],
+    "answer": "Heart Shaker",
+    "explanation": "'Merry & Happy'의 타이틀곡은 'Heart Shaker'예요."
+  },
+  {
+    "id": "twice_m05",
+    "category": "노래",
+    "text": "미니앨범 'Taste of Love'(2021)의 타이틀곡은?",
+    "options": [
+      "Alcohol-Free",
+      "The Feels",
+      "SCIENTIST",
+      "MORE & MORE"
+    ],
+    "answer": "Alcohol-Free",
+    "explanation": "'Taste of Love'의 타이틀곡은 'Alcohol-Free'예요."
+  },
+  {
+    "id": "twice_m06",
+    "category": "노래",
+    "text": "미니앨범 'With YOU-th'(2024)의 타이틀곡은?",
+    "options": [
+      "ONE SPARK",
+      "SET ME FREE",
+      "Strategy",
+      "Talk that Talk"
+    ],
+    "answer": "ONE SPARK",
+    "explanation": "'With YOU-th'의 타이틀곡은 'ONE SPARK'예요."
+  },
+  {
+    "id": "twice_m07",
+    "category": "노래",
+    "text": "트와이스의 'Strategy'(2024)에 피처링한 미국 래퍼는?",
+    "options": [
+      "메건 디 스탤리언",
+      "니키 미나즈",
+      "카디 비",
+      "도자 캣"
+    ],
+    "answer": "메건 디 스탤리언",
+    "explanation": "'Strategy'에는 메건 디 스탤리언이 피처링했어요."
+  },
+  {
+    "id": "twice_m08",
+    "category": "앨범",
+    "text": "트와이스의 첫 일본 정규 앨범 이름은?",
+    "options": [
+      "BDZ",
+      "&TWICE",
+      "Perfect World",
+      "Celebrate"
+    ],
+    "answer": "BDZ",
+    "explanation": "트와이스의 첫 일본 정규 앨범은 2018년 9월에 나온 'BDZ'예요."
+  },
+  {
+    "id": "twice_m09",
+    "category": "기록",
+    "text": "2016년 멜론뮤직어워드와 MAMA에서 '올해의 노래'를 받은 트와이스의 곡은?",
+    "options": [
+      "CHEER UP",
+      "TT",
+      "OOH-AHH하게",
+      "KNOCK KNOCK"
+    ],
+    "answer": "CHEER UP",
+    "explanation": "'CHEER UP'은 2016년 MMA와 MAMA에서 모두 올해의 노래상을 받았어요."
+  },
+  {
+    "id": "twice_m10",
+    "category": "활동",
+    "text": "트와이스가 2019년에 시작한 첫 월드투어 이름은?",
+    "options": [
+      "TWICELIGHTS",
+      "TWICELAND",
+      "READY TO BE",
+      "THIS IS FOR"
+    ],
+    "answer": "TWICELIGHTS",
+    "explanation": "트와이스의 첫 월드투어는 2019년 'TWICELIGHTS'예요."
+  },
+  {
+    "id": "twice_m11",
+    "category": "활동",
+    "text": "2020년 유튜브 오리지널로 공개된 트와이스 다큐멘터리 시리즈는?",
+    "options": [
+      "TWICE: Seize the Light",
+      "TWICE TV",
+      "Light Up the Sky",
+      "Burn the Stage"
+    ],
+    "answer": "TWICE: Seize the Light",
+    "explanation": "2020년 유튜브 오리지널 다큐 'TWICE: Seize the Light'가 공개됐어요."
+  },
+  {
+    "id": "twice_m12",
+    "category": "멤버",
+    "text": "일본 오사카 출신 트와이스 멤버는?",
+    "options": [
+      "사나",
+      "모모",
+      "미나",
+      "쯔위"
+    ],
+    "answer": "사나",
+    "explanation": "사나는 일본 오사카 덴노지구에서 태어났어요."
+  },
+  {
+    "id": "twice_m13",
+    "category": "멤버",
+    "text": "배우 공승연의 친동생인 트와이스 멤버는?",
+    "options": [
+      "정연",
+      "나연",
+      "지효",
+      "다현"
+    ],
+    "answer": "정연",
+    "explanation": "배우 공승연은 정연의 친언니예요."
+  },
+  {
+    "id": "twice_m14",
+    "category": "노래",
+    "text": "채영의 솔로 데뷔 앨범 'LIL FANTASY vol.1'(2025)의 타이틀곡은?",
+    "options": [
+      "SHOOT (Firecracker)",
+      "Run Away",
+      "ABCD",
+      "Killin' Me Good"
+    ],
+    "answer": "SHOOT (Firecracker)",
+    "explanation": "'LIL FANTASY vol.1'의 타이틀곡은 'SHOOT (Firecracker)'예요."
+  },
+  {
+    "id": "twice_m15",
+    "category": "앨범",
+    "text": "쯔위가 2024년에 발표한 솔로 데뷔 미니앨범 이름은?",
+    "options": [
+      "abouTZU",
+      "ZONE",
+      "NA",
+      "IM NAYEON"
+    ],
+    "answer": "abouTZU",
+    "explanation": "쯔위는 2024년 9월 미니앨범 'abouTZU'로 솔로 데뷔했어요."
+  },
+  {
+    "id": "twice_m16",
+    "category": "앨범",
+    "text": "지효의 솔로 데뷔곡 'Killin' Me Good'이 실린 첫 미니앨범 이름은?",
+    "options": [
+      "ZONE",
+      "abouTZU",
+      "IM NAYEON",
+      "LIL FANTASY vol.1"
+    ],
+    "answer": "ZONE",
+    "explanation": "지효는 2023년 8월 미니앨범 'ZONE'으로 솔로 데뷔했어요."
+  },
+  {
+    "id": "twice_m17",
+    "category": "활동",
+    "text": "다현이 여주인공을 맡은 2025년 영화(대만 영화 리메이크)는?",
+    "options": [
+      "그 시절, 우리가 좋아했던 소녀",
+      "너의 결혼식",
+      "말할 수 없는 비밀",
+      "20세기 소녀"
+    ],
+    "answer": "그 시절, 우리가 좋아했던 소녀",
+    "explanation": "다현은 2025년 2월 개봉한 '그 시절, 우리가 좋아했던 소녀'에서 여주인공을 맡았어요."
   }
 ]

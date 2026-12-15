@@ -448,5 +448,278 @@
     ],
     "answer": "EPISODE 1: ZERO FRONTIER",
     "explanation": "첫 월드투어 'EPISODE 1: ZERO FRONTIER'는 2025년 11월 인천에서 시작했어요."
+  },
+  {
+    "id": "nmixx_m01",
+    "category": "노래",
+    "text": "데뷔 싱글 'AD MARE'에 'O.O'와 함께 실린 곡은?",
+    "options": [
+      "TANK",
+      "DICE",
+      "COOL",
+      "Paxxword"
+    ],
+    "answer": "TANK",
+    "explanation": "'AD MARE'에는 'O.O'와 수록곡 'TANK'가 실렸어요."
+  },
+  {
+    "id": "nmixx_m02",
+    "category": "앨범",
+    "text": "데뷔 싱글 'AD MARE'는 라틴어로 무슨 뜻일까요?",
+    "options": [
+      "바다로",
+      "하늘로",
+      "별을 향해",
+      "새로운 시작"
+    ],
+    "answer": "바다로",
+    "explanation": "'AD MARE'는 라틴어로 '바다로(To The Sea)'라는 뜻이에요."
+  },
+  {
+    "id": "nmixx_m03",
+    "category": "앨범",
+    "text": "첫 미니앨범 'expérgo'는 라틴어로 무슨 뜻일까요?",
+    "options": [
+      "깨어나다",
+      "꿈꾸다",
+      "달리다",
+      "섞이다"
+    ],
+    "answer": "깨어나다",
+    "explanation": "'expérgo'는 라틴어로 '깨어나다(To Wake Up)'라는 뜻이에요."
+  },
+  {
+    "id": "nmixx_m04",
+    "category": "노래",
+    "text": "'expérgo' 발매 일주일 전 선공개된 곡은?",
+    "options": [
+      "Young, Dumb, Stupid",
+      "Roller Coaster",
+      "Soñar (Breaker)",
+      "High Horse"
+    ],
+    "answer": "Young, Dumb, Stupid",
+    "explanation": "'Young, Dumb, Stupid'는 2023년 3월 13일 선공개됐어요."
+  },
+  {
+    "id": "nmixx_m05",
+    "category": "활동",
+    "text": "2022년 엔믹스가 'Hey Gabby!'를 부르며 협업한 드림웍스 애니메이션은?",
+    "options": [
+      "개비의 매직하우스",
+      "슈렉",
+      "쿵푸팬더",
+      "트롤"
+    ],
+    "answer": "개비의 매직하우스",
+    "explanation": "엔믹스는 2022년 드림웍스 '개비의 매직하우스(Gabby's Dollhouse)'와 협업했어요."
+  },
+  {
+    "id": "nmixx_m06",
+    "category": "노래",
+    "text": "엔믹스의 첫 크리스마스 곡은?",
+    "options": [
+      "Funky Glitter Christmas",
+      "Party O'Clock",
+      "Roller Coaster",
+      "DICE"
+    ],
+    "answer": "Funky Glitter Christmas",
+    "explanation": "2022년 11월 첫 크리스마스 곡 'Funky Glitter Christmas'를 발표했어요."
+  },
+  {
+    "id": "nmixx_m07",
+    "category": "노래",
+    "text": "'Party O'Clock'을 작사·작곡한 사람은?",
+    "options": [
+      "박진영",
+      "해원",
+      "릴리",
+      "방시혁"
+    ],
+    "answer": "박진영",
+    "explanation": "'Party O'Clock'은 박진영이 작사·작곡했어요."
+  },
+  {
+    "id": "nmixx_m08",
+    "category": "노래",
+    "text": "'Soñar (Breaker)'가 선공개곡으로 나온 앨범은?",
+    "options": [
+      "Fe3O4: BREAK",
+      "Fe3O4: STICK OUT",
+      "Fe3O4: FORWARD",
+      "expérgo"
+    ],
+    "answer": "Fe3O4: BREAK",
+    "explanation": "'Soñar (Breaker)'는 2024년 1월 'Fe3O4: BREAK'의 선공개곡이에요."
+  },
+  {
+    "id": "nmixx_m09",
+    "category": "기록",
+    "text": "엔믹스에게 첫 써클 디지털 차트 1위를 안긴 곡은?",
+    "options": [
+      "Blue Valentine",
+      "Love Me Like This",
+      "DASH",
+      "KNOW ABOUT ME"
+    ],
+    "answer": "Blue Valentine",
+    "explanation": "'Blue Valentine'은 엔믹스의 첫 써클 디지털 차트 1위 곡이에요."
+  },
+  {
+    "id": "nmixx_m10",
+    "category": "노래",
+    "text": "엔믹스가 박진영, 스트레이 키즈, 있지와 함께 부른 JYP 합동곡은?",
+    "options": [
+      "Like Magic",
+      "Fireworks",
+      "Party O'Clock",
+      "Mexe"
+    ],
+    "answer": "Like Magic",
+    "explanation": "JYP 아티스트들이 함께 부른 'Like Magic'은 2024년 2월 공개됐어요."
+  },
+  {
+    "id": "nmixx_m11",
+    "category": "활동",
+    "text": "2023년 10월 장충체육관에서 열린 엔믹스의 첫 팬콘서트 이름은?",
+    "options": [
+      "NMIXX CHANGE UP: MIXX UNIVERSITY",
+      "NMIXX CHANGE UP: MIXX LAB",
+      "NSWER VACATION",
+      "NICE TO MIXX YOU"
+    ],
+    "answer": "NMIXX CHANGE UP: MIXX UNIVERSITY",
+    "explanation": "첫 팬콘서트 'MIXX UNIVERSITY'는 2023년 10월 장충체육관에서 열렸어요."
+  },
+  {
+    "id": "nmixx_m12",
+    "category": "활동",
+    "text": "2025년 7월 열린 엔믹스의 첫 공식 팬미팅 이름은?",
+    "options": [
+      "NSWER VACATION",
+      "MIXX LAB",
+      "MIXX UNIVERSITY",
+      "ZERO FRONTIER"
+    ],
+    "answer": "NSWER VACATION",
+    "explanation": "첫 공식 팬미팅 'NSWER VACATION'은 2025년 7월 고려대 화정체육관에서 열렸어요."
+  },
+  {
+    "id": "nmixx_m13",
+    "category": "활동",
+    "text": "2023년 미국과 아시아에서 진행한 엔믹스의 쇼케이스 투어 이름은?",
+    "options": [
+      "NICE TO MIXX YOU",
+      "MIXX UNIVERSITY",
+      "ZERO FRONTIER",
+      "CHECKMATE"
+    ],
+    "answer": "NICE TO MIXX YOU",
+    "explanation": "2023년 쇼케이스 투어 'NICE TO MIXX YOU'를 열었어요."
+  },
+  {
+    "id": "nmixx_m14",
+    "category": "활동",
+    "text": "엔믹스의 주간 자체 예능 이름은?",
+    "options": [
+      "PICK NMIXX",
+      "LENIVERSE",
+      "IT'ZZZ",
+      "I-TALK"
+    ],
+    "answer": "PICK NMIXX",
+    "explanation": "'PICK NMIXX'는 2022년부터 이어진 엔믹스의 주간 자체 예능이에요."
+  },
+  {
+    "id": "nmixx_m15",
+    "category": "활동",
+    "text": "엔믹스가 2024년 출연해 화제가 된 NPR 라이브 프로그램의 한국판은?",
+    "options": [
+      "타이니 데스크 코리아",
+      "킬링 보이스",
+      "리무진 서비스",
+      "잇츠 라이브"
+    ],
+    "answer": "타이니 데스크 코리아",
+    "explanation": "엔믹스는 2024년 9월 '타이니 데스크 코리아'에 출연했어요."
+  },
+  {
+    "id": "nmixx_m16",
+    "category": "활동",
+    "text": "2025년 4월 엔믹스가 시구와 축하 공연을 한 대만의 야구장은?",
+    "options": [
+      "타이베이돔",
+      "가오슝돔",
+      "도쿄돔",
+      "고척스카이돔"
+    ],
+    "answer": "타이베이돔",
+    "explanation": "엔믹스는 2025년 4월 27일 타이베이돔에서 시구와 공연을 했어요."
+  },
+  {
+    "id": "nmixx_m17",
+    "category": "멤버",
+    "text": "릴리가 데뷔 전 출연해 최종 4위를 한 오디션 프로그램은?",
+    "options": [
+      "K팝스타 4",
+      "K팝스타 3",
+      "슈퍼스타K 6",
+      "식스틴"
+    ],
+    "answer": "K팝스타 4",
+    "explanation": "릴리는 2014년 SBS 'K팝스타 4'에 출연해 4위를 했어요."
+  },
+  {
+    "id": "nmixx_m18",
+    "category": "멤버",
+    "text": "릴리의 한국 이름은?",
+    "options": [
+      "박진",
+      "박지우",
+      "진솔",
+      "오해원"
+    ],
+    "answer": "박진",
+    "explanation": "릴리의 한국 이름은 박진이에요."
+  },
+  {
+    "id": "nmixx_m19",
+    "category": "멤버",
+    "text": "배이의 본명은?",
+    "options": [
+      "배진솔",
+      "배수지",
+      "배윤아",
+      "배지우"
+    ],
+    "answer": "배진솔",
+    "explanation": "배이의 본명은 배진솔이에요."
+  },
+  {
+    "id": "nmixx_m20",
+    "category": "멤버",
+    "text": "지우가 태어난 해는?",
+    "options": [
+      "2005년",
+      "2004년",
+      "2006년",
+      "2003년"
+    ],
+    "answer": "2005년",
+    "explanation": "지우는 2005년 4월 13일생이에요."
+  },
+  {
+    "id": "nmixx_m21",
+    "category": "멤버",
+    "text": "해원이 태어난 달은?",
+    "options": [
+      "2월",
+      "1월",
+      "10월",
+      "12월"
+    ],
+    "answer": "2월",
+    "explanation": "해원은 2003년 2월 25일생이에요."
   }
 ]

@@ -461,5 +461,265 @@
     ],
     "answer": "I Will Survive",
     "explanation": "'After LIKE'는 글로리아 게이너의 'I Will Survive'를 샘플링했어요."
+  },
+  {
+    "id": "ive_m01",
+    "category": "노래",
+    "text": "첫 정규 앨범 'I've IVE'보다 먼저 공개된 선공개곡은?",
+    "options": [
+      "Kitsch",
+      "Accendio",
+      "ATTITUDE",
+      "Off The Record"
+    ],
+    "answer": "Kitsch",
+    "explanation": "'Kitsch'는 2023년 3월 'I've IVE'에 앞서 선공개됐어요."
+  },
+  {
+    "id": "ive_m02",
+    "category": "노래",
+    "text": "미니앨범 'IVE SWITCH'(2024)에서 '해야 (HEYA)'와 함께 싱글로 내세운 곡은?",
+    "options": [
+      "Accendio",
+      "Kitsch",
+      "Baddie",
+      "ATTITUDE"
+    ],
+    "answer": "Accendio",
+    "explanation": "'IVE SWITCH'는 '해야'와 'Accendio' 두 곡을 싱글로 내세웠어요."
+  },
+  {
+    "id": "ive_m03",
+    "category": "노래",
+    "text": "미니앨범 'IVE EMPATHY'(2025)에서 'REBEL HEART'와 함께 싱글로 내세운 곡은?",
+    "options": [
+      "ATTITUDE",
+      "XOXZ",
+      "Accendio",
+      "Either Way"
+    ],
+    "answer": "ATTITUDE",
+    "explanation": "'IVE EMPATHY'의 싱글은 'REBEL HEART'와 'ATTITUDE'예요."
+  },
+  {
+    "id": "ive_m04",
+    "category": "노래",
+    "text": "다음 중 미니앨범 'I've MINE'(2023)에서 'Baddie'보다 먼저 공개된 싱글은?",
+    "options": [
+      "Either Way",
+      "Kitsch",
+      "Accendio",
+      "ATTITUDE"
+    ],
+    "answer": "Either Way",
+    "explanation": "'I've MINE'은 'Either Way', 'Off The Record', 'Baddie' 세 곡을 싱글로 냈어요."
+  },
+  {
+    "id": "ive_m05",
+    "category": "앨범",
+    "text": "아이브의 첫 일본 미니앨범 이름은?",
+    "options": [
+      "WAVE",
+      "ALIVE",
+      "Be Alright",
+      "ELEVEN"
+    ],
+    "answer": "WAVE",
+    "explanation": "아이브의 첫 일본 미니앨범은 2023년에 나온 'WAVE'예요."
+  },
+  {
+    "id": "ive_m06",
+    "category": "활동",
+    "text": "아이브가 2023년에 연 첫 단독 팬콘서트 투어 이름은?",
+    "options": [
+      "The Prom Queens",
+      "SHOW WHAT I HAVE",
+      "SHOW WHAT I AM",
+      "DIVE INTO IVE"
+    ],
+    "answer": "The Prom Queens",
+    "explanation": "아이브의 첫 팬콘서트 투어는 2023년 'The Prom Queens'예요."
+  },
+  {
+    "id": "ive_m07",
+    "category": "활동",
+    "text": "아이브가 2025년에 시작한 두 번째 월드투어 이름은?",
+    "options": [
+      "SHOW WHAT I AM",
+      "SHOW WHAT I HAVE",
+      "The Prom Queens",
+      "I've IVE"
+    ],
+    "answer": "SHOW WHAT I AM",
+    "explanation": "아이브의 두 번째 월드투어는 2025년 10월 서울에서 시작한 'SHOW WHAT I AM'이에요."
+  },
+  {
+    "id": "ive_m08",
+    "category": "멤버",
+    "text": "프로듀스48에서 최종 1위를 차지한 아이브 멤버는?",
+    "options": [
+      "장원영",
+      "안유진",
+      "가을",
+      "리즈"
+    ],
+    "answer": "장원영",
+    "explanation": "장원영은 2018년 프로듀스48에서 최종 1위를 했어요."
+  },
+  {
+    "id": "ive_m09",
+    "category": "활동",
+    "text": "장원영이 MC를 맡았던 음악방송은?",
+    "options": [
+      "뮤직뱅크",
+      "인기가요",
+      "쇼! 음악중심",
+      "엠카운트다운"
+    ],
+    "answer": "뮤직뱅크",
+    "explanation": "장원영은 2021년 9월부터 2023년 1월까지 KBS '뮤직뱅크' MC였어요."
+  },
+  {
+    "id": "ive_m10",
+    "category": "활동",
+    "text": "안유진이 MC를 맡았던 음악방송은?",
+    "options": [
+      "인기가요",
+      "뮤직뱅크",
+      "쇼! 음악중심",
+      "쇼챔피언"
+    ],
+    "answer": "인기가요",
+    "explanation": "안유진은 2021~2022년 SBS '인기가요' MC를 맡았어요."
+  },
+  {
+    "id": "ive_m11",
+    "category": "활동",
+    "text": "안유진이 출연한 나영석 PD의 tvN 예능은?",
+    "options": [
+      "지구오락실",
+      "신서유기",
+      "놀라운 토요일",
+      "런닝맨"
+    ],
+    "answer": "지구오락실",
+    "explanation": "안유진은 2022년부터 tvN '지구오락실'에 출연했어요."
+  },
+  {
+    "id": "ive_m12",
+    "category": "멤버",
+    "text": "레이가 태어난 일본의 도시는?",
+    "options": [
+      "나고야",
+      "오사카",
+      "도쿄",
+      "후쿠오카"
+    ],
+    "answer": "나고야",
+    "explanation": "레이는 일본 아이치현 나고야에서 태어났어요."
+  },
+  {
+    "id": "ive_m13",
+    "category": "멤버",
+    "text": "레이의 본명은?",
+    "options": [
+      "나오이 레이",
+      "우치나가 에리",
+      "미나토자키 레이",
+      "나카무라 레이"
+    ],
+    "answer": "나오이 레이",
+    "explanation": "레이의 본명은 나오이 레이(直井怜)예요."
+  },
+  {
+    "id": "ive_m14",
+    "category": "노래",
+    "text": "'After LIKE'의 랩 가사를 쓰는 데 참여한 아이브 멤버는?",
+    "options": [
+      "레이",
+      "장원영",
+      "가을",
+      "이서"
+    ],
+    "answer": "레이",
+    "explanation": "레이는 'After LIKE'의 랩 작사에 참여했어요."
+  },
+  {
+    "id": "ive_m15",
+    "category": "멤버",
+    "text": "이서의 본명은?",
+    "options": [
+      "이현서",
+      "이서연",
+      "이지서",
+      "이하서"
+    ],
+    "answer": "이현서",
+    "explanation": "이서의 본명은 이현서예요."
+  },
+  {
+    "id": "ive_m16",
+    "category": "멤버",
+    "text": "8월 31일에 태어난 아이브 멤버는?",
+    "options": [
+      "장원영",
+      "안유진",
+      "가을",
+      "리즈"
+    ],
+    "answer": "장원영",
+    "explanation": "장원영은 2004년 8월 31일생이에요."
+  },
+  {
+    "id": "ive_m17",
+    "category": "앨범",
+    "text": "아이브의 첫 정규 앨범 'I've IVE'가 나온 해는?",
+    "options": [
+      "2023년",
+      "2022년",
+      "2024년",
+      "2021년"
+    ],
+    "answer": "2023년",
+    "explanation": "'I've IVE'는 2023년 4월에 발매됐어요."
+  },
+  {
+    "id": "ive_m18",
+    "category": "앨범",
+    "text": "레이가 작사에 참여한 'Royal'이 실린 아이브의 싱글 앨범은?",
+    "options": [
+      "LOVE DIVE",
+      "ELEVEN",
+      "After LIKE",
+      "I've MINE"
+    ],
+    "answer": "LOVE DIVE",
+    "explanation": "'Royal'은 2022년 싱글 앨범 'LOVE DIVE' 수록곡이에요."
+  },
+  {
+    "id": "ive_m19",
+    "category": "활동",
+    "text": "디즈니 영화 '위시'의 한국어 주제가 '소원을 빌어 (This Wish)'를 부른 아이브 멤버는?",
+    "options": [
+      "안유진",
+      "장원영",
+      "리즈",
+      "가을"
+    ],
+    "answer": "안유진",
+    "explanation": "안유진은 2023년 12월 '위시'의 한국어 주제가를 불렀어요."
+  },
+  {
+    "id": "ive_m20",
+    "category": "멤버",
+    "text": "'럭키비키' 유행어로 잘 알려진 아이브 멤버는?",
+    "options": [
+      "장원영",
+      "안유진",
+      "레이",
+      "이서"
+    ],
+    "answer": "장원영",
+    "explanation": "'럭키비키'는 장원영에게서 시작된 유행어예요."
   }
 ]

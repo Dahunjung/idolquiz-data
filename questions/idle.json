@@ -232,7 +232,7 @@
   {
     "id": "idle_n07",
     "category": "멤버",
-    "text": "대만 타이베이 출신인 아이들 멤버는?",
+    "text": "대만 출신인 아이들 멤버는?",
     "options": [
       "슈화",
       "우기",
@@ -240,7 +240,7 @@
       "미연"
     ],
     "answer": "슈화",
-    "explanation": "슈화는 대만 타이베이 출신이에요."
+    "explanation": "슈화는 대만 타오위안 출신이에요."
   },
   {
     "id": "idle_n08",
@@ -475,5 +475,252 @@
     ],
     "answer": "리퍼블릭 레코드",
     "explanation": "아이들은 2020년 미국 리퍼블릭 레코드와 계약했어요."
+  },
+  {
+    "id": "idle_m01",
+    "category": "활동",
+    "text": "리그 오브 레전드 가상 그룹 K/DA의 'POP/STARS'에 참여한 아이들 멤버는?",
+    "options": [
+      "미연, 소연",
+      "민니, 우기",
+      "소연, 우기",
+      "미연, 슈화"
+    ],
+    "answer": "미연, 소연",
+    "explanation": "2018년 'POP/STARS'에 미연(아리)과 소연(아칼리)이 참여했어요."
+  },
+  {
+    "id": "idle_m02",
+    "category": "활동",
+    "text": "K/DA에서 소연이 목소리를 맡은 챔피언은?",
+    "options": [
+      "아칼리",
+      "아리",
+      "이블린",
+      "카이사"
+    ],
+    "answer": "아칼리",
+    "explanation": "소연은 K/DA에서 아칼리, 미연은 아리를 맡았어요."
+  },
+  {
+    "id": "idle_m03",
+    "category": "멤버",
+    "text": "소연이 2016년 출연한 Mnet 여성 래퍼 서바이벌 프로그램은?",
+    "options": [
+      "언프리티 랩스타 3",
+      "쇼미더머니 5",
+      "고등래퍼",
+      "굿 걸"
+    ],
+    "answer": "언프리티 랩스타 3",
+    "explanation": "소연은 2016년 '언프리티 랩스타 3'에 출연했어요."
+  },
+  {
+    "id": "idle_m04",
+    "category": "노래",
+    "text": "아이들의 첫 디지털 싱글은?",
+    "options": [
+      "한(一)",
+      "Uh-Oh",
+      "LION",
+      "덤디덤디"
+    ],
+    "answer": "한(一)",
+    "explanation": "'한(一)'은 2018년 8월 발표된 첫 디지털 싱글이에요."
+  },
+  {
+    "id": "idle_m05",
+    "category": "노래",
+    "text": "디지털 싱글 'Uh-Oh'가 발표된 해는?",
+    "options": [
+      "2019년",
+      "2018년",
+      "2020년",
+      "2021년"
+    ],
+    "answer": "2019년",
+    "explanation": "'Uh-Oh'는 2019년 6월 두 번째 디지털 싱글로 나왔어요."
+  },
+  {
+    "id": "idle_m06",
+    "category": "노래",
+    "text": "2020년 디지털 싱글 'i'M THE TREND'를 작곡한 멤버는?",
+    "options": [
+      "민니, 우기",
+      "소연, 미연",
+      "미연, 슈화",
+      "소연, 민니"
+    ],
+    "answer": "민니, 우기",
+    "explanation": "'i'M THE TREND'는 민니와 우기가 작곡했어요."
+  },
+  {
+    "id": "idle_m07",
+    "category": "앨범",
+    "text": "아이들의 첫 싱글 앨범은?",
+    "options": [
+      "DUMDi DUMDi",
+      "HEAT",
+      "I trust",
+      "Uh-Oh"
+    ],
+    "answer": "DUMDi DUMDi",
+    "explanation": "2020년 8월 첫 싱글 앨범 'DUMDi DUMDi'를 발매했어요."
+  },
+  {
+    "id": "idle_m08",
+    "category": "노래",
+    "text": "인기 수록곡 'MY BAG'이 실린 앨범은?",
+    "options": [
+      "I NEVER DIE",
+      "I love",
+      "I feel",
+      "I burn"
+    ],
+    "answer": "I NEVER DIE",
+    "explanation": "'MY BAG'은 2022년 정규 1집 'I NEVER DIE'의 수록곡이에요."
+  },
+  {
+    "id": "idle_m09",
+    "category": "앨범",
+    "text": "'퀸카 (Queencard)'가 타이틀곡인 미니앨범은?",
+    "options": [
+      "I feel",
+      "I love",
+      "I SWAY",
+      "I trust"
+    ],
+    "answer": "I feel",
+    "explanation": "'퀸카'는 2023년 5월 미니 6집 'I feel'의 타이틀곡이에요."
+  },
+  {
+    "id": "idle_m10",
+    "category": "노래",
+    "text": "영어 EP 'HEAT'의 수록곡으로 싱글 활동한 곡은?",
+    "options": [
+      "I Want That",
+      "Nobody",
+      "Wife",
+      "Allergy"
+    ],
+    "answer": "I Want That",
+    "explanation": "'I Want That'은 2023년 10월 영어 EP 'HEAT'의 싱글이에요."
+  },
+  {
+    "id": "idle_m11",
+    "category": "멤버",
+    "text": "소연의 2021년 솔로 미니앨범 'Windy'의 타이틀곡은?",
+    "options": [
+      "Beam Beam",
+      "Jelly",
+      "Idle Song",
+      "Drive"
+    ],
+    "answer": "Beam Beam",
+    "explanation": "소연은 2021년 7월 'Windy'를 발매했고 타이틀곡은 'Beam Beam'이에요."
+  },
+  {
+    "id": "idle_m12",
+    "category": "멤버",
+    "text": "우기가 2021년 발표한 첫 솔로 싱글 앨범은?",
+    "options": [
+      "A Page",
+      "YUQ1",
+      "Windy",
+      "MY"
+    ],
+    "answer": "A Page",
+    "explanation": "우기는 2021년 5월 'A Page'로 솔로 데뷔했어요."
+  },
+  {
+    "id": "idle_m13",
+    "category": "활동",
+    "text": "아이들이 2022년 진행한 첫 월드투어 이름은?",
+    "options": [
+      "JUST ME ( )I-DLE",
+      "I am FREE-TY",
+      "iDOL",
+      "I-LAND: WHO AM I"
+    ],
+    "answer": "JUST ME ( )I-DLE",
+    "explanation": "2022년 6월 서울 올림픽홀에서 'JUST ME ( )I-DLE' 월드투어를 시작했어요."
+  },
+  {
+    "id": "idle_m14",
+    "category": "노래",
+    "text": "2023년 소연이 IVE 리즈, aespa 윈터와 함께 부른 곡은?",
+    "options": [
+      "Nobody",
+      "Wife",
+      "Spicy",
+      "Super Lady"
+    ],
+    "answer": "Nobody",
+    "explanation": "소연·리즈·윈터는 2023년 11월 'Nobody'를 발표했어요."
+  },
+  {
+    "id": "idle_m15",
+    "category": "노래",
+    "text": "데뷔곡 'LATATA'를 작사·작곡한 멤버는?",
+    "options": [
+      "소연",
+      "민니",
+      "우기",
+      "미연"
+    ],
+    "answer": "소연",
+    "explanation": "소연은 'LATATA'의 작사·작곡·편곡에 참여했어요."
+  },
+  {
+    "id": "idle_m16",
+    "category": "멤버",
+    "text": "미연과 슈화가 태어난 달은?",
+    "options": [
+      "1월",
+      "5월",
+      "8월",
+      "10월"
+    ],
+    "answer": "1월",
+    "explanation": "미연은 1월 31일, 슈화는 1월 6일생이에요."
+  },
+  {
+    "id": "idle_m17",
+    "category": "멤버",
+    "text": "2021년부터 약 1,000일 동안 Mnet '엠카운트다운' MC를 맡은 멤버는?",
+    "options": [
+      "미연",
+      "소연",
+      "슈화",
+      "민니"
+    ],
+    "answer": "미연",
+    "explanation": "미연은 2021년 2월부터 2023년 11월까지 엠카운트다운 MC를 맡았어요."
+  },
+  {
+    "id": "idle_m18",
+    "category": "멤버",
+    "text": "민니의 첫 솔로 미니앨범 이름은?",
+    "options": [
+      "HER",
+      "MY",
+      "YUQ1",
+      "Windy"
+    ],
+    "answer": "HER",
+    "explanation": "민니는 2025년 1월 미니앨범 'HER'로 솔로 데뷔했어요."
+  },
+  {
+    "id": "idle_m19",
+    "category": "멤버",
+    "text": "미연이 큐브에 오기 전 약 5년간 연습생으로 있던 기획사는?",
+    "options": [
+      "YG",
+      "SM",
+      "JYP",
+      "플레디스"
+    ],
+    "answer": "YG",
+    "explanation": "미연은 중학생 때 YG 오디션에 합격해 약 5년간 연습생 생활을 했어요."
   }
 ]

@@ -451,5 +451,239 @@
     ],
     "answer": "인천",
     "explanation": "투어는 2026년 7월 18~19일 인천 인스파이어 아레나에서 시작했어요."
+  },
+  {
+    "id": "cortis_m01",
+    "category": "데뷔",
+    "text": "코르티스가 정식 데뷔 전인 2025년 8월 11일 뮤직비디오와 함께 먼저 공개한 곡은?",
+    "options": [
+      "GO!",
+      "FaSHioN",
+      "JoyRide",
+      "Lullaby"
+    ],
+    "answer": "GO!",
+    "explanation": "데뷔 앨범의 인트로곡 'GO!'가 2025년 8월 11일 뮤직비디오로 먼저 공개됐어요."
+  },
+  {
+    "id": "cortis_m02",
+    "category": "활동",
+    "text": "코르티스 'GO!' 뮤직비디오를 촬영한 도시는?",
+    "options": [
+      "로스앤젤레스",
+      "뉴욕",
+      "도쿄",
+      "런던"
+    ],
+    "answer": "로스앤젤레스",
+    "explanation": "'GO!' 뮤직비디오는 미국 로스앤젤레스에서 촬영됐어요."
+  },
+  {
+    "id": "cortis_m03",
+    "category": "활동",
+    "text": "코르티스 'GO!' 뮤직비디오의 연출자로 이름을 올린 사람은?",
+    "options": [
+      "멤버 다섯 명 전원",
+      "방시혁",
+      "하이브 레이블즈 영상팀",
+      "해외 유명 감독"
+    ],
+    "answer": "멤버 다섯 명 전원",
+    "explanation": "연습생 시절 직접 만든 영상을 토대로 만들어져 다섯 멤버 모두 공동 연출자로 이름을 올렸어요."
+  },
+  {
+    "id": "cortis_m04",
+    "category": "노래",
+    "text": "2025년 8월 공개된 코르티스 'What You Want' 영어 버전에 피처링한 미국 아티스트는?",
+    "options": [
+      "Teezo Touchdown",
+      "Juicy J",
+      "Pharrell Williams",
+      "Lil Nas X"
+    ],
+    "answer": "Teezo Touchdown",
+    "explanation": "영어 버전 'What You Want (feat. Teezo Touchdown)'은 LA 송캠프 인연으로 만들어졌어요."
+  },
+  {
+    "id": "cortis_m05",
+    "category": "노래",
+    "text": "코르티스 'FaSHioN' 뮤직비디오를 촬영한 나라는?",
+    "options": [
+      "뉴질랜드",
+      "아이슬란드",
+      "캐나다",
+      "노르웨이"
+    ],
+    "answer": "뉴질랜드",
+    "explanation": "'FaSHioN' 뮤직비디오는 뉴질랜드 크라이스트처치 등지에서 촬영됐어요."
+  },
+  {
+    "id": "cortis_m06",
+    "category": "활동",
+    "text": "코르티스의 데뷔 앨범 제작 과정을 담아 2025년 9월 공개된 다큐멘터리 제목은?",
+    "options": [
+      "What We Want",
+      "Color Outside",
+      "Young Creator Crew",
+      "PUT YOUR PHONE DOWN"
+    ],
+    "answer": "What We Want",
+    "explanation": "다큐멘터리 'What We Want'는 LA 송캠프를 중심으로 데뷔 앨범 작업 과정을 담았어요."
+  },
+  {
+    "id": "cortis_m07",
+    "category": "노래",
+    "text": "코르티스가 2026년 2월 삽입곡 'Mention Me'를 부른 소니 픽쳐스 애니메이션 영화는?",
+    "options": [
+      "GOAT",
+      "케이팝 데몬 헌터스",
+      "엘리오",
+      "주토피아 2"
+    ],
+    "answer": "GOAT",
+    "explanation": "'Mention Me'는 소니 픽쳐스 애니메이션 'GOAT'의 삽입곡으로 2026년 2월 13일 공개됐어요."
+  },
+  {
+    "id": "cortis_m08",
+    "category": "노래",
+    "text": "코르티스가 2026년 7월 깜짝 공개한 'MOTION'에 피처링한 힙합 아티스트는?",
+    "options": [
+      "Juicy J",
+      "Teezo Touchdown",
+      "Travis Scott",
+      "Snoop Dogg"
+    ],
+    "answer": "Juicy J",
+    "explanation": "'MOTION (feat. Juicy J)'은 멤피스 힙합 사운드를 재해석한 곡으로 2026년 7월 31일 공개됐어요."
+  },
+  {
+    "id": "cortis_m09",
+    "category": "노래",
+    "text": "코르티스 미니 2집 《GREENGREEN》 발매 당일(2026년 5월 4일) 뮤직비디오가 공개된 수록곡은?",
+    "options": [
+      "TNT",
+      "ACAI",
+      "Blue Lips",
+      "Wassup"
+    ],
+    "answer": "TNT",
+    "explanation": "앨범 발매와 함께 2026년 5월 4일 'TNT' 뮤직비디오가 공개됐어요."
+  },
+  {
+    "id": "cortis_m10",
+    "category": "앨범",
+    "text": "코르티스의 별칭과 같은 제목을 가진 《GREENGREEN》 수록곡은?",
+    "options": [
+      "YOUNGCREATORCREW",
+      "Wassup",
+      "Blue Lips",
+      "TNT"
+    ],
+    "answer": "YOUNGCREATORCREW",
+    "explanation": "《GREENGREEN》에는 코르티스의 별칭과 같은 이름의 곡 'YOUNGCREATORCREW'가 실렸어요."
+  },
+  {
+    "id": "cortis_m11",
+    "category": "앨범",
+    "text": "코르티스 미니 2집 《GREENGREEN》에는 몇 곡이 실렸을까요?",
+    "options": [
+      "4곡",
+      "5곡",
+      "6곡",
+      "8곡"
+    ],
+    "answer": "6곡",
+    "explanation": "《GREENGREEN》에는 'REDRED', 'TNT', 'ACAI' 등 6곡이 실렸어요."
+  },
+  {
+    "id": "cortis_m12",
+    "category": "기록",
+    "text": "코르티스가 2026 MAMA AWARDS에서 '올해의 노래'를 받은 곡은?",
+    "options": [
+      "REDRED",
+      "GO!",
+      "What You Want",
+      "FaSHioN"
+    ],
+    "answer": "REDRED",
+    "explanation": "2026년 11월 오사카 MAMA AWARDS에서 'REDRED'로 대상인 '올해의 노래'를 받았어요."
+  },
+  {
+    "id": "cortis_m13",
+    "category": "기록",
+    "text": "코르티스가 2026 멜론뮤직어워드(MMA)에서 받은 대상 부문은?",
+    "options": [
+      "올해의 레코드",
+      "올해의 노래",
+      "올해의 아티스트",
+      "올해의 앨범"
+    ],
+    "answer": "올해의 레코드",
+    "explanation": "2026년 11월 MMA에서 대상 '올해의 레코드'와 TOP10, 글로벌 TOP10을 받았어요."
+  },
+  {
+    "id": "cortis_m14",
+    "category": "기록",
+    "text": "코르티스가 2026년 3월 '베스트 뉴 아티스트(K-pop)'를 받으며 데뷔 후 첫 미국 시상식 트로피를 안은 시상식은?",
+    "options": [
+      "아이하트라디오 뮤직 어워드",
+      "빌보드 뮤직 어워드",
+      "MTV VMA",
+      "아메리칸 뮤직 어워드"
+    ],
+    "answer": "아이하트라디오 뮤직 어워드",
+    "explanation": "2026년 3월 iHeartRadio 뮤직 어워드에서 베스트 뉴 아티스트(K-pop)를 받았어요."
+  },
+  {
+    "id": "cortis_m15",
+    "category": "기록",
+    "text": "코르티스 데뷔 앨범 《COLOR OUTSIDE THE LINES》가 미국 빌보드 200에 처음 진입한 순위는?",
+    "options": [
+      "5위",
+      "15위",
+      "25위",
+      "35위"
+    ],
+    "answer": "15위",
+    "explanation": "《COLOR OUTSIDE THE LINES》는 2025년 9월 빌보드 200에 15위로 진입했어요."
+  },
+  {
+    "id": "cortis_m16",
+    "category": "멤버",
+    "text": "코르티스 건호가 태어난 해는?",
+    "options": [
+      "2007년",
+      "2008년",
+      "2009년",
+      "2010년"
+    ],
+    "answer": "2009년",
+    "explanation": "건호는 2009년 2월 14일에 태어났어요."
+  },
+  {
+    "id": "cortis_m19",
+    "category": "활동",
+    "text": "코르티스의 일본 첫 단독 공연(2026년 9월)이 열린 곳은?",
+    "options": [
+      "피아 아레나 MM",
+      "도쿄돔",
+      "K아레나 요코하마",
+      "일본 무도관"
+    ],
+    "answer": "피아 아레나 MM",
+    "explanation": "첫 투어 일본 공연은 2026년 9월 4~6일 가나가와 피아 아레나 MM에서 열려 3회 모두 매진됐어요."
+  },
+  {
+    "id": "cortis_m20",
+    "category": "활동",
+    "text": "코르티스가 2026년 10월 무대에 오른 모터스포츠 행사는?",
+    "options": [
+      "F1 싱가포르 그랑프리",
+      "F1 일본 그랑프리",
+      "르망 24시",
+      "F1 모나코 그랑프리"
+    ],
+    "answer": "F1 싱가포르 그랑프리",
+    "explanation": "코르티스는 2026년 10월 9일 F1 싱가포르 그랑프리에서 공연했어요."
   }
 ]

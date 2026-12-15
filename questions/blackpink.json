@@ -475,5 +475,252 @@
     ],
     "answer": "제니",
     "explanation": "2016년 6월 1일 제니가 가장 먼저 공개됐고 리사, 지수, 로제 순으로 공개됐어요."
+  },
+  {
+    "id": "blackpink_m01",
+    "category": "데뷔",
+    "text": "블랙핑크는 어느 그룹 이후 7년 만에 YG에서 데뷔한 걸그룹일까요?",
+    "options": [
+      "2NE1",
+      "빅뱅",
+      "원더걸스",
+      "소녀시대"
+    ],
+    "answer": "2NE1",
+    "explanation": "블랙핑크는 2NE1 이후 7년 만에 YG가 선보인 걸그룹이에요."
+  },
+  {
+    "id": "blackpink_m02",
+    "category": "노래",
+    "text": "제니가 2018년에 발표한 솔로 데뷔곡은?",
+    "options": [
+      "SOLO",
+      "Mantra",
+      "You & Me",
+      "Gone"
+    ],
+    "answer": "SOLO",
+    "explanation": "제니는 2018년 11월 'SOLO'로 솔로 데뷔했어요."
+  },
+  {
+    "id": "blackpink_m03",
+    "category": "앨범",
+    "text": "리사가 2021년에 발표한 솔로 데뷔 싱글 앨범 이름은?",
+    "options": [
+      "LALISA",
+      "Alter Ego",
+      "ME",
+      "R"
+    ],
+    "answer": "LALISA",
+    "explanation": "리사는 2021년 9월 싱글 앨범 'LALISA'로 솔로 데뷔했어요."
+  },
+  {
+    "id": "blackpink_m04",
+    "category": "노래",
+    "text": "솔로 싱글 앨범 수록곡 'Money'를 부른 블랙핑크 멤버는?",
+    "options": [
+      "리사",
+      "제니",
+      "로제",
+      "지수"
+    ],
+    "answer": "리사",
+    "explanation": "'Money'는 리사의 싱글 앨범 'LALISA' 수록곡이에요."
+  },
+  {
+    "id": "blackpink_m05",
+    "category": "앨범",
+    "text": "로제가 2024년 12월에 발표한 첫 정규 앨범 이름은?",
+    "options": [
+      "rosie",
+      "R",
+      "Ruby",
+      "AMORTAGE"
+    ],
+    "answer": "rosie",
+    "explanation": "로제의 첫 정규 앨범은 2024년 12월에 나온 'rosie'예요."
+  },
+  {
+    "id": "blackpink_m06",
+    "category": "앨범",
+    "text": "제니가 2025년 3월에 발표한 첫 정규 앨범 이름은?",
+    "options": [
+      "Ruby",
+      "rosie",
+      "Alter Ego",
+      "SOLO"
+    ],
+    "answer": "Ruby",
+    "explanation": "제니의 첫 정규 앨범은 2025년 3월에 나온 'Ruby'예요."
+  },
+  {
+    "id": "blackpink_m07",
+    "category": "앨범",
+    "text": "리사가 2025년 2월에 발표한 첫 정규 앨범 이름은?",
+    "options": [
+      "Alter Ego",
+      "LALISA",
+      "Ruby",
+      "ME"
+    ],
+    "answer": "Alter Ego",
+    "explanation": "리사의 첫 정규 앨범은 2025년 2월에 나온 'Alter Ego'예요."
+  },
+  {
+    "id": "blackpink_m08",
+    "category": "노래",
+    "text": "지수가 2025년 미니앨범 'AMORTAGE'의 타이틀곡으로 내세운 곡은?",
+    "options": [
+      "earthquake",
+      "꽃 (FLOWER)",
+      "All Eyes On Me",
+      "Mantra"
+    ],
+    "answer": "earthquake",
+    "explanation": "'AMORTAGE'(2025)의 타이틀곡은 'earthquake'예요."
+  },
+  {
+    "id": "blackpink_m09",
+    "category": "활동",
+    "text": "지수가 처음으로 주연을 맡은 2021년 JTBC 드라마는?",
+    "options": [
+      "설강화",
+      "뉴토피아",
+      "아스달 연대기",
+      "더 글로리"
+    ],
+    "answer": "설강화",
+    "explanation": "지수는 JTBC 드라마 '설강화'(2021)에서 첫 주연을 맡았어요."
+  },
+  {
+    "id": "blackpink_m10",
+    "category": "활동",
+    "text": "제니가 연기에 처음 도전한 2023년 HBO 드라마는?",
+    "options": [
+      "디 아이돌 (The Idol)",
+      "화이트 로투스",
+      "유포리아",
+      "웬즈데이"
+    ],
+    "answer": "디 아이돌 (The Idol)",
+    "explanation": "제니는 2023년 HBO 드라마 '디 아이돌'로 연기에 데뷔했어요."
+  },
+  {
+    "id": "blackpink_m11",
+    "category": "활동",
+    "text": "미국 드라마 '화이트 로투스' 시즌 3(2025)에 출연한 블랙핑크 멤버는?",
+    "options": [
+      "리사",
+      "제니",
+      "지수",
+      "로제"
+    ],
+    "answer": "리사",
+    "explanation": "리사는 '화이트 로투스' 시즌 3에서 '묵' 역을 맡았어요."
+  },
+  {
+    "id": "blackpink_m12",
+    "category": "활동",
+    "text": "리사가 댄스 멘토로 출연한 중국 아이치이의 서바이벌 프로그램은?",
+    "options": [
+      "청춘유니 (Youth With You)",
+      "프로듀스 101",
+      "걸스 플래닛 999",
+      "창조영"
+    ],
+    "answer": "청춘유니 (Youth With You)",
+    "explanation": "리사는 중국 서바이벌 '청춘유니' 시즌 2·3에서 댄스 멘토로 활약했어요."
+  },
+  {
+    "id": "blackpink_m13",
+    "category": "활동",
+    "text": "블랙핑크가 2017년 일본 데뷔 쇼케이스를 연 도쿄의 공연장은?",
+    "options": [
+      "닛폰 부도칸",
+      "도쿄돔",
+      "교세라돔",
+      "사이타마 슈퍼아레나"
+    ],
+    "answer": "닛폰 부도칸",
+    "explanation": "블랙핑크는 2017년 7월 닛폰 부도칸에서 일본 데뷔 쇼케이스를 열었어요."
+  },
+  {
+    "id": "blackpink_m14",
+    "category": "노래",
+    "text": "블랙핑크가 2017년 6월에 발표한 첫 디지털 싱글은?",
+    "options": [
+      "마지막처럼",
+      "불장난",
+      "STAY",
+      "휘파람"
+    ],
+    "answer": "마지막처럼",
+    "explanation": "'마지막처럼'은 2017년 6월 22일에 나온 블랙핑크의 첫 단독 디지털 싱글이에요."
+  },
+  {
+    "id": "blackpink_m15",
+    "category": "앨범",
+    "text": "'불장난'과 함께 'STAY'가 실린 블랙핑크의 앨범은?",
+    "options": [
+      "SQUARE TWO",
+      "SQUARE ONE",
+      "SQUARE UP",
+      "KILL THIS LOVE"
+    ],
+    "answer": "SQUARE TWO",
+    "explanation": "'SQUARE TWO'(2016)에는 '불장난'과 'STAY' 두 곡이 실렸어요."
+  },
+  {
+    "id": "blackpink_m16",
+    "category": "노래",
+    "text": "블랙핑크가 셀레나 고메즈와 함께 부른 곡은?",
+    "options": [
+      "Ice Cream",
+      "Sour Candy",
+      "Kiss and Make Up",
+      "Bet You Wanna"
+    ],
+    "answer": "Ice Cream",
+    "explanation": "'Ice Cream'은 2020년 8월 셀레나 고메즈와 함께 발표한 곡이에요."
+  },
+  {
+    "id": "blackpink_m17",
+    "category": "활동",
+    "text": "블랙핑크가 2018년 1월부터 선보인 첫 리얼리티 프로그램은?",
+    "options": [
+      "블핑하우스",
+      "블랙핑크TV",
+      "주간 블핑",
+      "블랙핑크 다이어리"
+    ],
+    "answer": "블핑하우스",
+    "explanation": "블랙핑크의 첫 리얼리티는 2018년 1월 시작한 '블핑하우스(BLACKPINK HOUSE)'예요."
+  },
+  {
+    "id": "blackpink_m18",
+    "category": "활동",
+    "text": "블랙핑크가 2025년에 시작한 월드투어의 이름은?",
+    "options": [
+      "DEADLINE",
+      "BORN PINK",
+      "IN YOUR AREA",
+      "PINK VENOM"
+    ],
+    "answer": "DEADLINE",
+    "explanation": "블랙핑크의 2025년 월드투어 이름은 'DEADLINE'이에요."
+  },
+  {
+    "id": "blackpink_m19",
+    "category": "멤버",
+    "text": "로제가 일곱 살 때부터 자란 호주의 도시는?",
+    "options": [
+      "멜버른",
+      "시드니",
+      "브리즈번",
+      "퍼스"
+    ],
+    "answer": "멜버른",
+    "explanation": "로제는 오클랜드에서 태어나 일곱 살 때 호주 멜버른으로 이사했어요."
   }
 ]

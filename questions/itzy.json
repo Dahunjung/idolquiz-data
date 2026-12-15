@@ -500,5 +500,226 @@
     ],
     "answer": "ITZY? ITZY!",
     "explanation": "데뷔 직후인 2019년 2월 'ITZY? ITZY!'가 첫 방송됐어요."
+  },
+  {
+    "id": "itzy_m01",
+    "category": "앨범",
+    "text": "'SNEAKERS'가 타이틀곡인 미니앨범은?",
+    "options": [
+      "CHECKMATE",
+      "CHESHIRE",
+      "GUESS WHO",
+      "KILL MY DOUBT"
+    ],
+    "answer": "CHECKMATE",
+    "explanation": "'SNEAKERS'는 2022년 7월 미니앨범 'CHECKMATE'의 타이틀곡이에요."
+  },
+  {
+    "id": "itzy_m02",
+    "category": "앨범",
+    "text": "미니앨범 'BORN TO BE'의 타이틀곡은?",
+    "options": [
+      "UNTOUCHABLE",
+      "CAKE",
+      "GOLD",
+      "SNEAKERS"
+    ],
+    "answer": "UNTOUCHABLE",
+    "explanation": "2024년 1월 'BORN TO BE'의 타이틀곡은 'UNTOUCHABLE'이에요."
+  },
+  {
+    "id": "itzy_m03",
+    "category": "노래",
+    "text": "수록곡 'Swipe'와 '#Twenty'가 실린 앨범은?",
+    "options": [
+      "CRAZY IN LOVE",
+      "IT'z ME",
+      "Not Shy",
+      "GOLD"
+    ],
+    "answer": "CRAZY IN LOVE",
+    "explanation": "두 곡은 2021년 첫 정규 앨범 'CRAZY IN LOVE'의 수록곡이에요."
+  },
+  {
+    "id": "itzy_m04",
+    "category": "앨범",
+    "text": "미니앨범 'CHESHIRE'가 발매된 해는?",
+    "options": [
+      "2022년",
+      "2021년",
+      "2023년",
+      "2020년"
+    ],
+    "answer": "2022년",
+    "explanation": "'CHESHIRE'는 2022년 11월 30일 발매됐어요."
+  },
+  {
+    "id": "itzy_m05",
+    "category": "노래",
+    "text": "있지가 2022년 10월 발표한 첫 영어 디지털 싱글은?",
+    "options": [
+      "Boys Like You",
+      "Voltage",
+      "Blah Blah Blah",
+      "RINGO"
+    ],
+    "answer": "Boys Like You",
+    "explanation": "'Boys Like You'는 2022년 10월 발표된 영어 싱글이에요."
+  },
+  {
+    "id": "itzy_m06",
+    "category": "앨범",
+    "text": "있지의 첫 일본 정규 앨범은?",
+    "options": [
+      "RINGO",
+      "Voltage",
+      "Algorhythm",
+      "What'z ITZY"
+    ],
+    "answer": "RINGO",
+    "explanation": "있지는 2023년 10월 일본 첫 정규 앨범 'RINGO'를 발매했어요."
+  },
+  {
+    "id": "itzy_m07",
+    "category": "노래",
+    "text": "있지가 2021년 3월 팬들을 위해 발표한 팬송은?",
+    "options": [
+      "Trust Me (MIDZY)",
+      "Break Ice",
+      "#Twenty",
+      "Kidding Me"
+    ],
+    "answer": "Trust Me (MIDZY)",
+    "explanation": "'Trust Me (MIDZY)'는 2021년 3월 발표된 팬송이에요."
+  },
+  {
+    "id": "itzy_m08",
+    "category": "노래",
+    "text": "있지가 2021년 김신영(다비이모)과 함께 발표한 콜라보 곡은?",
+    "options": [
+      "Break Ice",
+      "Trust Me (MIDZY)",
+      "Swipe",
+      "Mr. Vampire"
+    ],
+    "answer": "Break Ice",
+    "explanation": "2021년 7월 김신영(다비이모)과 'Break Ice'를 발표했어요."
+  },
+  {
+    "id": "itzy_m09",
+    "category": "활동",
+    "text": "2024년 'BORN TO BE' 월드투어 첫 공연이 열린 서울 공연장은?",
+    "options": [
+      "잠실실내체육관",
+      "KSPO DOME",
+      "고척스카이돔",
+      "올림픽홀"
+    ],
+    "answer": "잠실실내체육관",
+    "explanation": "'BORN TO BE' 월드투어는 2024년 2월 잠실실내체육관에서 시작했어요."
+  },
+  {
+    "id": "itzy_m10",
+    "category": "활동",
+    "text": "2019년 11월 첫 쇼케이스 투어 'ITZY? ITZY!'가 시작된 도시는?",
+    "options": [
+      "자카르타",
+      "방콕",
+      "LA",
+      "서울"
+    ],
+    "answer": "자카르타",
+    "explanation": "첫 쇼케이스 투어는 2019년 11월 2일 자카르타에서 시작했어요."
+  },
+  {
+    "id": "itzy_m11",
+    "category": "멤버",
+    "text": "리아의 본명은?",
+    "options": [
+      "최지수",
+      "신유나",
+      "이채령",
+      "황예지"
+    ],
+    "answer": "최지수",
+    "explanation": "리아의 본명은 최지수예요."
+  },
+  {
+    "id": "itzy_m12",
+    "category": "멤버",
+    "text": "리아가 JYP에 들어오기 전 오디션에 합격했지만 가지 않은 기획사는?",
+    "options": [
+      "SM",
+      "YG",
+      "큐브",
+      "하이브"
+    ],
+    "answer": "SM",
+    "explanation": "리아는 14살 때 SM 오디션에 합격했지만 연습생이 되지 않았어요."
+  },
+  {
+    "id": "itzy_m13",
+    "category": "멤버",
+    "text": "채령의 친언니 이채연이 활동한 그룹은?",
+    "options": [
+      "아이즈원",
+      "트와이스",
+      "프로미스나인",
+      "우주소녀"
+    ],
+    "answer": "아이즈원",
+    "explanation": "채령의 언니 이채연은 아이즈원 멤버로 활동했어요."
+  },
+  {
+    "id": "itzy_m14",
+    "category": "멤버",
+    "text": "류진과 함께 2017년 BTS 'Love Yourself' 하이라이트 릴에 출연한 멤버는?",
+    "options": [
+      "유나",
+      "예지",
+      "채령",
+      "리아"
+    ],
+    "answer": "유나",
+    "explanation": "류진과 유나는 데뷔 전 BTS 'Love Yourself' 하이라이트 릴에 출연했어요."
+  },
+  {
+    "id": "itzy_m15",
+    "category": "멤버",
+    "text": "류진이 JYP에 캐스팅된 장소는?",
+    "options": [
+      "GOT7 콘서트",
+      "길거리 버스킹",
+      "댄스 학원",
+      "음악 축제"
+    ],
+    "answer": "GOT7 콘서트",
+    "explanation": "류진은 중학생 때 GOT7 콘서트에서 JYP에 캐스팅됐어요."
+  },
+  {
+    "id": "itzy_m16",
+    "category": "멤버",
+    "text": "'BORN TO BE'에 실린 류진의 솔로곡은?",
+    "options": [
+      "Run Away",
+      "Crown on My Head",
+      "Blossom",
+      "Yet, but"
+    ],
+    "answer": "Run Away",
+    "explanation": "류진의 솔로곡은 'Run Away'예요."
+  },
+  {
+    "id": "itzy_m17",
+    "category": "앨범",
+    "text": "있지가 2025년 11월 발표한 미니앨범은?",
+    "options": [
+      "TUNNEL VISION",
+      "GOLD",
+      "Girls Will Be Girls",
+      "BORN TO BE"
+    ],
+    "answer": "TUNNEL VISION",
+    "explanation": "있지는 2025년 11월 10일 미니앨범 'TUNNEL VISION'을 발매했어요."
   }
 ]

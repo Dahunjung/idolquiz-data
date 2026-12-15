@@ -481,5 +481,239 @@
     ],
     "answer": "거제",
     "explanation": "거제시가 2026년 5월 22일 가장 먼저 홍보대사로 위촉했어요."
+  },
+  {
+    "id": "rescene_m01",
+    "category": "멤버",
+    "text": "리센느 리더 원이의 생일은?",
+    "options": [
+      "5월 25일",
+      "10월 11일",
+      "8월 19일",
+      "11월 29일"
+    ],
+    "answer": "5월 25일",
+    "explanation": "원이는 5월 25일생이에요."
+  },
+  {
+    "id": "rescene_m02",
+    "category": "멤버",
+    "text": "리센느 멤버 중 생일이 11월인 두 사람은?",
+    "options": [
+      "미나미 · 제나",
+      "원이 · 리브",
+      "리브 · 메이",
+      "원이 · 메이"
+    ],
+    "answer": "미나미 · 제나",
+    "explanation": "미나미는 11월 29일, 제나는 11월 27일생이에요."
+  },
+  {
+    "id": "rescene_m03",
+    "category": "멤버",
+    "text": "제나가 데뷔 전 참가한 채널A 오디션 프로그램은?",
+    "options": [
+      "청춘스타",
+      "방과후 설렘",
+      "퀸덤 퍼즐",
+      "걸스플래닛 999"
+    ],
+    "answer": "청춘스타",
+    "explanation": "제나는 채널A '청춘스타' 참가자였어요."
+  },
+  {
+    "id": "rescene_m04",
+    "category": "멤버",
+    "text": "제나가 데뷔 전 비주얼 모델을 맡았던 버추얼 걸그룹은?",
+    "options": [
+      "MAVE:",
+      "PLAVE",
+      "이세계아이돌",
+      "ETERNITY"
+    ],
+    "answer": "MAVE:",
+    "explanation": "제나는 버추얼 그룹 메이브(MAVE:)의 비주얼 모델이었어요."
+  },
+  {
+    "id": "rescene_m05",
+    "category": "앨범",
+    "text": "미니 1집 'SCENEDROME'에서 'LOVE ATTACK'과 함께 더블 타이틀곡이었던 곡은?",
+    "options": [
+      "Pinball",
+      "Glow Up",
+      "Deja Vu",
+      "Heart Drop"
+    ],
+    "answer": "Pinball",
+    "explanation": "'SCENEDROME'은 'LOVE ATTACK'과 'Pinball' 더블 타이틀이에요."
+  },
+  {
+    "id": "rescene_m06",
+    "category": "앨범",
+    "text": "미니 2집 'Glow Up'의 향기 콘셉트는?",
+    "options": [
+      "비누향",
+      "베리",
+      "머스크",
+      "시트러스"
+    ],
+    "answer": "비누향",
+    "explanation": "'Glow Up'은 비누향 콘셉트로 2025년 2월 나왔어요."
+  },
+  {
+    "id": "rescene_m07",
+    "category": "앨범",
+    "text": "리센느의 'Cotton Candy'가 수록된 앨범은?",
+    "options": [
+      "Glow Up",
+      "SCENEDROME",
+      "lip bomb",
+      "PULSE"
+    ],
+    "answer": "Glow Up",
+    "explanation": "'Cotton Candy'는 미니 2집 'Glow Up' 수록곡이에요."
+  },
+  {
+    "id": "rescene_m08",
+    "category": "노래",
+    "text": "2025년 7월 발매된 싱글 'Dearest'의 타이틀곡은?",
+    "options": [
+      "Deja Vu",
+      "Mood",
+      "Runaway",
+      "Heart Drop"
+    ],
+    "answer": "Deja Vu",
+    "explanation": "'Dearest'는 타이틀곡 'Deja Vu'와 'Mood' 두 곡이에요."
+  },
+  {
+    "id": "rescene_m09",
+    "category": "노래",
+    "text": "2026년 4월 8일 발매된 리센느의 첫 디지털 싱글은?",
+    "options": [
+      "Runaway",
+      "Pretty Girl",
+      "With",
+      "Deja Vu"
+    ],
+    "answer": "Runaway",
+    "explanation": "'Runaway'는 2026년 4월 8일 나온 디지털 싱글이에요."
+  },
+  {
+    "id": "rescene_m10",
+    "category": "노래",
+    "text": "리센느가 디즈니 애니메이션 '헥스: 마녀왕국' OST로 커버한 곡은?",
+    "options": [
+      "Magic",
+      "Let It Go",
+      "Bewitched",
+      "Spellbound"
+    ],
+    "answer": "Magic",
+    "explanation": "리센느는 더 카스(The Cars)의 'Magic'을 커버했어요."
+  },
+  {
+    "id": "rescene_m11",
+    "category": "노래",
+    "text": "리센느가 KBS2 드라마 '남주의 첫날밤을 가져버렸다'에 부른 OST는?",
+    "options": [
+      "BamBamBam",
+      "Love Frequency",
+      "Counting Star",
+      "Mood"
+    ],
+    "answer": "BamBamBam",
+    "explanation": "2025년 6월 'BamBamBam(밤밤밤)'을 OST Part 1로 불렀어요."
+  },
+  {
+    "id": "rescene_m12",
+    "category": "기록",
+    "text": "'LOVE ATTACK'이 발매 약 2년 만인 2026년 7월 지상파 첫 1위를 차지한 프로그램은?",
+    "options": [
+      "인기가요",
+      "뮤직뱅크",
+      "쇼! 음악중심",
+      "열린음악회"
+    ],
+    "answer": "인기가요",
+    "explanation": "2026년 7월 26일 SBS '인기가요'에서 지상파 첫 1위를 했어요."
+  },
+  {
+    "id": "rescene_m13",
+    "category": "노래",
+    "text": "그래미 수상 프로듀서 갈란티스가 리믹스한 리센느의 곡은?",
+    "options": [
+      "Busy Boy",
+      "Glow Up",
+      "UhUh",
+      "Runaway"
+    ],
+    "answer": "Busy Boy",
+    "explanation": "2026년 3월 'Busy Boy (Galantis Remix)'가 공개됐어요."
+  },
+  {
+    "id": "rescene_m14",
+    "category": "그룹",
+    "text": "리센느 멤버들을 모티브로 만든 공식 동물 캐릭터의 이름은?",
+    "options": [
+      "레미니",
+      "센니즈",
+      "리마인즈",
+      "향기프렌즈"
+    ],
+    "answer": "레미니",
+    "explanation": "공식 캐릭터 이름은 '레미니(REMINI)'예요."
+  },
+  {
+    "id": "rescene_m15",
+    "category": "기록",
+    "text": "리센느가 2026 KGMA에서 받은 최고 영예상의 이름은?",
+    "options": [
+      "그랜드 아너스 초이스",
+      "올해의 아티스트",
+      "올해의 노래",
+      "베스트 퍼포먼스"
+    ],
+    "answer": "그랜드 아너스 초이스",
+    "explanation": "2026 KGMA에서 '그랜드 아너스 초이스' 포함 4관왕을 했어요."
+  },
+  {
+    "id": "rescene_m16",
+    "category": "그룹",
+    "text": "2026 KGMA에서 베스트 프로듀서상을 받은 리센느 소속사 대표는?",
+    "options": [
+      "이주헌",
+      "박진영",
+      "방시혁",
+      "양현석"
+    ],
+    "answer": "이주헌",
+    "explanation": "더뮤즈엔터테인먼트 이주헌 대표가 베스트 프로듀서상을 받았어요."
+  },
+  {
+    "id": "rescene_m17",
+    "category": "기록",
+    "text": "리센느가 MMA 2026에서 받은 특별상은?",
+    "options": [
+      "핫트렌드",
+      "올해의 신인",
+      "베스트 송라이터",
+      "올해의 레코드"
+    ],
+    "answer": "핫트렌드",
+    "explanation": "MMA 2026에서 핫트렌드상 포함 3관왕을 했어요."
+  },
+  {
+    "id": "rescene_m18",
+    "category": "활동",
+    "text": "리센느가 2025년 2월 홍보대사로 위촉된 단체는?",
+    "options": [
+      "한국청소년연맹",
+      "대한적십자사",
+      "유니세프 한국위원회",
+      "한국관광공사"
+    ],
+    "answer": "한국청소년연맹",
+    "explanation": "리센느는 2025년 한국청소년연맹 홍보대사가 됐어요."
   }
 ]

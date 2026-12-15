@@ -439,19 +439,6 @@
     "explanation": "2025년 11월 싱글 앨범 《FAME》을 발매했어요."
   },
   {
-    "id": "riize_n24",
-    "category": "활동",
-    "text": "라이즈가 2024년 9월 일본 정식 데뷔 때 발매한 싱글은?",
-    "options": [
-      "Lucky",
-      "Talk Saxy",
-      "Fly Up",
-      "Boom Boom Bass"
-    ],
-    "answer": "Lucky",
-    "explanation": "2024년 9월 5일 싱글 《Lucky》로 일본에 정식 데뷔했어요."
-  },
-  {
     "id": "riize_n25",
     "category": "멤버",
     "text": "쇼타로가 태어난 해는?",
@@ -463,5 +450,252 @@
     ],
     "answer": "2000년",
     "explanation": "쇼타로는 2000년 11월 25일생이에요."
+  },
+  {
+    "id": "riize_m01",
+    "category": "노래",
+    "text": "데뷔 전 2023년 8월 선공개되고 데뷔 싱글 《Get A Guitar》에도 실린 곡은?",
+    "options": [
+      "Memories",
+      "Siren",
+      "Talk Saxy",
+      "One Kiss"
+    ],
+    "answer": "Memories",
+    "explanation": "Memories는 2023년 8월 21일 선공개된 뒤 데뷔 싱글에 실렸어요."
+  },
+  {
+    "id": "riize_m02",
+    "category": "노래",
+    "text": "'Love 119'가 샘플링한 원곡은?",
+    "options": [
+      "이지 - 응급실",
+      "버즈 - 가시",
+      "SG워너비 - 내 사람",
+      "MC THE MAX - 잠시만 안녕"
+    ],
+    "answer": "이지 - 응급실",
+    "explanation": "Love 119는 2005년 히트곡인 이지(izi)의 응급실을 샘플링했어요."
+  },
+  {
+    "id": "riize_m03",
+    "category": "멤버",
+    "text": "소희가 2024년 1월부터 정식 MC를 맡은 음악방송은?",
+    "options": [
+      "엠카운트다운",
+      "인기가요",
+      "뮤직뱅크",
+      "쇼! 음악중심"
+    ],
+    "answer": "엠카운트다운",
+    "explanation": "소희는 2024년 1월 Mnet 엠카운트다운 MC로 발탁됐어요."
+  },
+  {
+    "id": "riize_m04",
+    "category": "멤버",
+    "text": "소희와 함께 엠카운트다운 MC로 발탁된 보이넥스트도어 멤버는?",
+    "options": [
+      "재현",
+      "성호",
+      "태산",
+      "운학"
+    ],
+    "answer": "재현",
+    "explanation": "2024년 1월 보이넥스트도어 재현과 소희가 MC로 합류했어요."
+  },
+  {
+    "id": "riize_m05",
+    "category": "활동",
+    "text": "라이즈가 2024년 3월 서울 공연에 게스트로 무대에 선 월드투어의 주인공은?",
+    "options": [
+      "아이유",
+      "태연",
+      "보아",
+      "백현"
+    ],
+    "answer": "아이유",
+    "explanation": "라이즈는 아이유의 H.E.R. 월드투어 서울 공연에 게스트로 출연했어요."
+  },
+  {
+    "id": "riize_m06",
+    "category": "활동",
+    "text": "라이즈의 첫 팬콘서트 투어(2024) 이름은?",
+    "options": [
+      "RIIZING DAY",
+      "RIIZING LOUD",
+      "RIIZE UP",
+      "BRIIZE DAY"
+    ],
+    "answer": "RIIZING DAY",
+    "explanation": "2024년 5월부터 첫 팬콘 투어 RIIZING DAY를 열었어요."
+  },
+  {
+    "id": "riize_m07",
+    "category": "활동",
+    "text": "라이즈의 첫 단독 콘서트 투어(2025) 이름은?",
+    "options": [
+      "RIIZING LOUD",
+      "RIIZING DAY",
+      "ODYSSEY TOUR",
+      "RIIZE THE WORLD"
+    ],
+    "answer": "RIIZING LOUD",
+    "explanation": "2025년 7월 첫 단독 투어 RIIZING LOUD를 시작했어요."
+  },
+  {
+    "id": "riize_m08",
+    "category": "활동",
+    "text": "2025년 7월 라이즈의 첫 단독 콘서트 서울 공연이 열린 곳은?",
+    "options": [
+      "KSPO DOME",
+      "고척스카이돔",
+      "잠실종합운동장 주경기장",
+      "올림픽홀"
+    ],
+    "answer": "KSPO DOME",
+    "explanation": "RIIZING LOUD 서울 공연은 올림픽공원 KSPO DOME에서 열렸어요."
+  },
+  {
+    "id": "riize_m09",
+    "category": "앨범",
+    "text": "다음 중 정규 1집 《ODYSSEY》에 실린 곡은?",
+    "options": [
+      "Bag Bad Back",
+      "Siren",
+      "Impossible",
+      "Talk Saxy"
+    ],
+    "answer": "Bag Bad Back",
+    "explanation": "Bag Bad Back은 2025년 정규 1집 《ODYSSEY》 수록곡이에요."
+  },
+  {
+    "id": "riize_m10",
+    "category": "앨범",
+    "text": "정규 1집 《ODYSSEY》에 실린 곡은 모두 몇 곡일까요?",
+    "options": [
+      "10곡",
+      "8곡",
+      "12곡",
+      "6곡"
+    ],
+    "answer": "10곡",
+    "explanation": "《ODYSSEY》에는 10곡이 실렸어요."
+  },
+  {
+    "id": "riize_m11",
+    "category": "앨범",
+    "text": "《ODYSSEY》 수록곡 'Ember to Solar'의 한국어 제목은?",
+    "options": [
+      "잉걸",
+      "불씨",
+      "노을",
+      "새벽"
+    ],
+    "answer": "잉걸",
+    "explanation": "Ember to Solar의 한국어 제목은 잉걸이에요."
+  },
+  {
+    "id": "riize_m12",
+    "category": "기록",
+    "text": "라이즈는 데뷔 앨범 밀리언셀러를 기록한 SM 가수로, 어느 그룹 이후 처음일까요?",
+    "options": [
+      "H.O.T.",
+      "동방신기",
+      "엑소",
+      "샤이니"
+    ],
+    "answer": "H.O.T.",
+    "explanation": "라이즈는 1996년 H.O.T. 이후 처음으로 데뷔 앨범 100만 장을 넘긴 SM 가수예요."
+  },
+  {
+    "id": "riize_m13",
+    "category": "데뷔",
+    "text": "라이즈는 SM이 어느 그룹 이후 약 7년 만에 선보인 새 보이그룹일까요?",
+    "options": [
+      "NCT",
+      "엑소",
+      "샤이니",
+      "슈퍼주니어"
+    ],
+    "answer": "NCT",
+    "explanation": "라이즈는 2016년 NCT 이후 약 7년 만의 SM 신인 보이그룹이에요."
+  },
+  {
+    "id": "riize_m14",
+    "category": "멤버",
+    "text": "앤톤이 어릴 때부터 연주해 온 악기는?",
+    "options": [
+      "첼로",
+      "바이올린",
+      "피아노",
+      "드럼"
+    ],
+    "answer": "첼로",
+    "explanation": "앤톤은 초등학생 때부터 첼로를 배운 첼리스트 출신이에요."
+  },
+  {
+    "id": "riize_m15",
+    "category": "멤버",
+    "text": "앤톤의 한국 이름은?",
+    "options": [
+      "이찬영",
+      "윤찬영",
+      "이상원",
+      "윤앤톤"
+    ],
+    "answer": "이찬영",
+    "explanation": "앤톤의 한국 이름은 이찬영이에요."
+  },
+  {
+    "id": "riize_m16",
+    "category": "멤버",
+    "text": "원빈이 태어난 해는?",
+    "options": [
+      "2002년",
+      "2001년",
+      "2003년",
+      "2000년"
+    ],
+    "answer": "2002년",
+    "explanation": "원빈은 2002년 3월 2일에 태어났어요."
+  },
+  {
+    "id": "riize_m17",
+    "category": "멤버",
+    "text": "은석이 태어난 해는?",
+    "options": [
+      "2001년",
+      "2000년",
+      "2002년",
+      "2003년"
+    ],
+    "answer": "2001년",
+    "explanation": "은석은 2001년 3월 19일에 태어났어요."
+  },
+  {
+    "id": "riize_m18",
+    "category": "노래",
+    "text": "미니 1집 《RIIZING》 발매 전인 2024년 4월 18일 선공개된 곡은?",
+    "options": [
+      "Impossible",
+      "Get A Guitar",
+      "Combo",
+      "Memories"
+    ],
+    "answer": "Impossible",
+    "explanation": "Impossible은 2024년 4월 18일 선공개됐어요."
+  },
+  {
+    "id": "riize_m19",
+    "category": "앨범",
+    "text": "'Love 119'와 'Talk Saxy'가 함께 실린 앨범은?",
+    "options": [
+      "RIIZING",
+      "Get A Guitar",
+      "ODYSSEY",
+      "RIIZING : Epilogue"
+    ],
+    "answer": "RIIZING",
+    "explanation": "두 곡 모두 2024년 미니 1집 《RIIZING》에 실렸어요."
   }
 ]

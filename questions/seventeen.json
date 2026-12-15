@@ -501,5 +501,239 @@
     ],
     "answer": "GOING SEVENTEEN",
     "explanation": "세븐틴의 대표 자체 예능은 'GOING SEVENTEEN(고잉 세븐틴)'이다."
+  },
+  {
+    "id": "seventeen_m01",
+    "category": "앨범",
+    "text": "'아주 NICE'가 타이틀곡인 세븐틴의 앨범은?",
+    "options": [
+      "love&letter 리패키지",
+      "BOYS BE",
+      "Going Seventeen",
+      "Al1"
+    ],
+    "answer": "love&letter 리패키지",
+    "explanation": "'아주 NICE'는 2016년 7월 정규 1집 리패키지 앨범의 타이틀곡이에요."
+  },
+  {
+    "id": "seventeen_m02",
+    "category": "앨범",
+    "text": "'BOOMBOOM'이 타이틀곡인 세븐틴의 미니앨범(2016)은?",
+    "options": [
+      "Going Seventeen",
+      "Al1",
+      "BOYS BE",
+      "17 CARAT"
+    ],
+    "answer": "Going Seventeen",
+    "explanation": "'BOOMBOOM'은 2016년 12월 미니 3집 'Going Seventeen'의 타이틀곡이에요."
+  },
+  {
+    "id": "seventeen_m03",
+    "category": "앨범",
+    "text": "'고맙다'가 타이틀곡인 세븐틴의 스페셜 앨범(2018)은?",
+    "options": [
+      "Director's Cut",
+      "You Make My Day",
+      "TEEN, AGE",
+      "SECTOR 17"
+    ],
+    "answer": "Director's Cut",
+    "explanation": "'고맙다'는 2018년 2월 스페셜 앨범 'Director's Cut'의 타이틀곡이에요."
+  },
+  {
+    "id": "seventeen_m04",
+    "category": "앨범",
+    "text": "'어쩌나 (Oh My!)'가 타이틀곡인 세븐틴의 미니앨범(2018)은?",
+    "options": [
+      "You Make My Day",
+      "You Made My Dawn",
+      "An Ode",
+      "Semicolon"
+    ],
+    "answer": "You Make My Day",
+    "explanation": "'어쩌나'는 2018년 7월 미니앨범 'You Make My Day'의 타이틀곡이에요."
+  },
+  {
+    "id": "seventeen_m05",
+    "category": "앨범",
+    "text": "'독: Fear'가 타이틀곡인 세븐틴 정규 3집(2019)은?",
+    "options": [
+      "An Ode",
+      "TEEN, AGE",
+      "Face the Sun",
+      "love&letter"
+    ],
+    "answer": "An Ode",
+    "explanation": "'독: Fear'는 2019년 9월 정규 3집 'An Ode'의 타이틀곡이에요."
+  },
+  {
+    "id": "seventeen_m06",
+    "category": "앨범",
+    "text": "'_WORLD'가 타이틀곡인 세븐틴의 리패키지 앨범(2022)은?",
+    "options": [
+      "SECTOR 17",
+      "Face the Sun",
+      "FML",
+      "Semicolon"
+    ],
+    "answer": "SECTOR 17",
+    "explanation": "'_WORLD'는 2022년 7월 정규 4집 리패키지 'SECTOR 17'의 타이틀곡이에요."
+  },
+  {
+    "id": "seventeen_m07",
+    "category": "앨범",
+    "text": "'MAESTRO'가 타이틀곡인 세븐틴의 베스트 앨범(2024)은?",
+    "options": [
+      "17 IS RIGHT HERE",
+      "SPILL THE FEELS",
+      "SEVENTEENTH HEAVEN",
+      "FML"
+    ],
+    "answer": "17 IS RIGHT HERE",
+    "explanation": "'MAESTRO'는 2024년 4월 베스트 앨범 '17 IS RIGHT HERE'의 타이틀곡이에요."
+  },
+  {
+    "id": "seventeen_m08",
+    "category": "노래",
+    "text": "세븐틴의 첫 영어 싱글(2022)은?",
+    "options": [
+      "Darl+ing",
+      "HOT",
+      "_WORLD",
+      "Ready to love"
+    ],
+    "answer": "Darl+ing",
+    "explanation": "'Darl+ing'은 2022년 4월 나온 세븐틴의 첫 영어 디지털 싱글이에요."
+  },
+  {
+    "id": "seventeen_m09",
+    "category": "활동",
+    "text": "세븐틴이 2018년 일본 정식 데뷔 때 발매한 앨범은?",
+    "options": [
+      "WE MAKE YOU",
+      "24H",
+      "DREAM",
+      "Always Yours"
+    ],
+    "answer": "WE MAKE YOU",
+    "explanation": "세븐틴은 2018년 5월 미니앨범 'WE MAKE YOU'로 일본에 정식 데뷔했어요."
+  },
+  {
+    "id": "seventeen_m10",
+    "category": "노래",
+    "text": "부석순 싱글 'SECOND WIND'(2023)의 타이틀곡 '파이팅 해야지'에 피처링한 가수는?",
+    "options": [
+      "이영지",
+      "아이유",
+      "비비",
+      "이찬혁"
+    ],
+    "answer": "이영지",
+    "explanation": "'파이팅 해야지 (Feat. 이영지)'는 2023년 2월 부석순의 타이틀곡이에요."
+  },
+  {
+    "id": "seventeen_m11",
+    "category": "활동",
+    "text": "세븐틴 정한과 원우가 2024년 유닛으로 발표한 싱글 앨범은?",
+    "options": [
+      "THIS MAN",
+      "BEAM",
+      "HYPE VIBES",
+      "SECOND WIND"
+    ],
+    "answer": "THIS MAN",
+    "explanation": "정한X원우는 2024년 6월 싱글 앨범 'THIS MAN'을 냈어요."
+  },
+  {
+    "id": "seventeen_m12",
+    "category": "노래",
+    "text": "호시X우지 싱글 'BEAM'(2025)의 타이틀곡은?",
+    "options": [
+      "동갑내기",
+      "거침없이",
+      "파이팅 해야지",
+      "음악의 신"
+    ],
+    "answer": "동갑내기",
+    "explanation": "호시X우지는 2025년 3월 싱글 1집 'BEAM'을 타이틀곡 '동갑내기 (96ers)'로 냈어요."
+  },
+  {
+    "id": "seventeen_m13",
+    "category": "활동",
+    "text": "세븐틴이 2024년 6월 첫 '청년 친선대사'로 임명된 국제기구는?",
+    "options": [
+      "유네스코",
+      "유니세프",
+      "세계보건기구",
+      "유엔난민기구"
+    ],
+    "answer": "유네스코",
+    "explanation": "세븐틴은 2024년 6월 유네스코 최초의 청년 친선대사가 됐어요."
+  },
+  {
+    "id": "seventeen_m14",
+    "category": "활동",
+    "text": "세븐틴의 첫 월드투어(2017) 이름은?",
+    "options": [
+      "DIAMOND EDGE",
+      "ODE TO YOU",
+      "BE THE SUN",
+      "FOLLOW"
+    ],
+    "answer": "DIAMOND EDGE",
+    "explanation": "세븐틴의 첫 월드투어는 2017년 'DIAMOND EDGE'예요."
+  },
+  {
+    "id": "seventeen_m15",
+    "category": "멤버",
+    "text": "세븐틴 노래 대부분의 작사·작곡·프로듀싱을 맡아 온 멤버는?",
+    "options": [
+      "우지",
+      "호시",
+      "버논",
+      "에스쿱스"
+    ],
+    "answer": "우지",
+    "explanation": "우지는 세븐틴의 거의 모든 곡을 쓰고 프로듀싱해 왔어요."
+  },
+  {
+    "id": "seventeen_m16",
+    "category": "멤버",
+    "text": "미국 뉴욕에서 태어난 세븐틴 멤버는?",
+    "options": [
+      "버논",
+      "조슈아",
+      "준",
+      "민규"
+    ],
+    "answer": "버논",
+    "explanation": "버논은 1998년 미국 뉴욕에서 태어나 다섯 살 때 한국으로 왔어요."
+  },
+  {
+    "id": "seventeen_m17",
+    "category": "멤버",
+    "text": "데뷔 전 중국에서 아역 배우로 활동했던 세븐틴 멤버는?",
+    "options": [
+      "준",
+      "디에잇",
+      "도겸",
+      "정한"
+    ],
+    "answer": "준",
+    "explanation": "준은 어릴 때부터 중국·홍콩 영화와 광고에 출연한 아역 배우 출신이에요."
+  },
+  {
+    "id": "seventeen_m18",
+    "category": "멤버",
+    "text": "호시가 자신의 상징으로 삼아 '호랑해'라는 인사말까지 만든 동물은?",
+    "options": [
+      "호랑이",
+      "사자",
+      "햄스터",
+      "고양이"
+    ],
+    "answer": "호랑이",
+    "explanation": "호시는 호랑이를 상징으로 삼아 '호랑해'라는 말을 써요."
   }
 ]

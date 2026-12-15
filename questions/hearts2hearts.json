@@ -464,5 +464,252 @@
     ],
     "answer": "닝닝",
     "explanation": "닝닝은 에스파 멤버이고, 유하·주은·이안은 하츠투하츠 멤버예요."
+  },
+  {
+    "id": "hearts2hearts_m01",
+    "category": "노래",
+    "text": "하츠투하츠의 'Pretty Please'가 국내 홍보곡으로 쓰인 게임은?",
+    "options": [
+      "포켓몬 레전즈 Z-A",
+      "마인크래프트",
+      "동물의 숲",
+      "젤다의 전설"
+    ],
+    "answer": "포켓몬 레전즈 Z-A",
+    "explanation": "'Pretty Please'는 '포켓몬 레전즈 Z-A' 협업곡이에요."
+  },
+  {
+    "id": "hearts2hearts_m02",
+    "category": "앨범",
+    "text": "하츠투하츠의 'Apple Pie'가 수록된 앨범은?",
+    "options": [
+      "FOCUS",
+      "The Chase",
+      "Lemon Tang",
+      "STYLE"
+    ],
+    "answer": "FOCUS",
+    "explanation": "'Apple Pie'는 미니 1집 'FOCUS' 수록곡이에요."
+  },
+  {
+    "id": "hearts2hearts_m03",
+    "category": "앨범",
+    "text": "하츠투하츠의 미니 1집 'FOCUS'가 발매된 시기는?",
+    "options": [
+      "2025년 10월",
+      "2025년 6월",
+      "2026년 2월",
+      "2026년 6월"
+    ],
+    "answer": "2025년 10월",
+    "explanation": "'FOCUS'는 2025년 10월 20일 발매됐어요."
+  },
+  {
+    "id": "hearts2hearts_m04",
+    "category": "앨범",
+    "text": "다음 중 미니 2집 'Lemon Tang'에 수록된 곡은?",
+    "options": [
+      "15-LOVE",
+      "Apple Pie",
+      "Flutter",
+      "Butterflies"
+    ],
+    "answer": "15-LOVE",
+    "explanation": "'Lemon Tang'에는 15-LOVE, 처음투성이, Secret Recipe 등이 실렸어요."
+  },
+  {
+    "id": "hearts2hearts_m05",
+    "category": "노래",
+    "text": "'Lemon Tang' 수록곡 '처음투성이'의 영어 제목은?",
+    "options": [
+      "Baby Steps",
+      "First Love",
+      "Brand New",
+      "New Beginning"
+    ],
+    "answer": "Baby Steps",
+    "explanation": "'처음투성이'의 영어 제목은 'Baby Steps'예요."
+  },
+  {
+    "id": "hearts2hearts_m06",
+    "category": "활동",
+    "text": "2026년 팬미팅 투어 'HEARTS 2 HOUSE'의 마지막 공연 도시는?",
+    "options": [
+      "자카르타",
+      "뉴욕",
+      "로스앤젤레스",
+      "도쿄"
+    ],
+    "answer": "자카르타",
+    "explanation": "팬미팅 투어는 2026년 3월 자카르타 공연으로 마무리됐어요."
+  },
+  {
+    "id": "hearts2hearts_m07",
+    "category": "활동",
+    "text": "2026년 11월 도쿄 아리아케 아레나에서 열린 하츠투하츠의 첫 일본 팬 이벤트 이름은?",
+    "options": [
+      "READY! S2U",
+      "HEARTS 2 HOUSE",
+      "ICONIC HEART LIVE",
+      "Chase Our Hearts"
+    ],
+    "answer": "READY! S2U",
+    "explanation": "첫 일본 팬 이벤트 'READY! S2U'에 이틀간 약 3만 명이 모였어요."
+  },
+  {
+    "id": "hearts2hearts_m08",
+    "category": "노래",
+    "text": "하츠투하츠의 첫 영어 곡 'Next Chapter'는 어떤 게임의 10주년 협업곡일까요?",
+    "options": [
+      "아레나 오브 발러",
+      "리그 오브 레전드",
+      "배틀그라운드",
+      "메이플스토리"
+    ],
+    "answer": "아레나 오브 발러",
+    "explanation": "'Next Chapter'는 2026년 10월 '아레나 오브 발러' 10주년 협업곡으로 나왔어요."
+  },
+  {
+    "id": "hearts2hearts_m09",
+    "category": "활동",
+    "text": "2026년 7월 하츠투하츠를 첫 청소년 마약 예방 홍보대사로 위촉한 기관은?",
+    "options": [
+      "대검찰청",
+      "경찰청",
+      "식품의약품안전처",
+      "교육부"
+    ],
+    "answer": "대검찰청",
+    "explanation": "대검찰청이 2026년 7월 1일 첫 청소년 마약 예방 홍보대사로 위촉했어요."
+  },
+  {
+    "id": "hearts2hearts_m10",
+    "category": "활동",
+    "text": "하츠투하츠가 2025년 8월 새 광고 모델로 발탁된 은행은?",
+    "options": [
+      "KB국민은행",
+      "신한은행",
+      "우리은행",
+      "하나은행"
+    ],
+    "answer": "KB국민은행",
+    "explanation": "KB국민은행이 2025년 8월 하츠투하츠를 모델로 선정했어요."
+  },
+  {
+    "id": "hearts2hearts_m11",
+    "category": "활동",
+    "text": "하츠투하츠가 2026년 10월 광고 모델로 발탁된 음료는?",
+    "options": [
+      "칠성사이다 RICH",
+      "포카리스웨트",
+      "코카콜라 제로",
+      "나랑드사이다"
+    ],
+    "answer": "칠성사이다 RICH",
+    "explanation": "롯데칠성음료가 '칠성사이다 RICH' 모델로 하츠투하츠를 발탁했어요."
+  },
+  {
+    "id": "hearts2hearts_m12",
+    "category": "활동",
+    "text": "'캐치! 티니핑' 협업 'STYLE' 뮤직비디오에 등장한 멤버 캐릭터의 이름은?",
+    "options": [
+      "하투하핑",
+      "하츄핑",
+      "에스투핑",
+      "스타일핑"
+    ],
+    "answer": "하투하핑",
+    "explanation": "티니핑 버전 'STYLE' 뮤직비디오에 멤버 캐릭터 '하투하핑'이 나왔어요."
+  },
+  {
+    "id": "hearts2hearts_m13",
+    "category": "기록",
+    "text": "하츠투하츠 'RUDE!'가 AAA 2026에서 받은 상은?",
+    "options": [
+      "베스트 뮤직비디오",
+      "올해의 노래",
+      "베스트 OST",
+      "베스트 퍼포먼스"
+    ],
+    "answer": "베스트 뮤직비디오",
+    "explanation": "'RUDE!'는 AAA 2026 베스트 뮤직비디오상을 받았어요."
+  },
+  {
+    "id": "hearts2hearts_m14",
+    "category": "기록",
+    "text": "하츠투하츠가 2025년 제34회 서울가요대상에서 받은 상은?",
+    "options": [
+      "신인상",
+      "본상",
+      "대상",
+      "OST상"
+    ],
+    "answer": "신인상",
+    "explanation": "제34회 서울가요대상에서 키키와 함께 신인상을 받았어요."
+  },
+  {
+    "id": "hearts2hearts_m15",
+    "category": "기록",
+    "text": "2025 MAMA 어워즈에서 하츠투하츠와 함께 베스트 뉴 아티스트를 받은 보이그룹은?",
+    "options": [
+      "코르티스",
+      "투어스",
+      "보이넥스트도어",
+      "제로베이스원"
+    ],
+    "answer": "코르티스",
+    "explanation": "2025 MAMA 신인상은 코르티스와 하츠투하츠가 받았어요."
+  },
+  {
+    "id": "hearts2hearts_m16",
+    "category": "멤버",
+    "text": "데뷔 직후인 2025년 3월부터 MBC '쇼! 음악중심' MC를 맡은 하츠투하츠 멤버는?",
+    "options": [
+      "에이나",
+      "지우",
+      "이안",
+      "유하"
+    ],
+    "answer": "에이나",
+    "explanation": "에이나는 2025년 3월부터 '쇼! 음악중심' MC로 활동했어요."
+  },
+  {
+    "id": "hearts2hearts_m17",
+    "category": "멤버",
+    "text": "하츠투하츠 멤버 중 맏언니는?",
+    "options": [
+      "카르멘",
+      "지우",
+      "유하",
+      "스텔라"
+    ],
+    "answer": "카르멘",
+    "explanation": "카르멘이 2006년 3월생으로 맏언니예요."
+  },
+  {
+    "id": "hearts2hearts_m18",
+    "category": "멤버",
+    "text": "하츠투하츠 카르멘의 본명은?",
+    "options": [
+      "Nyoman Ayu Carmenita",
+      "Kadek Ayu Carmenita",
+      "Ni Luh Carmen",
+      "Putu Carmen Dewi"
+    ],
+    "answer": "Nyoman Ayu Carmenita",
+    "explanation": "카르멘의 본명은 뇨만 아유 카르메니타(Nyoman Ayu Carmenita)예요."
+  },
+  {
+    "id": "hearts2hearts_m19",
+    "category": "활동",
+    "text": "하츠투하츠가 2026년 3월 '글로벌 스핀 라이브' 무대를 연 LA의 음악 박물관은?",
+    "options": [
+      "그래미 뮤지엄",
+      "할리우드 볼",
+      "디즈니 콘서트홀",
+      "록 앤 롤 명예의 전당"
+    ],
+    "answer": "그래미 뮤지엄",
+    "explanation": "하츠투하츠는 2026년 3월 LA 그래미 뮤지엄에서 '글로벌 스핀 라이브'를 열었어요."
   }
 ]
