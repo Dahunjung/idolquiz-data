@@ -149,5 +149,343 @@
     ],
     "answer": "Given-Taken",
     "image": "images/enhypen_mv1.jpg"
+  },
+  {
+    "id": "enhypen_n01",
+    "category": "데뷔",
+    "text": "엔하이픈의 데뷔 앨범은?",
+    "options": [
+      "BORDER : DAY ONE",
+      "BORDER : CARNIVAL",
+      "DIMENSION : DILEMMA",
+      "MANIFESTO : DAY 1"
+    ],
+    "answer": "BORDER : DAY ONE",
+    "explanation": "2020년 11월 30일 'BORDER : DAY ONE'(타이틀곡 Given-Taken)으로 데뷔했다."
+  },
+  {
+    "id": "enhypen_n02",
+    "category": "데뷔",
+    "text": "엔하이픈이 데뷔한 달은? (2020년)",
+    "options": [
+      "9월",
+      "10월",
+      "11월",
+      "12월"
+    ],
+    "answer": "11월",
+    "explanation": "엔하이픈은 2020년 11월 30일 데뷔했다."
+  },
+  {
+    "id": "enhypen_n03",
+    "category": "데뷔",
+    "text": "엔하이픈을 결성한 서바이벌 'I-LAND'를 방송한 채널은?",
+    "options": [
+      "Mnet",
+      "SBS",
+      "JTBC",
+      "tvN"
+    ],
+    "answer": "Mnet",
+    "explanation": "'I-LAND'는 2020년 Mnet에서 방송됐다."
+  },
+  {
+    "id": "enhypen_n04",
+    "category": "데뷔",
+    "text": "엔하이픈 데뷔 당시 멤버 수는?",
+    "options": [
+      "5명",
+      "6명",
+      "7명",
+      "8명"
+    ],
+    "answer": "7명",
+    "explanation": "정원·희승·제이·제이크·성훈·선우·니키 7명으로 데뷔했다."
+  },
+  {
+    "id": "enhypen_n05",
+    "category": "기록",
+    "text": "엔하이픈이 처음으로 음악방송 1위를 차지한 곡은?",
+    "options": [
+      "Drunk-Dazed",
+      "Given-Taken",
+      "Tamed-Dashed",
+      "FEVER"
+    ],
+    "answer": "Drunk-Dazed",
+    "explanation": "2021년 5월 4일 SBS MTV '더 쇼'에서 'Drunk-Dazed'로 첫 1위를 했다."
+  },
+  {
+    "id": "enhypen_n06",
+    "category": "앨범",
+    "text": "'Drunk-Dazed'가 타이틀곡인 엔하이픈의 앨범은?",
+    "options": [
+      "BORDER : CARNIVAL",
+      "BORDER : DAY ONE",
+      "DIMENSION : DILEMMA",
+      "MANIFESTO : DAY 1"
+    ],
+    "answer": "BORDER : CARNIVAL",
+    "explanation": "'Drunk-Dazed'는 2021년 'BORDER : CARNIVAL'의 타이틀곡이다."
+  },
+  {
+    "id": "enhypen_n07",
+    "category": "앨범",
+    "text": "엔하이픈의 첫 정규앨범은?",
+    "options": [
+      "DIMENSION : DILEMMA",
+      "ROMANCE : UNTOLD",
+      "BORDER : CARNIVAL",
+      "DARK BLOOD"
+    ],
+    "answer": "DIMENSION : DILEMMA",
+    "explanation": "첫 정규앨범은 2021년 10월 'DIMENSION : DILEMMA'다."
+  },
+  {
+    "id": "enhypen_n08",
+    "category": "앨범",
+    "text": "정규 1집 'DIMENSION : DILEMMA'의 타이틀곡은?",
+    "options": [
+      "Tamed-Dashed",
+      "Blessed-Cursed",
+      "Drunk-Dazed",
+      "Given-Taken"
+    ],
+    "answer": "Tamed-Dashed",
+    "explanation": "'DIMENSION : DILEMMA'의 타이틀곡은 'Tamed-Dashed'다."
+  },
+  {
+    "id": "enhypen_n09",
+    "category": "앨범",
+    "text": "리패키지 'DIMENSION : ANSWER'의 타이틀곡은?",
+    "options": [
+      "Blessed-Cursed",
+      "Tamed-Dashed",
+      "Future Perfect (Pass the MIC)",
+      "Bite Me"
+    ],
+    "answer": "Blessed-Cursed",
+    "explanation": "'DIMENSION : ANSWER'(2022)의 타이틀곡은 'Blessed-Cursed'다."
+  },
+  {
+    "id": "enhypen_n10",
+    "category": "앨범",
+    "text": "'MANIFESTO : DAY 1'(2022)의 타이틀곡은?",
+    "options": [
+      "Future Perfect (Pass the MIC)",
+      "Bite Me",
+      "Blessed-Cursed",
+      "Sweet Venom"
+    ],
+    "answer": "Future Perfect (Pass the MIC)",
+    "explanation": "'MANIFESTO : DAY 1'의 타이틀곡은 'Future Perfect (Pass the MIC)'다."
+  },
+  {
+    "id": "enhypen_n11",
+    "category": "앨범",
+    "text": "'Bite Me'가 타이틀곡인 엔하이픈의 앨범은?",
+    "options": [
+      "DARK BLOOD",
+      "ORANGE BLOOD",
+      "MANIFESTO : DAY 1",
+      "ROMANCE : UNTOLD"
+    ],
+    "answer": "DARK BLOOD",
+    "explanation": "'Bite Me'는 2023년 'DARK BLOOD'의 타이틀곡이다."
+  },
+  {
+    "id": "enhypen_n12",
+    "category": "앨범",
+    "text": "'Sweet Venom'이 타이틀곡인 엔하이픈의 앨범은?",
+    "options": [
+      "ORANGE BLOOD",
+      "DARK BLOOD",
+      "ROMANCE : UNTOLD",
+      "DESIRE : UNLEASH"
+    ],
+    "answer": "ORANGE BLOOD",
+    "explanation": "'Sweet Venom'은 2023년 'ORANGE BLOOD'의 타이틀곡이다."
+  },
+  {
+    "id": "enhypen_n13",
+    "category": "앨범",
+    "text": "정규 2집 'ROMANCE : UNTOLD'(2024)의 타이틀곡은?",
+    "options": [
+      "XO (Only If You Say Yes)",
+      "Sweet Venom",
+      "Bite Me",
+      "Bad Desire (With or Without You)"
+    ],
+    "answer": "XO (Only If You Say Yes)",
+    "explanation": "'ROMANCE : UNTOLD'의 타이틀곡은 'XO (Only If You Say Yes)'다."
+  },
+  {
+    "id": "enhypen_n14",
+    "category": "앨범",
+    "text": "'Bad Desire (With or Without You)'가 타이틀곡인 엔하이픈의 앨범은?",
+    "options": [
+      "DESIRE : UNLEASH",
+      "ROMANCE : UNTOLD",
+      "ORANGE BLOOD",
+      "THE SIN : BLISS"
+    ],
+    "answer": "DESIRE : UNLEASH",
+    "explanation": "'Bad Desire (With or Without You)'는 2025년 'DESIRE : UNLEASH'의 타이틀곡이다."
+  },
+  {
+    "id": "enhypen_n15",
+    "category": "앨범",
+    "text": "2026년 8월 발매된 'THE SIN : BLISS'의 타이틀곡은?",
+    "options": [
+      "Bloody Paradise",
+      "Bad Desire (With or Without You)",
+      "XO (Only If You Say Yes)",
+      "Sweet Venom"
+    ],
+    "answer": "Bloody Paradise",
+    "explanation": "8번째 미니앨범 'THE SIN : BLISS'의 타이틀곡은 'Bloody Paradise'다."
+  },
+  {
+    "id": "enhypen_n16",
+    "category": "멤버",
+    "text": "일본 오카야마 출신인 엔하이픈 멤버는?",
+    "options": [
+      "니키",
+      "제이크",
+      "제이",
+      "선우"
+    ],
+    "answer": "니키",
+    "explanation": "니키는 일본 오카야마 출신이다."
+  },
+  {
+    "id": "enhypen_n17",
+    "category": "멤버",
+    "text": "엔하이픈 멤버 중 2005년생 막내는?",
+    "options": [
+      "니키",
+      "정원",
+      "선우",
+      "성훈"
+    ],
+    "answer": "니키",
+    "explanation": "니키는 2005년생으로 막내다."
+  },
+  {
+    "id": "enhypen_n18",
+    "category": "멤버",
+    "text": "미국 시애틀에서 태어난 엔하이픈 멤버는?",
+    "options": [
+      "제이",
+      "제이크",
+      "성훈",
+      "정원"
+    ],
+    "answer": "제이",
+    "explanation": "제이는 미국 시애틀에서 태어났다."
+  },
+  {
+    "id": "enhypen_n19",
+    "category": "멤버",
+    "text": "호주 국적을 함께 가진 엔하이픈 멤버는?",
+    "options": [
+      "제이크",
+      "제이",
+      "니키",
+      "선우"
+    ],
+    "answer": "제이크",
+    "explanation": "제이크는 호주에서 자라 한국·호주 국적을 갖고 있다."
+  },
+  {
+    "id": "enhypen_n20",
+    "category": "멤버",
+    "text": "피겨스케이팅 선수 출신인 엔하이픈 멤버는?",
+    "options": [
+      "성훈",
+      "선우",
+      "정원",
+      "제이"
+    ],
+    "answer": "성훈",
+    "explanation": "성훈은 피겨스케이팅 선수 출신이다."
+  },
+  {
+    "id": "enhypen_n21",
+    "category": "멤버",
+    "text": "엔하이픈 멤버 중 2004년생은?",
+    "options": [
+      "정원",
+      "니키",
+      "선우",
+      "제이"
+    ],
+    "answer": "정원",
+    "explanation": "리더 정원은 2004년생이다."
+  },
+  {
+    "id": "enhypen_n22",
+    "category": "활동",
+    "text": "엔하이픈과 함께 만든 웹툰의 제목은?",
+    "options": [
+      "다크 문: 달의 제단",
+      "전지적 독자 시점",
+      "나 혼자만 레벨업",
+      "신의 탑"
+    ],
+    "answer": "다크 문: 달의 제단",
+    "explanation": "하이브 웹툰 '다크 문: 달의 제단'은 엔하이픈을 모티브로 했다."
+  },
+  {
+    "id": "enhypen_n23",
+    "category": "활동",
+    "text": "엔하이픈이 미국 코첼라 페스티벌 무대에 선 해는?",
+    "options": [
+      "2023년",
+      "2024년",
+      "2025년",
+      "2026년"
+    ],
+    "answer": "2025년",
+    "explanation": "엔하이픈은 2025년 코첼라 무대에 올랐다."
+  },
+  {
+    "id": "enhypen_n24",
+    "category": "활동",
+    "text": "엔하이픈의 자체 예능 이름은?",
+    "options": [
+      "EN-O'CLOCK",
+      "SKZ CODE",
+      "GOING SEVENTEEN",
+      "달려라 방탄"
+    ],
+    "answer": "EN-O'CLOCK",
+    "explanation": "2021년 시작한 자체 예능은 'EN-O'CLOCK(엔어클락)'이다."
+  },
+  {
+    "id": "enhypen_n25",
+    "category": "활동",
+    "text": "엔하이픈의 일본 데뷔 싱글(2021)은?",
+    "options": [
+      "BORDER : 儚い",
+      "定め",
+      "DIMENSION : 閃光",
+      "結 -YOU-"
+    ],
+    "answer": "BORDER : 儚い",
+    "explanation": "2021년 7월 싱글 'BORDER : 儚い'로 일본에 데뷔했다."
+  },
+  {
+    "id": "enhypen_n26",
+    "category": "그룹",
+    "text": "엔하이픈의 그룹 이름은 어떤 기호에서 따왔을까요?",
+    "options": [
+      "하이픈(-)",
+      "앰퍼샌드(&)",
+      "샵(#)",
+      "슬래시(/)"
+    ],
+    "answer": "하이픈(-)",
+    "explanation": "그룹 이름은 연결·발견·성장을 뜻하는 하이픈(-) 기호에서 따왔다."
   }
 ]

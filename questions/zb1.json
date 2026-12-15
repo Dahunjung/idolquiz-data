@@ -138,5 +138,330 @@
     ],
     "answer": "In Bloom",
     "image": "images/zb1_mv1.jpg"
+  },
+  {
+    "id": "zb1_n01",
+    "category": "데뷔",
+    "text": "제로베이스원의 정식 데뷔 날짜는?",
+    "options": [
+      "2023년 7월 10일",
+      "2023년 4월 20일",
+      "2023년 8월 15일",
+      "2023년 6월 22일"
+    ],
+    "answer": "2023년 7월 10일",
+    "explanation": "제로베이스원은 2023년 7월 10일 첫 미니앨범으로 데뷔했어요."
+  },
+  {
+    "id": "zb1_n02",
+    "category": "앨범",
+    "text": "제로베이스원의 데뷔곡 'In Bloom'이 실린 데뷔 앨범은?",
+    "options": [
+      "YOUTH IN THE SHADE",
+      "MELTING POINT",
+      "CINEMA PARADISE",
+      "BLUE PARADISE"
+    ],
+    "answer": "YOUTH IN THE SHADE",
+    "explanation": "데뷔 미니앨범 《YOUTH IN THE SHADE》의 타이틀곡이 'In Bloom'이에요."
+  },
+  {
+    "id": "zb1_n03",
+    "category": "데뷔",
+    "text": "제로베이스원을 탄생시킨 '보이즈 플래닛'을 방송한 채널은?",
+    "options": [
+      "Mnet",
+      "JTBC",
+      "SBS",
+      "KBS2"
+    ],
+    "answer": "Mnet",
+    "explanation": "보이즈 플래닛은 2023년 Mnet에서 방송된 서바이벌 프로그램이에요."
+  },
+  {
+    "id": "zb1_n04",
+    "category": "데뷔",
+    "text": "보이즈 플래닛에서 최종 1위로 제로베이스원에 합류한 멤버는?",
+    "options": [
+      "장하오",
+      "성한빈",
+      "석매튜",
+      "김규빈"
+    ],
+    "answer": "장하오",
+    "explanation": "2023년 4월 보이즈 플래닛 최종회에서 장하오가 1위를 차지했어요."
+  },
+  {
+    "id": "zb1_n05",
+    "category": "데뷔",
+    "text": "보이즈 플래닛 최종 순위 2위로 데뷔한 멤버는?",
+    "options": [
+      "성한빈",
+      "장하오",
+      "김태래",
+      "박건욱"
+    ],
+    "answer": "성한빈",
+    "explanation": "성한빈은 보이즈 플래닛 최종 2위로 제로베이스원 멤버가 됐어요."
+  },
+  {
+    "id": "zb1_n06",
+    "category": "멤버",
+    "text": "제로베이스원의 리더는?",
+    "options": [
+      "성한빈",
+      "김지웅",
+      "석매튜",
+      "김태래"
+    ],
+    "answer": "성한빈",
+    "explanation": "제로베이스원의 리더는 성한빈이에요."
+  },
+  {
+    "id": "zb1_n07",
+    "category": "멤버",
+    "text": "제로베이스원 멤버 중 캐나다에서 태어난 멤버는?",
+    "options": [
+      "석매튜",
+      "리키",
+      "장하오",
+      "김지웅"
+    ],
+    "answer": "석매튜",
+    "explanation": "석매튜는 2002년 캐나다에서 태어났어요."
+  },
+  {
+    "id": "zb1_n08",
+    "category": "멤버",
+    "text": "제로베이스원 멤버 중 가장 나이가 많은 멤버(1998년생)는?",
+    "options": [
+      "김지웅",
+      "성한빈",
+      "장하오",
+      "김태래"
+    ],
+    "answer": "김지웅",
+    "explanation": "김지웅은 1998년 12월 14일생으로 멤버 중 가장 나이가 많아요."
+  },
+  {
+    "id": "zb1_n09",
+    "category": "멤버",
+    "text": "제로베이스원 박건욱이 태어난 해는?",
+    "options": [
+      "2005년",
+      "2003년",
+      "2004년",
+      "2007년"
+    ],
+    "answer": "2005년",
+    "explanation": "박건욱은 2005년 1월 10일생이에요."
+  },
+  {
+    "id": "zb1_n10",
+    "category": "멤버",
+    "text": "성한빈과 김태래가 공통으로 태어난 도시는?",
+    "options": [
+      "천안",
+      "원주",
+      "오산",
+      "대전"
+    ],
+    "answer": "천안",
+    "explanation": "성한빈과 김태래는 모두 충청남도 천안 출생이에요."
+  },
+  {
+    "id": "zb1_n11",
+    "category": "기록",
+    "text": "제로베이스원이 데뷔 후 처음으로 음악방송 1위를 한 프로그램은?",
+    "options": [
+      "더 쇼",
+      "쇼 챔피언",
+      "엠카운트다운",
+      "인기가요"
+    ],
+    "answer": "더 쇼",
+    "explanation": "2023년 7월 18일 SBS M '더 쇼'에서 'In Bloom'으로 첫 1위를 했어요."
+  },
+  {
+    "id": "zb1_n12",
+    "category": "기록",
+    "text": "제로베이스원 데뷔 앨범 《YOUTH IN THE SHADE》가 세운 기록은?",
+    "options": [
+      "K팝 그룹 데뷔 앨범 최초 200만 장 판매",
+      "빌보드 핫 100 1위",
+      "데뷔 앨범 그래미 후보",
+      "오리콘 연간 1위"
+    ],
+    "answer": "K팝 그룹 데뷔 앨범 최초 200만 장 판매",
+    "explanation": "써클차트 기준 200만 장을 넘겨 K팝 그룹 데뷔 앨범 최초 더블 밀리언셀러가 됐어요."
+  },
+  {
+    "id": "zb1_n13",
+    "category": "기록",
+    "text": "제로베이스원이 2023년 멜론뮤직어워드(MMA)에서 받은 상은?",
+    "options": [
+      "올해의 신인상",
+      "올해의 앨범상",
+      "올해의 아티스트상",
+      "올해의 베스트송상"
+    ],
+    "answer": "올해의 신인상",
+    "explanation": "제로베이스원은 2023 멜론뮤직어워드에서 올해의 신인상을 받았어요."
+  },
+  {
+    "id": "zb1_n14",
+    "category": "활동",
+    "text": "제로베이스원의 일본 데뷔 싱글 제목은?",
+    "options": [
+      "ゆらゆら -運命の花-",
+      "PREZENT",
+      "ICONIK",
+      "Only One Story"
+    ],
+    "answer": "ゆらゆら -運命の花-",
+    "explanation": "2024년 3월 일본 첫 싱글 'ゆらゆら -運命の花-'로 일본에 데뷔했어요."
+  },
+  {
+    "id": "zb1_n15",
+    "category": "기록",
+    "text": "제로베이스원의 일본 데뷔 싱글은 오리콘 주간 싱글 랭킹에서 몇 위로 첫 등장했을까요?",
+    "options": [
+      "1위",
+      "2위",
+      "3위",
+      "5위"
+    ],
+    "answer": "1위",
+    "explanation": "'ゆらゆら -運命の花-'는 첫 주 약 30만 장으로 오리콘 주간 싱글 1위에 올랐어요."
+  },
+  {
+    "id": "zb1_n16",
+    "category": "앨범",
+    "text": "제로베이스원 미니앨범 《You had me at HELLO》(2024)의 타이틀곡은?",
+    "options": [
+      "Feel the POP",
+      "GOOD SO BAD",
+      "CRUSH (가시)",
+      "BLUE"
+    ],
+    "answer": "Feel the POP",
+    "explanation": "2024년 5월 발매된 《You had me at HELLO》의 타이틀곡은 'Feel the POP'이에요."
+  },
+  {
+    "id": "zb1_n17",
+    "category": "앨범",
+    "text": "제로베이스원 미니앨범 《CINEMA PARADISE》(2024)의 타이틀곡은?",
+    "options": [
+      "GOOD SO BAD",
+      "Feel the POP",
+      "In Bloom",
+      "ICONIK"
+    ],
+    "answer": "GOOD SO BAD",
+    "explanation": "2024년 8월 26일 발매된 《CINEMA PARADISE》의 타이틀곡은 'GOOD SO BAD'예요."
+  },
+  {
+    "id": "zb1_n18",
+    "category": "앨범",
+    "text": "제로베이스원 미니앨범 《BLUE PARADISE》(2025)의 타이틀곡은?",
+    "options": [
+      "BLUE",
+      "GOOD SO BAD",
+      "Feel the POP",
+      "SLAM DUNK"
+    ],
+    "answer": "BLUE",
+    "explanation": "2025년 2월 24일 발매된 《BLUE PARADISE》의 타이틀곡은 'BLUE'예요."
+  },
+  {
+    "id": "zb1_n19",
+    "category": "앨범",
+    "text": "제로베이스원의 첫 정규 앨범 이름은?",
+    "options": [
+      "NEVER SAY NEVER",
+      "YOUTH IN THE SHADE",
+      "MELTING POINT",
+      "CINEMA PARADISE"
+    ],
+    "answer": "NEVER SAY NEVER",
+    "explanation": "2025년 9월 1일 첫 정규 앨범 《NEVER SAY NEVER》를 발매했어요."
+  },
+  {
+    "id": "zb1_n20",
+    "category": "노래",
+    "text": "제로베이스원 첫 정규 앨범 《NEVER SAY NEVER》의 타이틀곡은?",
+    "options": [
+      "ICONIK",
+      "BLUE",
+      "Feel the POP",
+      "In Bloom"
+    ],
+    "answer": "ICONIK",
+    "explanation": "정규 1집 《NEVER SAY NEVER》의 타이틀곡은 'ICONIK'이에요."
+  },
+  {
+    "id": "zb1_n21",
+    "category": "노래",
+    "text": "제로베이스원이 부른 애니메이션 '포켓몬스터' 오프닝 곡은?",
+    "options": [
+      "Only One Story",
+      "Doctor! Doctor!",
+      "SLAM DUNK",
+      "Now or Never"
+    ],
+    "answer": "Only One Story",
+    "explanation": "'Only One Story'는 2024년 애니메이션 포켓몬스터 오프닝 주제가로 쓰였어요."
+  },
+  {
+    "id": "zb1_n22",
+    "category": "활동",
+    "text": "제로베이스원이 2023년 8월 데뷔 팬콘서트를 연 장소는?",
+    "options": [
+      "고척스카이돔",
+      "KSPO DOME",
+      "잠실실내체육관",
+      "인스파이어 아레나"
+    ],
+    "answer": "고척스카이돔",
+    "explanation": "데뷔 직후인 2023년 8월 15일 고척스카이돔에서 팬콘서트를 열었어요."
+  },
+  {
+    "id": "zb1_n23",
+    "category": "활동",
+    "text": "2023년 9월부터 Mnet '엠카운트다운' MC를 맡은 제로베이스원 멤버는?",
+    "options": [
+      "성한빈",
+      "김지웅",
+      "박건욱",
+      "김규빈"
+    ],
+    "answer": "성한빈",
+    "explanation": "성한빈은 2023년 9월부터 2025년 9월까지 엠카운트다운 MC로 활동했어요."
+  },
+  {
+    "id": "zb1_n24",
+    "category": "그룹",
+    "text": "2026년 2월 웨이크원이 발표한 제로베이스원 5인 체제에 포함되지 않은 멤버는?",
+    "options": [
+      "장하오",
+      "성한빈",
+      "석매튜",
+      "김태래"
+    ],
+    "answer": "장하오",
+    "explanation": "2026년 2월 장하오·리키·김규빈·한유진이 계약을 마치고 성한빈·김지웅·석매튜·김태래·박건욱 5인 체제가 됐어요."
+  },
+  {
+    "id": "zb1_n25",
+    "category": "그룹",
+    "text": "제로베이스원 활동을 마친 장하오·리키·김규빈·한유진이 2026년 재데뷔한 그룹 이름은?",
+    "options": [
+      "앤더블",
+      "알파드라이브원",
+      "클로즈 유어 아이즈",
+      "킥플립"
+    ],
+    "answer": "앤더블",
+    "explanation": "네 멤버는 원 소속사로 돌아가 2026년 5월 앤더블(AND2BLE)로 재데뷔했어요."
   }
 ]

@@ -110,5 +110,343 @@
     ],
     "answer": "첫 만남은 계획대로 되지 않아",
     "image": "images/tws_mv1.jpg"
+  },
+  {
+    "id": "tws_n01",
+    "category": "멤버",
+    "text": "투어스의 리더는 누구일까요?",
+    "options": [
+      "신유",
+      "도훈",
+      "영재",
+      "지훈"
+    ],
+    "answer": "신유",
+    "explanation": "투어스의 리더는 신유예요."
+  },
+  {
+    "id": "tws_n02",
+    "category": "멤버",
+    "text": "투어스 신유의 본명은?",
+    "options": [
+      "신정환",
+      "김도훈",
+      "최영재",
+      "한지훈"
+    ],
+    "answer": "신정환",
+    "explanation": "신유의 본명은 신정환이에요."
+  },
+  {
+    "id": "tws_n03",
+    "category": "멤버",
+    "text": "투어스의 막내(2007년생)는?",
+    "options": [
+      "경민",
+      "지훈",
+      "한진",
+      "영재"
+    ],
+    "answer": "경민",
+    "explanation": "경민은 2007년 10월 2일생으로 투어스의 막내예요."
+  },
+  {
+    "id": "tws_n04",
+    "category": "멤버",
+    "text": "투어스 멤버 중 중국 출신 멤버는?",
+    "options": [
+      "한진",
+      "지훈",
+      "도훈",
+      "경민"
+    ],
+    "answer": "한진",
+    "explanation": "한진은 중국 출신으로 2006년 1월 5일생이에요."
+  },
+  {
+    "id": "tws_n05",
+    "category": "멤버",
+    "text": "투어스 멤버 중 가장 나이가 많은 멤버(2003년생)는?",
+    "options": [
+      "신유",
+      "도훈",
+      "영재",
+      "한진"
+    ],
+    "answer": "신유",
+    "explanation": "신유는 2003년 11월 7일생으로 멤버 중 가장 나이가 많아요."
+  },
+  {
+    "id": "tws_n06",
+    "category": "멤버",
+    "text": "투어스 도훈이 태어난 해는?",
+    "options": [
+      "2005년",
+      "2003년",
+      "2006년",
+      "2007년"
+    ],
+    "answer": "2005년",
+    "explanation": "도훈은 2005년 1월 30일생이에요."
+  },
+  {
+    "id": "tws_n07",
+    "category": "데뷔",
+    "text": "투어스의 데뷔 날짜는?",
+    "options": [
+      "2024년 1월 22일",
+      "2024년 3월 25일",
+      "2023년 11월 7일",
+      "2024년 6월 24일"
+    ],
+    "answer": "2024년 1월 22일",
+    "explanation": "투어스는 2024년 1월 22일 첫 미니앨범으로 데뷔했어요."
+  },
+  {
+    "id": "tws_n08",
+    "category": "앨범",
+    "text": "투어스의 데뷔 미니앨범 이름은?",
+    "options": [
+      "Sparkling Blue",
+      "SUMMER BEAT!",
+      "TRY WITH US",
+      "Last Bell"
+    ],
+    "answer": "Sparkling Blue",
+    "explanation": "데뷔 미니앨범 《Sparkling Blue》의 타이틀곡이 '첫 만남은 계획대로 되지 않아'예요."
+  },
+  {
+    "id": "tws_n09",
+    "category": "노래",
+    "text": "투어스가 데뷔 앨범 발매 전에 먼저 공개한 곡은?",
+    "options": [
+      "OH MYMY : 7s",
+      "hey! hey!",
+      "마지막 축제",
+      "OVERDRIVE"
+    ],
+    "answer": "OH MYMY : 7s",
+    "explanation": "'OH MYMY : 7s'는 데뷔 앨범 《Sparkling Blue》의 선공개곡이에요."
+  },
+  {
+    "id": "tws_n10",
+    "category": "기록",
+    "text": "투어스가 데뷔 후 처음 음악방송 1위를 한 프로그램은?",
+    "options": [
+      "쇼 챔피언",
+      "더 쇼",
+      "인기가요",
+      "뮤직뱅크"
+    ],
+    "answer": "쇼 챔피언",
+    "explanation": "2024년 2월 14일 MBC M '쇼 챔피언'에서 '첫 만남은 계획대로 되지 않아'로 첫 1위를 했어요."
+  },
+  {
+    "id": "tws_n11",
+    "category": "기록",
+    "text": "투어스는 데뷔 며칠 만에 첫 음악방송 1위를 했을까요?",
+    "options": [
+      "23일",
+      "9일",
+      "50일",
+      "100일"
+    ],
+    "answer": "23일",
+    "explanation": "투어스는 데뷔 23일 만인 2024년 2월 14일 첫 1위를 했어요."
+  },
+  {
+    "id": "tws_n12",
+    "category": "앨범",
+    "text": "투어스 미니앨범 《SUMMER BEAT!》(2024)의 타이틀곡은?",
+    "options": [
+      "내가 S면 넌 나의 N이 되어줘",
+      "첫 만남은 계획대로 되지 않아",
+      "마지막 축제",
+      "OVERDRIVE"
+    ],
+    "answer": "내가 S면 넌 나의 N이 되어줘",
+    "explanation": "2024년 6월 발매된 《SUMMER BEAT!》의 타이틀곡은 '내가 S면 넌 나의 N이 되어줘'예요."
+  },
+  {
+    "id": "tws_n13",
+    "category": "노래",
+    "text": "투어스가 《SUMMER BEAT!》 발매 전에 먼저 공개한 곡은?",
+    "options": [
+      "hey! hey!",
+      "OH MYMY : 7s",
+      "BFF",
+      "Comma,"
+    ],
+    "answer": "hey! hey!",
+    "explanation": "'hey! hey!'는 2024년 6월 5일 먼저 공개된 《SUMMER BEAT!》 수록곡이에요."
+  },
+  {
+    "id": "tws_n14",
+    "category": "앨범",
+    "text": "투어스의 첫 싱글 앨범(2024년 11월) 이름은?",
+    "options": [
+      "Last Bell",
+      "TO US",
+      "play hard",
+      "NO TRAGEDY"
+    ],
+    "answer": "Last Bell",
+    "explanation": "2024년 11월 25일 첫 싱글 《Last Bell》을 발매했어요."
+  },
+  {
+    "id": "tws_n15",
+    "category": "노래",
+    "text": "투어스 싱글 《Last Bell》의 타이틀곡은?",
+    "options": [
+      "마지막 축제",
+      "너의 이름",
+      "점 대신 쉼표를 그려",
+      "hey! hey!"
+    ],
+    "answer": "마지막 축제",
+    "explanation": "《Last Bell》의 타이틀곡은 '마지막 축제'예요."
+  },
+  {
+    "id": "tws_n16",
+    "category": "노래",
+    "text": "투어스의 '마지막 축제'는 어느 가수의 1993년 곡을 재해석한 노래일까요?",
+    "options": [
+      "서태지와 아이들",
+      "신승훈",
+      "듀스",
+      "015B"
+    ],
+    "answer": "서태지와 아이들",
+    "explanation": "'마지막 축제'는 서태지와 아이들의 1993년 곡을 투어스 색으로 재해석했어요."
+  },
+  {
+    "id": "tws_n17",
+    "category": "앨범",
+    "text": "투어스 미니앨범 《play hard》(2025)의 타이틀곡은?",
+    "options": [
+      "OVERDRIVE",
+      "널 따라가 (You, You)",
+      "마지막 축제",
+      "내가 S면 넌 나의 N이 되어줘"
+    ],
+    "answer": "OVERDRIVE",
+    "explanation": "2025년 10월 발매된 《play hard》의 타이틀곡은 'OVERDRIVE'예요."
+  },
+  {
+    "id": "tws_n18",
+    "category": "활동",
+    "text": "투어스 'OVERDRIVE' 안무로 크게 유행한 챌린지 이름은?",
+    "options": [
+      "앙탈 챌린지",
+      "포인트 챌린지",
+      "뚝딱 챌린지",
+      "하트 챌린지"
+    ],
+    "answer": "앙탈 챌린지",
+    "explanation": "'OVERDRIVE' 안무를 활용한 '앙탈 챌린지'가 크게 유행했어요."
+  },
+  {
+    "id": "tws_n19",
+    "category": "앨범",
+    "text": "투어스 미니앨범 《NO TRAGEDY》(2026)의 타이틀곡은?",
+    "options": [
+      "널 따라가 (You, You)",
+      "OVERDRIVE",
+      "다시 만난 오늘",
+      "마지막 축제"
+    ],
+    "answer": "널 따라가 (You, You)",
+    "explanation": "2026년 4월 27일 발매된 《NO TRAGEDY》의 타이틀곡은 '널 따라가 (You, You)'예요."
+  },
+  {
+    "id": "tws_n20",
+    "category": "활동",
+    "text": "투어스의 일본 데뷔 싱글 제목은?",
+    "options": [
+      "はじめまして",
+      "SODA SODA",
+      "Bloom",
+      "TO US"
+    ],
+    "answer": "はじめまして",
+    "explanation": "2025년 7월 일본 싱글 'はじめまして'로 일본에 데뷔해 오리콘 주간 싱글 1위를 했어요."
+  },
+  {
+    "id": "tws_n21",
+    "category": "기록",
+    "text": "투어스가 2024년 멜론뮤직어워드(MMA)에서 받은 상은?",
+    "options": [
+      "올해의 신인상",
+      "올해의 앨범상",
+      "올해의 아티스트상",
+      "올해의 레코드상"
+    ],
+    "answer": "올해의 신인상",
+    "explanation": "투어스는 2024 멜론뮤직어워드에서 올해의 신인상을 받았어요."
+  },
+  {
+    "id": "tws_n22",
+    "category": "활동",
+    "text": "투어스가 데뷔 직전 전속 모델로 발탁된 음료 브랜드는?",
+    "options": [
+      "밀키스",
+      "칠성사이다",
+      "포카리스웨트",
+      "코카콜라"
+    ],
+    "answer": "밀키스",
+    "explanation": "투어스는 정식 데뷔 전인 2024년 1월 롯데칠성 밀키스 모델로 발탁됐어요."
+  },
+  {
+    "id": "tws_n23",
+    "category": "활동",
+    "text": "투어스의 첫 단독 콘서트(2025년 6월, 잠실실내체육관) 이름은?",
+    "options": [
+      "24/7:WITH:US",
+      "42:CLUB",
+      "SPARKLING BLUE",
+      "Last Bell"
+    ],
+    "answer": "24/7:WITH:US",
+    "explanation": "2025년 6월 20~22일 잠실실내체육관에서 첫 단독 콘서트 '24/7:WITH:US'를 열었어요."
+  },
+  {
+    "id": "tws_n24",
+    "category": "활동",
+    "text": "2025년 3월부터 MBC '쇼! 음악중심' MC를 맡은 투어스 멤버는?",
+    "options": [
+      "도훈",
+      "신유",
+      "경민",
+      "한진"
+    ],
+    "answer": "도훈",
+    "explanation": "도훈은 2025년 3월부터 2026년 8월까지 음악중심 MC로 활동했어요."
+  },
+  {
+    "id": "tws_n25",
+    "category": "활동",
+    "text": "2025년 가을 SBS '인기가요' 새 MC로 발탁된 투어스 멤버는?",
+    "options": [
+      "신유",
+      "도훈",
+      "영재",
+      "지훈"
+    ],
+    "answer": "신유",
+    "explanation": "신유는 2025년 9월 IVE 이서, &TEAM 의주와 함께 인기가요 새 MC로 발탁됐어요."
+  },
+  {
+    "id": "tws_n26",
+    "category": "그룹",
+    "text": "투어스가 자신들의 음악 장르를 부르는 이름은?",
+    "options": [
+      "보이후드 팝",
+      "틴 크러시",
+      "하이틴 록",
+      "청춘 힙합"
+    ],
+    "answer": "보이후드 팝",
+    "explanation": "투어스는 자신들의 음악을 '보이후드 팝(Boyhood Pop)'이라고 소개해요."
   }
 ]

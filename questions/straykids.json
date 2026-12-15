@@ -108,18 +108,6 @@
     "answer": "3RACHA"
   },
   {
-    "id": "straykids_t03",
-    "category": "멤버",
-    "text": "스트레이 키즈는 모두 몇 명일까요?",
-    "options": [
-      "6명",
-      "7명",
-      "8명",
-      "9명"
-    ],
-    "answer": "8명"
-  },
-  {
     "id": "straykids_a01",
     "category": "노래 맞히기",
     "text": "이 노래의 제목은 무엇일까요?",
@@ -161,5 +149,343 @@
     ],
     "answer": "District 9",
     "image": "images/straykids_mv1.jpg"
+  },
+  {
+    "id": "straykids_n01",
+    "category": "데뷔",
+    "text": "스트레이 키즈의 데뷔 앨범은?",
+    "options": [
+      "I am NOT",
+      "I am WHO",
+      "I am YOU",
+      "Clé 1 : MIROH"
+    ],
+    "answer": "I am NOT",
+    "explanation": "2018년 미니앨범 'I am NOT'(타이틀곡 District 9)으로 데뷔했다."
+  },
+  {
+    "id": "straykids_n02",
+    "category": "데뷔",
+    "text": "스트레이 키즈를 결성한 2017년 서바이벌 프로그램이 방송된 채널은?",
+    "options": [
+      "Mnet",
+      "SBS",
+      "KBS",
+      "JTBC"
+    ],
+    "answer": "Mnet",
+    "explanation": "2017년 Mnet 서바이벌 프로그램 '스트레이 키즈'로 결성됐다."
+  },
+  {
+    "id": "straykids_n03",
+    "category": "데뷔",
+    "text": "스트레이 키즈 데뷔 당시 멤버 수는?",
+    "options": [
+      "7명",
+      "8명",
+      "9명",
+      "10명"
+    ],
+    "answer": "9명",
+    "explanation": "데뷔 당시 9명이었고, 2019년 우진이 탈퇴했다."
+  },
+  {
+    "id": "straykids_n04",
+    "category": "데뷔",
+    "text": "스트레이 키즈가 정식 데뷔 전인 2017년 11월 공개한 프리데뷔 곡은?",
+    "options": [
+      "Hellevator",
+      "District 9",
+      "부작용",
+      "Grrr 총량의 법칙"
+    ],
+    "answer": "Hellevator",
+    "explanation": "데뷔 전 2017년 11월 'Hellevator'를 먼저 공개했다."
+  },
+  {
+    "id": "straykids_n05",
+    "category": "기록",
+    "text": "스트레이 키즈가 처음으로 음악방송 1위를 차지한 곡은?",
+    "options": [
+      "MIROH",
+      "부작용",
+      "바람 (Levanter)",
+      "神메뉴"
+    ],
+    "answer": "MIROH",
+    "explanation": "2019년 'MIROH'로 첫 음악방송 1위를 했다."
+  },
+  {
+    "id": "straykids_n06",
+    "category": "그룹",
+    "text": "스트레이 키즈 댄스 유닛 '댄스라차'의 멤버가 아닌 사람은?",
+    "options": [
+      "승민",
+      "리노",
+      "현진",
+      "필릭스"
+    ],
+    "answer": "승민",
+    "explanation": "댄스라차는 리노·현진·필릭스 3명이다."
+  },
+  {
+    "id": "straykids_n07",
+    "category": "멤버",
+    "text": "호주 시드니에서 태어난 스트레이 키즈 멤버는?",
+    "options": [
+      "필릭스",
+      "현진",
+      "승민",
+      "리노"
+    ],
+    "answer": "필릭스",
+    "explanation": "필릭스는 호주 시드니 출신이다."
+  },
+  {
+    "id": "straykids_n08",
+    "category": "멤버",
+    "text": "스트레이 키즈의 막내는?",
+    "options": [
+      "아이엔",
+      "승민",
+      "한",
+      "필릭스"
+    ],
+    "answer": "아이엔",
+    "explanation": "아이엔은 2001년생으로 막내다."
+  },
+  {
+    "id": "straykids_n09",
+    "category": "멤버",
+    "text": "스트레이 키즈 멤버 중 가장 나이가 많은 사람은?",
+    "options": [
+      "방찬",
+      "리노",
+      "창빈",
+      "현진"
+    ],
+    "answer": "방찬",
+    "explanation": "방찬은 1997년생으로 맏형이다."
+  },
+  {
+    "id": "straykids_n10",
+    "category": "멤버",
+    "text": "아이엔의 고향은?",
+    "options": [
+      "부산",
+      "인천",
+      "대구",
+      "김포"
+    ],
+    "answer": "부산",
+    "explanation": "아이엔(양정인)은 부산 출신이다."
+  },
+  {
+    "id": "straykids_n11",
+    "category": "멤버",
+    "text": "스트레이 키즈 멤버 중 인천 출신은?",
+    "options": [
+      "한",
+      "승민",
+      "창빈",
+      "리노"
+    ],
+    "answer": "한",
+    "explanation": "한(한지성)은 인천 출신이다."
+  },
+  {
+    "id": "straykids_n12",
+    "category": "앨범",
+    "text": "'Clé 2 : Yellow Wood'(2019)의 타이틀곡은?",
+    "options": [
+      "부작용",
+      "MIROH",
+      "바람 (Levanter)",
+      "District 9"
+    ],
+    "answer": "부작용",
+    "explanation": "'Clé 2 : Yellow Wood'의 타이틀곡은 '부작용'이다."
+  },
+  {
+    "id": "straykids_n13",
+    "category": "앨범",
+    "text": "'Back Door'가 타이틀곡인 스트레이 키즈의 앨범은?",
+    "options": [
+      "IN生",
+      "GO生",
+      "NOEASY",
+      "Clé : LEVANTER"
+    ],
+    "answer": "IN生",
+    "explanation": "'Back Door'는 정규 1집 리패키지 'IN生'(2020)의 타이틀곡이다."
+  },
+  {
+    "id": "straykids_n14",
+    "category": "앨범",
+    "text": "정규 2집 'NOEASY'(2021)의 타이틀곡은?",
+    "options": [
+      "소리꾼",
+      "MANIAC",
+      "Back Door",
+      "CASE 143"
+    ],
+    "answer": "소리꾼",
+    "explanation": "'NOEASY'의 타이틀곡은 '소리꾼'이다."
+  },
+  {
+    "id": "straykids_n15",
+    "category": "앨범",
+    "text": "미니앨범 'ODDINARY'(2022)의 타이틀곡은?",
+    "options": [
+      "MANIAC",
+      "CASE 143",
+      "소리꾼",
+      "특"
+    ],
+    "answer": "MANIAC",
+    "explanation": "'ODDINARY'의 타이틀곡은 'MANIAC'이다."
+  },
+  {
+    "id": "straykids_n16",
+    "category": "앨범",
+    "text": "미니앨범 'MAXIDENT'(2022)의 타이틀곡은?",
+    "options": [
+      "CASE 143",
+      "MANIAC",
+      "락 (樂)",
+      "Chk Chk Boom"
+    ],
+    "answer": "CASE 143",
+    "explanation": "'MAXIDENT'의 타이틀곡은 'CASE 143'이다."
+  },
+  {
+    "id": "straykids_n17",
+    "category": "앨범",
+    "text": "정규 3집 '★★★★★ (5-STAR)'(2023)의 타이틀곡은?",
+    "options": [
+      "특",
+      "락 (樂)",
+      "MANIAC",
+      "CASE 143"
+    ],
+    "answer": "특",
+    "explanation": "'5-STAR'의 타이틀곡은 '특 (S-Class)'이다."
+  },
+  {
+    "id": "straykids_n18",
+    "category": "앨범",
+    "text": "'락 (樂)'이 타이틀곡인 스트레이 키즈의 앨범은?",
+    "options": [
+      "樂-STAR",
+      "★★★★★ (5-STAR)",
+      "ATE",
+      "MAXIDENT"
+    ],
+    "answer": "樂-STAR",
+    "explanation": "'락 (樂)'은 2023년 미니앨범 '樂-STAR'의 타이틀곡이다."
+  },
+  {
+    "id": "straykids_n19",
+    "category": "앨범",
+    "text": "미니앨범 'ATE'(2024)의 타이틀곡은?",
+    "options": [
+      "Chk Chk Boom",
+      "Walkin On Water",
+      "특",
+      "CEREMONY"
+    ],
+    "answer": "Chk Chk Boom",
+    "explanation": "'ATE'의 타이틀곡은 'Chk Chk Boom'이다."
+  },
+  {
+    "id": "straykids_n20",
+    "category": "앨범",
+    "text": "'HOP'(2024)의 타이틀곡은?",
+    "options": [
+      "Walkin On Water",
+      "Chk Chk Boom",
+      "CEREMONY",
+      "락 (樂)"
+    ],
+    "answer": "Walkin On Water",
+    "explanation": "'HOP'의 타이틀곡은 'Walkin On Water'다."
+  },
+  {
+    "id": "straykids_n21",
+    "category": "기록",
+    "text": "스트레이 키즈가 2025 MAMA 어워즈에서 '올해의 앨범' 대상을 받은 앨범은?",
+    "options": [
+      "KARMA",
+      "HOP",
+      "ATE",
+      "★★★★★ (5-STAR)"
+    ],
+    "answer": "KARMA",
+    "explanation": "2025 MAMA에서 정규 4집 'KARMA'로 '올해의 앨범' 대상을 받았다."
+  },
+  {
+    "id": "straykids_n22",
+    "category": "기록",
+    "text": "스트레이 키즈가 미국 빌보드 200 1위를 처음 차지한 앨범은?",
+    "options": [
+      "ODDINARY",
+      "NOEASY",
+      "MAXIDENT",
+      "★★★★★ (5-STAR)"
+    ],
+    "answer": "ODDINARY",
+    "explanation": "2022년 'ODDINARY'로 빌보드 200 첫 1위를 했다."
+  },
+  {
+    "id": "straykids_n23",
+    "category": "활동",
+    "text": "스트레이 키즈가 2024년 찰리 푸스와 함께 발표한 곡은?",
+    "options": [
+      "Lose My Breath",
+      "Slash",
+      "Come Play",
+      "Lalalala"
+    ],
+    "answer": "Lose My Breath",
+    "explanation": "'Lose My Breath'(2024)는 찰리 푸스가 참여한 곡이다."
+  },
+  {
+    "id": "straykids_n24",
+    "category": "활동",
+    "text": "스트레이 키즈가 영화 '데드풀과 울버린' 앨범에 참여한 곡은?",
+    "options": [
+      "Slash",
+      "Lose My Breath",
+      "Come Play",
+      "Chk Chk Boom"
+    ],
+    "answer": "Slash",
+    "explanation": "'데드풀과 울버린' 관련 곡으로 'Slash'를 발표했다."
+  },
+  {
+    "id": "straykids_n25",
+    "category": "활동",
+    "text": "스트레이 키즈가 일본에서 정식 데뷔한 해는?",
+    "options": [
+      "2019년",
+      "2020년",
+      "2021년",
+      "2022년"
+    ],
+    "answer": "2020년",
+    "explanation": "2020년 'SKZ2020'과 싱글 'TOP'으로 일본에 데뷔했다."
+  },
+  {
+    "id": "straykids_n26",
+    "category": "활동",
+    "text": "스트레이 키즈의 자체 예능 이름은?",
+    "options": [
+      "SKZ CODE",
+      "GOING SEVENTEEN",
+      "달려라 방탄",
+      "EN-O'CLOCK"
+    ],
+    "answer": "SKZ CODE",
+    "explanation": "스트레이 키즈의 자체 예능은 'SKZ CODE'다."
   }
 ]

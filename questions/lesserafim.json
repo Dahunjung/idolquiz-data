@@ -149,5 +149,330 @@
     ],
     "answer": "FEARLESS",
     "image": "images/lesserafim_mv1.jpg"
+  },
+  {
+    "id": "lesserafim_n01",
+    "category": "데뷔",
+    "text": "르세라핌이 데뷔할 당시 멤버는 몇 명이었을까요?",
+    "options": [
+      "6명",
+      "5명",
+      "4명",
+      "7명"
+    ],
+    "answer": "6명",
+    "explanation": "르세라핌은 2022년 6인조로 데뷔했어요."
+  },
+  {
+    "id": "lesserafim_n02",
+    "category": "데뷔",
+    "text": "르세라핌이 데뷔한 달은?",
+    "options": [
+      "5월",
+      "3월",
+      "8월",
+      "10월"
+    ],
+    "answer": "5월",
+    "explanation": "르세라핌은 2022년 5월 2일에 데뷔했어요."
+  },
+  {
+    "id": "lesserafim_n03",
+    "category": "멤버",
+    "text": "르세라핌의 리더는 누구일까요?",
+    "options": [
+      "김채원",
+      "사쿠라",
+      "허윤진",
+      "카즈하"
+    ],
+    "answer": "김채원",
+    "explanation": "르세라핌의 리더는 김채원이에요."
+  },
+  {
+    "id": "lesserafim_n04",
+    "category": "멤버",
+    "text": "르세라핌의 막내는 누구일까요?",
+    "options": [
+      "홍은채",
+      "카즈하",
+      "허윤진",
+      "김채원"
+    ],
+    "answer": "홍은채",
+    "explanation": "2006년생 홍은채가 르세라핌의 막내예요."
+  },
+  {
+    "id": "lesserafim_n05",
+    "category": "멤버",
+    "text": "르세라핌의 맏언니는 누구일까요?",
+    "options": [
+      "사쿠라",
+      "김채원",
+      "허윤진",
+      "카즈하"
+    ],
+    "answer": "사쿠라",
+    "explanation": "1998년생 사쿠라가 르세라핌의 맏언니예요."
+  },
+  {
+    "id": "lesserafim_n06",
+    "category": "멤버",
+    "text": "사쿠라가 르세라핌 이전에 활동한 일본 그룹은?",
+    "options": [
+      "HKT48",
+      "AKB48",
+      "NMB48",
+      "노기자카46"
+    ],
+    "answer": "HKT48",
+    "explanation": "사쿠라는 HKT48 출신으로 2021년 HKT48을 졸업했어요."
+  },
+  {
+    "id": "lesserafim_n07",
+    "category": "멤버",
+    "text": "카즈하가 데뷔 전 오랫동안 해 온 것은?",
+    "options": [
+      "발레",
+      "피겨스케이팅",
+      "수영",
+      "바이올린"
+    ],
+    "answer": "발레",
+    "explanation": "카즈하는 데뷔 전 오랫동안 발레를 했어요."
+  },
+  {
+    "id": "lesserafim_n08",
+    "category": "멤버",
+    "text": "다음 중 미국 국적인 르세라핌 멤버는?",
+    "options": [
+      "허윤진",
+      "김채원",
+      "홍은채",
+      "카즈하"
+    ],
+    "answer": "허윤진",
+    "explanation": "허윤진은 미국 국적이에요."
+  },
+  {
+    "id": "lesserafim_n09",
+    "category": "멤버",
+    "text": "카즈하의 출신 도시는?",
+    "options": [
+      "오사카",
+      "도쿄",
+      "후쿠오카",
+      "가고시마"
+    ],
+    "answer": "오사카",
+    "explanation": "카즈하는 일본 오사카 출신이에요."
+  },
+  {
+    "id": "lesserafim_n10",
+    "category": "멤버",
+    "text": "프로듀스48을 거쳐 김채원과 함께 아이즈원으로 활동한 르세라핌 멤버는?",
+    "options": [
+      "사쿠라",
+      "허윤진",
+      "카즈하",
+      "홍은채"
+    ],
+    "answer": "사쿠라",
+    "explanation": "사쿠라와 김채원은 프로듀스48을 통해 아이즈원으로 활동했어요."
+  },
+  {
+    "id": "lesserafim_n11",
+    "category": "멤버",
+    "text": "김채원이 어린 시절 출연한 오디션 프로그램은?",
+    "options": [
+      "K팝스타 3",
+      "슈퍼스타K 5",
+      "프로듀스 101",
+      "식스틴"
+    ],
+    "answer": "K팝스타 3",
+    "explanation": "김채원은 2013년 SBS K팝스타 3에 출연했어요."
+  },
+  {
+    "id": "lesserafim_n12",
+    "category": "멤버",
+    "text": "허윤진이 데뷔 100일을 기념해 공개한 자작곡은?",
+    "options": [
+      "Raise y_our glass",
+      "I ≠ DOLL",
+      "blessing in disguise",
+      "love you twice"
+    ],
+    "answer": "Raise y_our glass",
+    "explanation": "허윤진은 데뷔 100일을 기념해 자작곡 'Raise y_our glass'를 공개했어요."
+  },
+  {
+    "id": "lesserafim_n13",
+    "category": "앨범",
+    "text": "르세라핌의 첫 정규 앨범은?",
+    "options": [
+      "UNFORGIVEN",
+      "ANTIFRAGILE",
+      "EASY",
+      "CRAZY"
+    ],
+    "answer": "UNFORGIVEN",
+    "explanation": "르세라핌의 첫 정규 앨범은 2023년 5월 발매된 UNFORGIVEN이에요."
+  },
+  {
+    "id": "lesserafim_n14",
+    "category": "앨범",
+    "text": "미니 2집 ANTIFRAGILE이 발매된 해는?",
+    "options": [
+      "2022년",
+      "2023년",
+      "2024년",
+      "2021년"
+    ],
+    "answer": "2022년",
+    "explanation": "ANTIFRAGILE은 2022년 10월에 발매됐어요."
+  },
+  {
+    "id": "lesserafim_n15",
+    "category": "앨범",
+    "text": "미니 3집 EASY가 발매된 해는?",
+    "options": [
+      "2024년",
+      "2023년",
+      "2025년",
+      "2022년"
+    ],
+    "answer": "2024년",
+    "explanation": "EASY는 2024년 2월에 발매됐어요."
+  },
+  {
+    "id": "lesserafim_n16",
+    "category": "앨범",
+    "text": "2025년 3월에 발매된 르세라핌의 미니앨범은?",
+    "options": [
+      "HOT",
+      "CRAZY",
+      "EASY",
+      "ANTIFRAGILE"
+    ],
+    "answer": "HOT",
+    "explanation": "르세라핌은 2025년 3월 미니 5집 HOT을 발매했어요."
+  },
+  {
+    "id": "lesserafim_n17",
+    "category": "노래",
+    "text": "게임 '오버워치 2'와 협업한 르세라핌의 영어 디지털 싱글은?",
+    "options": [
+      "Perfect Night",
+      "Smart",
+      "1-800-hot-n-fun",
+      "Swan Song"
+    ],
+    "answer": "Perfect Night",
+    "explanation": "2023년 10월 오버워치 2 협업곡 'Perfect Night'를 발표했어요."
+  },
+  {
+    "id": "lesserafim_n18",
+    "category": "노래",
+    "text": "르세라핌의 'SPAGHETTI'에 피처링한 BTS 멤버는?",
+    "options": [
+      "j-hope",
+      "RM",
+      "SUGA",
+      "지민"
+    ],
+    "answer": "j-hope",
+    "explanation": "2025년 10월 발매된 'SPAGHETTI'에는 BTS j-hope이 참여했어요."
+  },
+  {
+    "id": "lesserafim_n19",
+    "category": "노래",
+    "text": "'UNFORGIVEN'에 피처링으로 참여한 세계적인 기타리스트는?",
+    "options": [
+      "나일 로저스",
+      "에릭 클랩턴",
+      "존 메이어",
+      "슬래시"
+    ],
+    "answer": "나일 로저스",
+    "explanation": "'UNFORGIVEN'은 나일 로저스(Nile Rodgers)가 피처링한 곡이에요."
+  },
+  {
+    "id": "lesserafim_n20",
+    "category": "기록",
+    "text": "르세라핌이 첫 음악방송 1위를 차지한 프로그램은?",
+    "options": [
+      "더 쇼",
+      "쇼챔피언",
+      "엠카운트다운",
+      "음악중심"
+    ],
+    "answer": "더 쇼",
+    "explanation": "르세라핌은 2022년 5월 SBS MTV '더 쇼'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "lesserafim_n21",
+    "category": "기록",
+    "text": "르세라핌이 2024년 MTV VMA에서 'PUSH Performance of the Year'를 받은 곡은?",
+    "options": [
+      "EASY",
+      "Perfect Night",
+      "UNFORGIVEN",
+      "Smart"
+    ],
+    "answer": "EASY",
+    "explanation": "르세라핌은 'EASY'로 2024 MTV VMA PUSH Performance of the Year를 받았어요."
+  },
+  {
+    "id": "lesserafim_n22",
+    "category": "활동",
+    "text": "르세라핌이 일본에서 데뷔한 해는?",
+    "options": [
+      "2023년",
+      "2022년",
+      "2024년",
+      "2025년"
+    ],
+    "answer": "2023년",
+    "explanation": "르세라핌은 2023년 1월 일본 싱글 'FEARLESS'로 일본에 데뷔했어요."
+  },
+  {
+    "id": "lesserafim_n23",
+    "category": "활동",
+    "text": "2024년 4월 르세라핌이 무대에 오른 미국 음악 페스티벌은?",
+    "options": [
+      "코첼라",
+      "롤라팔루자",
+      "거버너스 볼",
+      "보나루"
+    ],
+    "answer": "코첼라",
+    "explanation": "르세라핌은 2024년 4월 코첼라 사하라 스테이지에서 공연했어요."
+  },
+  {
+    "id": "lesserafim_n24",
+    "category": "활동",
+    "text": "르세라핌이 처음으로 도쿄돔에서 공연한 해는?",
+    "options": [
+      "2025년",
+      "2024년",
+      "2023년",
+      "2026년"
+    ],
+    "answer": "2025년",
+    "explanation": "르세라핌은 2025년 11월 첫 도쿄돔 공연을 열었어요."
+  },
+  {
+    "id": "lesserafim_n25",
+    "category": "활동",
+    "text": "2025년 르세라핌 도쿄돔 공연은 어느 투어의 앙코르 공연이었을까요?",
+    "options": [
+      "EASY CRAZY HOT",
+      "FLAME RISES",
+      "UNFORGIVEN",
+      "FEARLESS"
+    ],
+    "answer": "EASY CRAZY HOT",
+    "explanation": "도쿄돔 공연은 'EASY CRAZY HOT' 투어의 앙코르 공연이었어요."
   }
 ]

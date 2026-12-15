@@ -163,5 +163,343 @@
     ],
     "answer": "아낀다",
     "image": "images/seventeen_mv1.jpg"
+  },
+  {
+    "id": "seventeen_n01",
+    "category": "데뷔",
+    "text": "세븐틴이 데뷔한 달은? (2015년)",
+    "options": [
+      "3월",
+      "5월",
+      "7월",
+      "9월"
+    ],
+    "answer": "5월",
+    "explanation": "세븐틴은 2015년 5월 26일 미니앨범 '17 CARAT'으로 데뷔했다."
+  },
+  {
+    "id": "seventeen_n02",
+    "category": "데뷔",
+    "text": "세븐틴의 데뷔 미니앨범은?",
+    "options": [
+      "17 CARAT",
+      "BOYS BE",
+      "Going Seventeen",
+      "Al1"
+    ],
+    "answer": "17 CARAT",
+    "explanation": "데뷔 미니앨범은 '17 CARAT'(타이틀곡 아낀다)이다."
+  },
+  {
+    "id": "seventeen_n03",
+    "category": "데뷔",
+    "text": "세븐틴의 데뷔 과정을 담은 MBC 리얼리티 프로그램은?",
+    "options": [
+      "세븐틴 프로젝트 - 데뷔 대작전",
+      "믹스나인",
+      "프로듀스 101",
+      "WIN"
+    ],
+    "answer": "세븐틴 프로젝트 - 데뷔 대작전",
+    "explanation": "2015년 '세븐틴 프로젝트 - 데뷔 대작전'으로 데뷔 과정을 공개했다."
+  },
+  {
+    "id": "seventeen_n04",
+    "category": "기록",
+    "text": "세븐틴이 처음으로 음악방송 1위를 차지한 곡은?",
+    "options": [
+      "예쁘다",
+      "만세",
+      "아낀다",
+      "붐붐"
+    ],
+    "answer": "예쁘다",
+    "explanation": "2016년 '예쁘다'로 '쇼 챔피언'에서 첫 음악방송 1위를 했다."
+  },
+  {
+    "id": "seventeen_n05",
+    "category": "그룹",
+    "text": "세븐틴이라는 이름의 뜻 '13 + 3 + 1'에서 3이 뜻하는 것은?",
+    "options": [
+      "유닛 3팀",
+      "데뷔 3년",
+      "리더 3명",
+      "앨범 3장"
+    ],
+    "answer": "유닛 3팀",
+    "explanation": "13명의 멤버 + 3개의 유닛 + 1개의 팀 = 17이라는 뜻이다."
+  },
+  {
+    "id": "seventeen_n06",
+    "category": "멤버",
+    "text": "세븐틴 보컬팀의 리더는?",
+    "options": [
+      "우지",
+      "정한",
+      "도겸",
+      "승관"
+    ],
+    "answer": "우지",
+    "explanation": "보컬팀 리더는 우지다."
+  },
+  {
+    "id": "seventeen_n07",
+    "category": "멤버",
+    "text": "세븐틴 퍼포먼스팀의 리더는?",
+    "options": [
+      "호시",
+      "준",
+      "디에잇",
+      "디노"
+    ],
+    "answer": "호시",
+    "explanation": "퍼포먼스팀 리더는 호시다."
+  },
+  {
+    "id": "seventeen_n08",
+    "category": "그룹",
+    "text": "세븐틴 유닛 '부석순'의 멤버가 아닌 사람은?",
+    "options": [
+      "우지",
+      "호시",
+      "도겸",
+      "승관"
+    ],
+    "answer": "우지",
+    "explanation": "부석순은 호시·도겸(석민)·승관 3명이다."
+  },
+  {
+    "id": "seventeen_n09",
+    "category": "노래",
+    "text": "부석순의 데뷔곡(2018)은?",
+    "options": [
+      "거침없이",
+      "파이팅 해야지",
+      "청바지",
+      "자가용"
+    ],
+    "answer": "거침없이",
+    "explanation": "부석순은 2018년 '거침없이'로 데뷔했다."
+  },
+  {
+    "id": "seventeen_n10",
+    "category": "멤버",
+    "text": "세븐틴의 막내는?",
+    "options": [
+      "디노",
+      "버논",
+      "승관",
+      "민규"
+    ],
+    "answer": "디노",
+    "explanation": "디노는 1999년생으로 막내다."
+  },
+  {
+    "id": "seventeen_n11",
+    "category": "멤버",
+    "text": "다음 중 중국 출신인 세븐틴 멤버는?",
+    "options": [
+      "디에잇",
+      "조슈아",
+      "버논",
+      "원우"
+    ],
+    "answer": "디에잇",
+    "explanation": "디에잇은 중국 랴오닝성 안산 출신이다 (준도 중국 출신)."
+  },
+  {
+    "id": "seventeen_n12",
+    "category": "멤버",
+    "text": "미국 로스앤젤레스 출신인 세븐틴 멤버는?",
+    "options": [
+      "조슈아",
+      "버논",
+      "준",
+      "정한"
+    ],
+    "answer": "조슈아",
+    "explanation": "조슈아는 미국 로스앤젤레스에서 태어났다."
+  },
+  {
+    "id": "seventeen_n13",
+    "category": "멤버",
+    "text": "승관의 고향은?",
+    "options": [
+      "제주",
+      "부산",
+      "대구",
+      "광주"
+    ],
+    "answer": "제주",
+    "explanation": "승관은 제주 출신이다."
+  },
+  {
+    "id": "seventeen_n14",
+    "category": "앨범",
+    "text": "세븐틴 첫 정규앨범 'love&letter'(2016)의 타이틀곡은?",
+    "options": [
+      "예쁘다",
+      "아주 NICE",
+      "울고 싶지 않아",
+      "만세"
+    ],
+    "answer": "예쁘다",
+    "explanation": "'love&letter'의 타이틀곡은 '예쁘다'다."
+  },
+  {
+    "id": "seventeen_n15",
+    "category": "앨범",
+    "text": "미니앨범 'BOYS BE'(2015)의 타이틀곡은?",
+    "options": [
+      "만세",
+      "아낀다",
+      "예쁘다",
+      "붐붐"
+    ],
+    "answer": "만세",
+    "explanation": "'BOYS BE'의 타이틀곡은 '만세'다."
+  },
+  {
+    "id": "seventeen_n16",
+    "category": "앨범",
+    "text": "미니앨범 'Al1'(2017)의 타이틀곡은?",
+    "options": [
+      "울고 싶지 않아",
+      "박수",
+      "HOME",
+      "Left & Right"
+    ],
+    "answer": "울고 싶지 않아",
+    "explanation": "'Al1'의 타이틀곡은 '울고 싶지 않아'다."
+  },
+  {
+    "id": "seventeen_n17",
+    "category": "앨범",
+    "text": "정규 2집 'TEEN, AGE'(2017)의 타이틀곡은?",
+    "options": [
+      "박수",
+      "울고 싶지 않아",
+      "아주 NICE",
+      "HOME"
+    ],
+    "answer": "박수",
+    "explanation": "'TEEN, AGE'의 타이틀곡은 '박수'다."
+  },
+  {
+    "id": "seventeen_n18",
+    "category": "앨범",
+    "text": "미니앨범 '헹가래'(2020)의 타이틀곡은?",
+    "options": [
+      "Left & Right",
+      "Ready to love",
+      "HOME",
+      "Rock with you"
+    ],
+    "answer": "Left & Right",
+    "explanation": "'헹가래'의 타이틀곡은 'Left & Right'다."
+  },
+  {
+    "id": "seventeen_n19",
+    "category": "앨범",
+    "text": "미니앨범 'Attacca'(2021)의 타이틀곡은?",
+    "options": [
+      "Rock with you",
+      "Ready to love",
+      "HOT",
+      "_WORLD"
+    ],
+    "answer": "Rock with you",
+    "explanation": "'Attacca'의 타이틀곡은 'Rock with you'다."
+  },
+  {
+    "id": "seventeen_n20",
+    "category": "앨범",
+    "text": "정규 4집 'Face the Sun'(2022)의 타이틀곡은?",
+    "options": [
+      "HOT",
+      "음악의 신",
+      "손오공",
+      "Darl+ing"
+    ],
+    "answer": "HOT",
+    "explanation": "'Face the Sun'의 타이틀곡은 'HOT'이다."
+  },
+  {
+    "id": "seventeen_n21",
+    "category": "앨범",
+    "text": "미니앨범 'SEVENTEENTH HEAVEN'(2023)의 타이틀곡은?",
+    "options": [
+      "음악의 신",
+      "손오공",
+      "MAESTRO",
+      "HOT"
+    ],
+    "answer": "음악의 신",
+    "explanation": "'SEVENTEENTH HEAVEN'의 타이틀곡은 '음악의 신'이다."
+  },
+  {
+    "id": "seventeen_n22",
+    "category": "노래",
+    "text": "세븐틴 'LOVE, MONEY, FAME'(2024)에 피처링한 아티스트는?",
+    "options": [
+      "DJ Khaled",
+      "Pitbull",
+      "Lauv",
+      "Halsey"
+    ],
+    "answer": "DJ Khaled",
+    "explanation": "'SPILL THE FEELS'의 타이틀곡 'LOVE, MONEY, FAME'은 DJ Khaled가 피처링했다."
+  },
+  {
+    "id": "seventeen_n23",
+    "category": "앨범",
+    "text": "정규 5집 'HAPPY BURSTDAY'(2025)의 타이틀곡은?",
+    "options": [
+      "THUNDER",
+      "MAESTRO",
+      "LOVE, MONEY, FAME",
+      "음악의 신"
+    ],
+    "answer": "THUNDER",
+    "explanation": "'HAPPY BURSTDAY'의 타이틀곡은 'THUNDER'다."
+  },
+  {
+    "id": "seventeen_n24",
+    "category": "활동",
+    "text": "세븐틴이 영국 글래스톤베리 페스티벌 무대에 선 해는?",
+    "options": [
+      "2022년",
+      "2023년",
+      "2024년",
+      "2025년"
+    ],
+    "answer": "2024년",
+    "explanation": "세븐틴은 2024년 글래스톤베리 피라미드 스테이지에 올랐다."
+  },
+  {
+    "id": "seventeen_n25",
+    "category": "그룹",
+    "text": "세븐틴 공식 응원봉의 이름은?",
+    "options": [
+      "캐럿봉",
+      "아미밤",
+      "세봉봉",
+      "스타봉"
+    ],
+    "answer": "캐럿봉",
+    "explanation": "세븐틴 공식 응원봉은 팬덤 이름을 딴 '캐럿봉'이다."
+  },
+  {
+    "id": "seventeen_n26",
+    "category": "활동",
+    "text": "세븐틴 공식 유튜브의 대표 자체 예능은?",
+    "options": [
+      "GOING SEVENTEEN",
+      "달려라 세븐틴",
+      "SKZ CODE",
+      "EN-O'CLOCK"
+    ],
+    "answer": "GOING SEVENTEEN",
+    "explanation": "세븐틴의 대표 자체 예능은 'GOING SEVENTEEN(고잉 세븐틴)'이다."
   }
 ]

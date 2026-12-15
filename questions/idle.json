@@ -150,5 +150,330 @@
     ],
     "answer": "LATATA",
     "image": "images/idle_mv1.jpg"
+  },
+  {
+    "id": "idle_n01",
+    "category": "데뷔",
+    "text": "아이들이 데뷔할 당시 멤버는 몇 명이었을까요?",
+    "options": [
+      "6명",
+      "5명",
+      "7명",
+      "4명"
+    ],
+    "answer": "6명",
+    "explanation": "아이들은 2018년 6인조로 데뷔했어요."
+  },
+  {
+    "id": "idle_n02",
+    "category": "데뷔",
+    "text": "아이들의 데뷔 미니앨범 이름은?",
+    "options": [
+      "I am",
+      "I made",
+      "I trust",
+      "I burn"
+    ],
+    "answer": "I am",
+    "explanation": "아이들은 2018년 5월 미니앨범 'I am'으로 데뷔했어요."
+  },
+  {
+    "id": "idle_n03",
+    "category": "데뷔",
+    "text": "아이들의 데뷔일은?",
+    "options": [
+      "5월 2일",
+      "2월 12일",
+      "8월 8일",
+      "10월 17일"
+    ],
+    "answer": "5월 2일",
+    "explanation": "아이들은 2018년 5월 2일에 데뷔했어요."
+  },
+  {
+    "id": "idle_n04",
+    "category": "기록",
+    "text": "아이들이 LATATA로 첫 음악방송 1위를 한 프로그램은?",
+    "options": [
+      "더 쇼",
+      "쇼챔피언",
+      "엠카운트다운",
+      "인기가요"
+    ],
+    "answer": "더 쇼",
+    "explanation": "아이들은 2018년 5월 22일 '더 쇼'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "idle_n05",
+    "category": "멤버",
+    "text": "태국 방콕 출신인 아이들 멤버는?",
+    "options": [
+      "민니",
+      "우기",
+      "슈화",
+      "미연"
+    ],
+    "answer": "민니",
+    "explanation": "민니는 태국 방콕 출신이에요."
+  },
+  {
+    "id": "idle_n06",
+    "category": "멤버",
+    "text": "중국 베이징 출신인 아이들 멤버는?",
+    "options": [
+      "우기",
+      "슈화",
+      "민니",
+      "소연"
+    ],
+    "answer": "우기",
+    "explanation": "우기는 중국 베이징 출신이에요."
+  },
+  {
+    "id": "idle_n07",
+    "category": "멤버",
+    "text": "대만 타이베이 출신인 아이들 멤버는?",
+    "options": [
+      "슈화",
+      "우기",
+      "민니",
+      "미연"
+    ],
+    "answer": "슈화",
+    "explanation": "슈화는 대만 타이베이 출신이에요."
+  },
+  {
+    "id": "idle_n08",
+    "category": "멤버",
+    "text": "아이들의 막내는 누구일까요?",
+    "options": [
+      "슈화",
+      "우기",
+      "소연",
+      "민니"
+    ],
+    "answer": "슈화",
+    "explanation": "2000년생 슈화가 아이들의 막내예요."
+  },
+  {
+    "id": "idle_n09",
+    "category": "멤버",
+    "text": "아이들의 맏언니는 누구일까요?",
+    "options": [
+      "미연",
+      "민니",
+      "소연",
+      "우기"
+    ],
+    "answer": "미연",
+    "explanation": "1997년 1월생 미연이 아이들의 맏언니예요."
+  },
+  {
+    "id": "idle_n10",
+    "category": "멤버",
+    "text": "소연이 데뷔 전 출연한 Mnet 서바이벌 프로그램은?",
+    "options": [
+      "프로듀스 101",
+      "식스틴",
+      "아이돌학교",
+      "믹스나인"
+    ],
+    "answer": "프로듀스 101",
+    "explanation": "소연은 큐브 연습생으로 프로듀스 101에 출연했어요."
+  },
+  {
+    "id": "idle_n11",
+    "category": "앨범",
+    "text": "'Senorita'가 타이틀곡인 아이들의 미니 2집은?",
+    "options": [
+      "I made",
+      "I am",
+      "I trust",
+      "I burn"
+    ],
+    "answer": "I made",
+    "explanation": "2019년 2월 미니 2집 'I made'의 타이틀곡이 'Senorita'예요."
+  },
+  {
+    "id": "idle_n12",
+    "category": "앨범",
+    "text": "'Oh my god'이 타이틀곡인 미니앨범은?",
+    "options": [
+      "I trust",
+      "I made",
+      "I burn",
+      "I love"
+    ],
+    "answer": "I trust",
+    "explanation": "'Oh my god'은 2020년 4월 미니 3집 'I trust'의 타이틀곡이에요."
+  },
+  {
+    "id": "idle_n13",
+    "category": "앨범",
+    "text": "'화(火花)'가 타이틀곡인 미니앨범은?",
+    "options": [
+      "I burn",
+      "I trust",
+      "I love",
+      "I feel"
+    ],
+    "answer": "I burn",
+    "explanation": "'화(火花)'는 2021년 1월 미니 4집 'I burn'의 타이틀곡이에요."
+  },
+  {
+    "id": "idle_n14",
+    "category": "앨범",
+    "text": "아이들의 첫 정규 앨범은?",
+    "options": [
+      "I NEVER DIE",
+      "I love",
+      "2",
+      "I feel"
+    ],
+    "answer": "I NEVER DIE",
+    "explanation": "첫 정규 앨범은 2022년 3월 발매된 'I NEVER DIE'예요."
+  },
+  {
+    "id": "idle_n15",
+    "category": "앨범",
+    "text": "'Nxde'가 타이틀곡인 미니앨범은?",
+    "options": [
+      "I love",
+      "I feel",
+      "I burn",
+      "I SWAY"
+    ],
+    "answer": "I love",
+    "explanation": "'Nxde'는 2022년 10월 미니 5집 'I love'의 타이틀곡이에요."
+  },
+  {
+    "id": "idle_n16",
+    "category": "앨범",
+    "text": "2024년 1월 발매된 정규 2집 '2'의 타이틀곡은?",
+    "options": [
+      "Super Lady",
+      "Wife",
+      "Klaxon",
+      "Allergy"
+    ],
+    "answer": "Super Lady",
+    "explanation": "정규 2집 '2'의 타이틀곡은 'Super Lady'이고, 'Wife'는 선공개곡이에요."
+  },
+  {
+    "id": "idle_n17",
+    "category": "앨범",
+    "text": "'클락션 (Klaxon)'이 타이틀곡인 미니앨범은?",
+    "options": [
+      "I SWAY",
+      "I feel",
+      "2",
+      "I love"
+    ],
+    "answer": "I SWAY",
+    "explanation": "'클락션 (Klaxon)'은 2024년 7월 미니 7집 'I SWAY'의 타이틀곡이에요."
+  },
+  {
+    "id": "idle_n18",
+    "category": "앨범",
+    "text": "2023년 발매된 아이들의 첫 영어 EP 이름은?",
+    "options": [
+      "HEAT",
+      "I feel",
+      "I DO",
+      "2"
+    ],
+    "answer": "HEAT",
+    "explanation": "아이들은 2023년 10월 영어 EP 'HEAT'를 발매했어요."
+  },
+  {
+    "id": "idle_n19",
+    "category": "활동",
+    "text": "아이들이 2019년 출연해 최종 3위를 한 Mnet 경연 프로그램은?",
+    "options": [
+      "퀸덤",
+      "로드 투 킹덤",
+      "퀸덤 퍼즐",
+      "걸스플래닛 999"
+    ],
+    "answer": "퀸덤",
+    "explanation": "아이들은 2019년 Mnet '퀸덤'에서 최종 3위를 했어요."
+  },
+  {
+    "id": "idle_n20",
+    "category": "노래",
+    "text": "아이들이 '퀸덤' 파이널 무대에서 선보인 곡은?",
+    "options": [
+      "LION",
+      "화(火花)",
+      "Uh-Oh",
+      "Senorita"
+    ],
+    "answer": "LION",
+    "explanation": "'LION'은 퀸덤 파이널 경연곡으로 발표됐어요."
+  },
+  {
+    "id": "idle_n21",
+    "category": "활동",
+    "text": "아이들이 일본에서 데뷔한 해는?",
+    "options": [
+      "2019년",
+      "2018년",
+      "2020년",
+      "2021년"
+    ],
+    "answer": "2019년",
+    "explanation": "아이들은 2019년 7월 미니앨범 'LATATA'로 일본에 데뷔했어요."
+  },
+  {
+    "id": "idle_n22",
+    "category": "활동",
+    "text": "미연의 첫 솔로 미니앨범 'MY'의 타이틀곡은?",
+    "options": [
+      "Drive",
+      "Rose",
+      "Softly",
+      "TE AMO"
+    ],
+    "answer": "Drive",
+    "explanation": "미연은 2022년 4월 'MY'로 솔로 데뷔했고 타이틀곡은 'Drive'예요."
+  },
+  {
+    "id": "idle_n23",
+    "category": "활동",
+    "text": "우기의 솔로 미니앨범 'YUQ1'의 타이틀곡은?",
+    "options": [
+      "FREAK",
+      "Giant",
+      "Drive",
+      "Bonnie & Clyde"
+    ],
+    "answer": "FREAK",
+    "explanation": "우기는 2024년 4월 'YUQ1'을 발매했고 타이틀곡은 'FREAK'예요."
+  },
+  {
+    "id": "idle_n24",
+    "category": "기록",
+    "text": "2024 멜론뮤직어워드(MMA)에서 소연이 발표한 소식은?",
+    "options": [
+      "멤버 전원 재계약",
+      "첫 월드투어",
+      "정규 3집 발매",
+      "일본 데뷔"
+    ],
+    "answer": "멤버 전원 재계약",
+    "explanation": "소연은 2024 MMA 무대에서 멤버 5명 모두 큐브와 재계약했다고 밝혔어요."
+  },
+  {
+    "id": "idle_n25",
+    "category": "활동",
+    "text": "아이들이 미국 진출을 위해 2020년 계약한 레이블은?",
+    "options": [
+      "리퍼블릭 레코드",
+      "컬럼비아 레코드",
+      "애틀랜틱 레코드",
+      "인터스코프 레코드"
+    ],
+    "answer": "리퍼블릭 레코드",
+    "explanation": "아이들은 2020년 미국 리퍼블릭 레코드와 계약했어요."
   }
 ]

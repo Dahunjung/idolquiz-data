@@ -173,5 +173,330 @@
     ],
     "answer": "OOH-AHH하게",
     "image": "images/twice_mv1.jpg"
+  },
+  {
+    "id": "twice_n01",
+    "category": "멤버",
+    "text": "트와이스의 막내는 누구일까요?",
+    "options": [
+      "쯔위",
+      "채영",
+      "다현",
+      "미나"
+    ],
+    "answer": "쯔위",
+    "explanation": "쯔위는 1999년 6월 14일생으로 멤버 중 가장 어려요."
+  },
+  {
+    "id": "twice_n02",
+    "category": "멤버",
+    "text": "대만 출신 트와이스 멤버는?",
+    "options": [
+      "쯔위",
+      "미나",
+      "사나",
+      "모모"
+    ],
+    "answer": "쯔위",
+    "explanation": "쯔위는 대만 타이난 출신이에요."
+  },
+  {
+    "id": "twice_n03",
+    "category": "멤버",
+    "text": "미국 텍사스주 샌안토니오에서 태어난 트와이스 멤버는?",
+    "options": [
+      "미나",
+      "사나",
+      "모모",
+      "쯔위"
+    ],
+    "answer": "미나",
+    "explanation": "미나는 미국 샌안토니오에서 태어나 일본에서 자랐어요."
+  },
+  {
+    "id": "twice_n04",
+    "category": "멤버",
+    "text": "트와이스의 맏언니(가장 나이가 많은 멤버)는?",
+    "options": [
+      "나연",
+      "정연",
+      "지효",
+      "모모"
+    ],
+    "answer": "나연",
+    "explanation": "나연은 1995년 9월 22일생으로 멤버 중 가장 나이가 많아요."
+  },
+  {
+    "id": "twice_n05",
+    "category": "멤버",
+    "text": "일본 교토 출신 트와이스 멤버는?",
+    "options": [
+      "모모",
+      "사나",
+      "미나",
+      "쯔위"
+    ],
+    "answer": "모모",
+    "explanation": "모모는 교토, 사나는 오사카 출신이에요."
+  },
+  {
+    "id": "twice_n06",
+    "category": "활동",
+    "text": "트와이스 멤버 중 가장 먼저 솔로 데뷔한 사람은?",
+    "options": [
+      "나연",
+      "지효",
+      "쯔위",
+      "채영"
+    ],
+    "answer": "나연",
+    "explanation": "나연은 2022년 6월 미니앨범 'IM NAYEON'으로 멤버 중 처음 솔로 데뷔했어요."
+  },
+  {
+    "id": "twice_n07",
+    "category": "노래",
+    "text": "나연의 솔로 데뷔곡은?",
+    "options": [
+      "POP!",
+      "Killin' Me Good",
+      "ABCD",
+      "Talk that Talk"
+    ],
+    "answer": "POP!",
+    "explanation": "나연은 2022년 6월 24일 'POP!'으로 솔로 데뷔했어요."
+  },
+  {
+    "id": "twice_n08",
+    "category": "노래",
+    "text": "지효의 솔로 데뷔곡은?",
+    "options": [
+      "Killin' Me Good",
+      "POP!",
+      "SET ME FREE",
+      "Talk that Talk"
+    ],
+    "answer": "Killin' Me Good",
+    "explanation": "지효는 2023년 8월 미니앨범 'ZONE'의 타이틀곡 'Killin' Me Good'으로 솔로 데뷔했어요."
+  },
+  {
+    "id": "twice_n09",
+    "category": "기록",
+    "text": "트와이스가 처음으로 음악방송 1위를 차지한 곡은?",
+    "options": [
+      "CHEER UP",
+      "OOH-AHH하게",
+      "TT",
+      "Knock Knock"
+    ],
+    "answer": "CHEER UP",
+    "explanation": "2016년 5월 5일 엠카운트다운에서 'CHEER UP'으로 첫 1위를 했어요."
+  },
+  {
+    "id": "twice_n10",
+    "category": "데뷔",
+    "text": "트와이스의 데뷔 날짜는?",
+    "options": [
+      "2015년 10월 20일",
+      "2015년 8월 8일",
+      "2016년 4월 25일",
+      "2015년 5월 5일"
+    ],
+    "answer": "2015년 10월 20일",
+    "explanation": "트와이스는 2015년 10월 20일 미니앨범 'THE STORY BEGINS'로 데뷔했어요."
+  },
+  {
+    "id": "twice_n11",
+    "category": "앨범",
+    "text": "트와이스의 데뷔 미니앨범 이름은?",
+    "options": [
+      "THE STORY BEGINS",
+      "PAGE TWO",
+      "TWICEcoaster : LANE 1",
+      "SIGNAL"
+    ],
+    "answer": "THE STORY BEGINS",
+    "explanation": "데뷔 미니앨범 'THE STORY BEGINS'의 타이틀곡은 'OOH-AHH하게'예요."
+  },
+  {
+    "id": "twice_n12",
+    "category": "앨범",
+    "text": "미니앨범 'TWICEcoaster : LANE 1'(2016)의 타이틀곡은?",
+    "options": [
+      "TT",
+      "CHEER UP",
+      "Knock Knock",
+      "SIGNAL"
+    ],
+    "answer": "TT",
+    "explanation": "2016년 'TWICEcoaster : LANE 1'의 타이틀곡은 'TT'예요."
+  },
+  {
+    "id": "twice_n13",
+    "category": "앨범",
+    "text": "첫 정규 앨범 'twicetagram'(2017)의 타이틀곡은?",
+    "options": [
+      "LIKEY",
+      "Heart Shaker",
+      "SIGNAL",
+      "FANCY"
+    ],
+    "answer": "LIKEY",
+    "explanation": "2017년 'twicetagram'의 타이틀곡은 'LIKEY'예요."
+  },
+  {
+    "id": "twice_n14",
+    "category": "앨범",
+    "text": "정규 2집 'Eyes wide open'(2020)의 타이틀곡은?",
+    "options": [
+      "I CAN'T STOP ME",
+      "MORE & MORE",
+      "Feel Special",
+      "SCIENTIST"
+    ],
+    "answer": "I CAN'T STOP ME",
+    "explanation": "2020년 'Eyes wide open'의 타이틀곡은 'I CAN'T STOP ME'예요."
+  },
+  {
+    "id": "twice_n15",
+    "category": "앨범",
+    "text": "정규 3집 'Formula of Love: O+T=<3'(2021)의 타이틀곡은?",
+    "options": [
+      "SCIENTIST",
+      "Alcohol-Free",
+      "Talk that Talk",
+      "I CAN'T STOP ME"
+    ],
+    "answer": "SCIENTIST",
+    "explanation": "2021년 'Formula of Love'의 타이틀곡은 'SCIENTIST'예요."
+  },
+  {
+    "id": "twice_n16",
+    "category": "노래",
+    "text": "트와이스가 2021년에 발표한 첫 영어 싱글은?",
+    "options": [
+      "The Feels",
+      "Strategy",
+      "Moonlight Sunrise",
+      "I GOT YOU"
+    ],
+    "answer": "The Feels",
+    "explanation": "2021년 10월 1일 첫 영어 싱글 'The Feels'를 발표했어요."
+  },
+  {
+    "id": "twice_n17",
+    "category": "활동",
+    "text": "트와이스가 일본에 정식 데뷔한 해는?",
+    "options": [
+      "2017년",
+      "2016년",
+      "2018년",
+      "2019년"
+    ],
+    "answer": "2017년",
+    "explanation": "2017년 6월 28일 일본 베스트 앨범 '#TWICE'로 일본에 데뷔했어요."
+  },
+  {
+    "id": "twice_n18",
+    "category": "노래",
+    "text": "트와이스의 일본 첫 싱글은?",
+    "options": [
+      "One More Time",
+      "Candy Pop",
+      "Wake Me Up",
+      "BDZ"
+    ],
+    "answer": "One More Time",
+    "explanation": "2017년 10월 18일 일본 첫 싱글 'One More Time'을 발매했어요."
+  },
+  {
+    "id": "twice_n19",
+    "category": "그룹",
+    "text": "트와이스의 공식 컬러 두 가지는?",
+    "options": [
+      "애프리콧 & 네온 마젠타",
+      "핑크 & 블랙",
+      "퍼플 & 실버",
+      "민트 & 코랄"
+    ],
+    "answer": "애프리콧 & 네온 마젠타",
+    "explanation": "JYP는 애프리콧(PANTONE 712C)과 네온 마젠타(PANTONE 812C)를 공식 컬러로 발표했어요."
+  },
+  {
+    "id": "twice_n20",
+    "category": "그룹",
+    "text": "트와이스 공식 응원봉의 이름은?",
+    "options": [
+      "캔디봉",
+      "뿅망치봉",
+      "아이해봉",
+      "원스봉"
+    ],
+    "answer": "캔디봉",
+    "explanation": "트와이스 공식 응원봉은 '캔디봉(CANDYBONG)'이에요."
+  },
+  {
+    "id": "twice_n21",
+    "category": "활동",
+    "text": "유닛 MISAMO가 2023년 일본에서 발표한 데뷔 미니앨범은?",
+    "options": [
+      "Masterpiece",
+      "HAUTE COUTURE",
+      "Do Not Touch",
+      "Marshmallow"
+    ],
+    "answer": "Masterpiece",
+    "explanation": "MISAMO는 2023년 7월 26일 미니앨범 'Masterpiece'로 일본에서 데뷔했어요 (타이틀곡 'Do Not Touch')."
+  },
+  {
+    "id": "twice_n22",
+    "category": "앨범",
+    "text": "미니앨범 'BETWEEN 1&2'(2022)의 타이틀곡은?",
+    "options": [
+      "Talk that Talk",
+      "SET ME FREE",
+      "ONE SPARK",
+      "SCIENTIST"
+    ],
+    "answer": "Talk that Talk",
+    "explanation": "2022년 'BETWEEN 1&2'의 타이틀곡은 'Talk that Talk'예요."
+  },
+  {
+    "id": "twice_n23",
+    "category": "앨범",
+    "text": "미니앨범 'READY TO BE'(2023)의 타이틀곡은?",
+    "options": [
+      "SET ME FREE",
+      "Talk that Talk",
+      "ONE SPARK",
+      "Strategy"
+    ],
+    "answer": "SET ME FREE",
+    "explanation": "2023년 'READY TO BE'의 타이틀곡은 'SET ME FREE'예요."
+  },
+  {
+    "id": "twice_n24",
+    "category": "기록",
+    "text": "트와이스가 2025년 K팝 걸그룹 최초로 헤드라이너를 맡은 미국 음악 페스티벌은?",
+    "options": [
+      "롤라팔루자",
+      "코첼라",
+      "거버너스 볼",
+      "글래스턴베리"
+    ],
+    "answer": "롤라팔루자",
+    "explanation": "2025년 8월 2일 롤라팔루자 시카고에서 K팝 걸그룹 최초로 헤드라이너를 맡았어요."
+  },
+  {
+    "id": "twice_n25",
+    "category": "활동",
+    "text": "영화 '케이팝 데몬 헌터스'의 엔딩 크레디트 버전 'TAKEDOWN'을 부른 트와이스 멤버는?",
+    "options": [
+      "정연·지효·채영",
+      "나연·사나·다현",
+      "모모·미나·쯔위",
+      "지효·나연·사나"
+    ],
+    "answer": "정연·지효·채영",
+    "explanation": "정연, 지효, 채영이 'TAKEDOWN' 엔딩 크레디트 버전을 불렀어요."
   }
 ]

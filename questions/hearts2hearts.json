@@ -74,5 +74,395 @@
     ],
     "answer": "The Chase",
     "image": "images/hearts2hearts_mv1.jpg"
+  },
+  {
+    "id": "hearts2hearts_n01",
+    "category": "멤버",
+    "text": "하츠투하츠의 리더는 누구일까요?",
+    "options": [
+      "지우",
+      "카르멘",
+      "스텔라",
+      "유하"
+    ],
+    "answer": "지우",
+    "explanation": "하츠투하츠의 리더는 지우예요."
+  },
+  {
+    "id": "hearts2hearts_n02",
+    "category": "멤버",
+    "text": "하츠투하츠의 막내는 누구일까요?",
+    "options": [
+      "예온",
+      "이안",
+      "에이나",
+      "주은"
+    ],
+    "answer": "예온",
+    "explanation": "2010년 4월 19일생 예온이 막내예요."
+  },
+  {
+    "id": "hearts2hearts_n03",
+    "category": "멤버",
+    "text": "하츠투하츠 멤버 중 인도네시아 출신 멤버는?",
+    "options": [
+      "카르멘",
+      "스텔라",
+      "주은",
+      "유하"
+    ],
+    "answer": "카르멘",
+    "explanation": "카르멘은 SM 최초의 인도네시아 출신 데뷔 아이돌이에요."
+  },
+  {
+    "id": "hearts2hearts_n04",
+    "category": "멤버",
+    "text": "카르멘의 고향인 인도네시아의 섬은?",
+    "options": [
+      "발리",
+      "자바",
+      "수마트라",
+      "롬복"
+    ],
+    "answer": "발리",
+    "explanation": "카르멘은 인도네시아 발리 출신이에요."
+  },
+  {
+    "id": "hearts2hearts_n05",
+    "category": "멤버",
+    "text": "한국과 캐나다 국적을 함께 가진 하츠투하츠 멤버는?",
+    "options": [
+      "스텔라",
+      "카르멘",
+      "지우",
+      "에이나"
+    ],
+    "answer": "스텔라",
+    "explanation": "스텔라(김다현)는 한국·캐나다 국적이에요."
+  },
+  {
+    "id": "hearts2hearts_n06",
+    "category": "멤버",
+    "text": "하츠투하츠 리더 지우가 태어난 해는?",
+    "options": [
+      "2006년",
+      "2005년",
+      "2007년",
+      "2008년"
+    ],
+    "answer": "2006년",
+    "explanation": "지우는 2006년 9월 7일생이에요."
+  },
+  {
+    "id": "hearts2hearts_n07",
+    "category": "멤버",
+    "text": "하츠투하츠 막내 예온이 태어난 해는?",
+    "options": [
+      "2010년",
+      "2008년",
+      "2009년",
+      "2011년"
+    ],
+    "answer": "2010년",
+    "explanation": "예온은 2010년 4월 19일생이에요."
+  },
+  {
+    "id": "hearts2hearts_n08",
+    "category": "그룹",
+    "text": "하츠투하츠의 공식 팬덤 이름은?",
+    "options": [
+      "S2U",
+      "MY",
+      "NCTzen",
+      "GLLIT"
+    ],
+    "answer": "S2U",
+    "explanation": "팬덤명은 S2U이고 '하츄'라고 읽어요."
+  },
+  {
+    "id": "hearts2hearts_n09",
+    "category": "그룹",
+    "text": "그룹명 Hearts2Hearts와 팬덤명 S2U에 들어간 'S2'가 나타내는 모양은?",
+    "options": [
+      "하트",
+      "별",
+      "음표",
+      "숫자 2"
+    ],
+    "answer": "하트",
+    "explanation": "'S2'는 하트 모양 이모티콘을 뜻해요."
+  },
+  {
+    "id": "hearts2hearts_n10",
+    "category": "데뷔",
+    "text": "하츠투하츠의 데뷔 날짜는?",
+    "options": [
+      "2025년 2월 24일",
+      "2025년 1월 6일",
+      "2025년 3월 11일",
+      "2024년 11월 25일"
+    ],
+    "answer": "2025년 2월 24일",
+    "explanation": "하츠투하츠는 2025년 2월 24일 싱글 'The Chase'로 데뷔했어요."
+  },
+  {
+    "id": "hearts2hearts_n11",
+    "category": "노래",
+    "text": "데뷔 싱글 'The Chase'에 함께 수록된 곡은?",
+    "options": [
+      "Butterflies",
+      "STYLE",
+      "Pretty Please",
+      "Focus"
+    ],
+    "answer": "Butterflies",
+    "explanation": "데뷔 싱글에는 The Chase와 Butterflies가 실렸어요."
+  },
+  {
+    "id": "hearts2hearts_n12",
+    "category": "기록",
+    "text": "하츠투하츠가 처음으로 음악방송 1위를 한 프로그램은?",
+    "options": [
+      "더 쇼",
+      "인기가요",
+      "엠카운트다운",
+      "뮤직뱅크"
+    ],
+    "answer": "더 쇼",
+    "explanation": "2025년 3월 11일 '더 쇼'에서 The Chase로 첫 1위를 했어요."
+  },
+  {
+    "id": "hearts2hearts_n13",
+    "category": "기록",
+    "text": "하츠투하츠는 데뷔 며칠 만에 첫 음악방송 1위를 했을까요?",
+    "options": [
+      "15일",
+      "7일",
+      "30일",
+      "100일"
+    ],
+    "answer": "15일",
+    "explanation": "데뷔 15일 만인 2025년 3월 11일 첫 1위를 했어요."
+  },
+  {
+    "id": "hearts2hearts_n14",
+    "category": "노래",
+    "text": "2025년 6월 발매된 하츠투하츠의 디지털 싱글은?",
+    "options": [
+      "STYLE",
+      "Butterflies",
+      "RUDE!",
+      "Lemon Tang"
+    ],
+    "answer": "STYLE",
+    "explanation": "STYLE은 2025년 6월 18일 발매됐어요."
+  },
+  {
+    "id": "hearts2hearts_n15",
+    "category": "앨범",
+    "text": "하츠투하츠의 첫 미니앨범 이름은?",
+    "options": [
+      "FOCUS",
+      "Lemon Tang",
+      "The Chase",
+      "STYLE"
+    ],
+    "answer": "FOCUS",
+    "explanation": "미니 1집 'FOCUS'는 2025년 10월 20일 발매됐어요."
+  },
+  {
+    "id": "hearts2hearts_n16",
+    "category": "노래",
+    "text": "미니 1집 'FOCUS' 발매 전에 먼저 공개된 선공개곡은?",
+    "options": [
+      "Pretty Please",
+      "Butterflies",
+      "STYLE",
+      "15-LOVE"
+    ],
+    "answer": "Pretty Please",
+    "explanation": "Pretty Please는 2025년 9월 24일 선공개됐어요."
+  },
+  {
+    "id": "hearts2hearts_n17",
+    "category": "노래",
+    "text": "하츠투하츠의 하우스 장르 곡 'Focus'를 프로듀싱한 SM의 대표 작곡가는?",
+    "options": [
+      "KENZIE",
+      "유영진",
+      "테디",
+      "방시혁"
+    ],
+    "answer": "KENZIE",
+    "explanation": "'Focus'는 켄지(KENZIE)가 프로듀싱한 하우스 곡이에요."
+  },
+  {
+    "id": "hearts2hearts_n18",
+    "category": "기록",
+    "text": "2026년 2월 발매되어 하츠투하츠 첫 써클 디지털 차트 1위 곡이 된 노래는?",
+    "options": [
+      "RUDE!",
+      "Focus",
+      "STYLE",
+      "The Chase"
+    ],
+    "answer": "RUDE!",
+    "explanation": "RUDE!는 써클 디지털 차트 1위에 올라 그룹의 첫 1위 음원이 됐어요."
+  },
+  {
+    "id": "hearts2hearts_n19",
+    "category": "노래",
+    "text": "'RUDE!'의 브리지에서 독백 파트로 화제가 된 멤버는?",
+    "options": [
+      "스텔라",
+      "지우",
+      "카르멘",
+      "예온"
+    ],
+    "answer": "스텔라",
+    "explanation": "스텔라의 내레이션 파트가 챌린지와 밈으로 크게 유행했어요."
+  },
+  {
+    "id": "hearts2hearts_n20",
+    "category": "기록",
+    "text": "'RUDE!'가 처음 1위를 차지한 음악방송은?",
+    "options": [
+      "엠카운트다운",
+      "더 쇼",
+      "뮤직뱅크",
+      "쇼 챔피언"
+    ],
+    "answer": "엠카운트다운",
+    "explanation": "RUDE!는 2026년 3월 5일 엠카운트다운에서 첫 1위를 했어요."
+  },
+  {
+    "id": "hearts2hearts_n21",
+    "category": "앨범",
+    "text": "2026년 6월 발매된 하츠투하츠의 미니 2집 이름은?",
+    "options": [
+      "Lemon Tang",
+      "FOCUS",
+      "ICONIC HEART",
+      "The Chase"
+    ],
+    "answer": "Lemon Tang",
+    "explanation": "미니 2집 'Lemon Tang'은 2026년 6월 22일 발매됐어요."
+  },
+  {
+    "id": "hearts2hearts_n22",
+    "category": "앨범",
+    "text": "미니 2집 'Lemon Tang'에 함께 수록된 앞선 싱글은?",
+    "options": [
+      "RUDE!",
+      "STYLE",
+      "The Chase",
+      "Pretty Please"
+    ],
+    "answer": "RUDE!",
+    "explanation": "2026년 2월 싱글 RUDE!가 Lemon Tang 앨범에 실렸어요."
+  },
+  {
+    "id": "hearts2hearts_n23",
+    "category": "활동",
+    "text": "2026년 8월 발매된 하츠투하츠의 일본 데뷔 싱글은?",
+    "options": [
+      "ICONIC HEART",
+      "Lemon Tang",
+      "Next Chapter",
+      "Moonride"
+    ],
+    "answer": "ICONIC HEART",
+    "explanation": "하츠투하츠는 2026년 8월 싱글 'ICONIC HEART'로 일본에 정식 데뷔했어요."
+  },
+  {
+    "id": "hearts2hearts_n24",
+    "category": "기록",
+    "text": "하츠투하츠가 2025 MAMA 어워즈에서 받은 상은?",
+    "options": [
+      "베스트 뉴 아티스트",
+      "올해의 앨범",
+      "올해의 노래",
+      "올해의 가수"
+    ],
+    "answer": "베스트 뉴 아티스트",
+    "explanation": "하츠투하츠는 2025 MAMA에서 신인상(베스트 뉴 아티스트)을 받았어요."
+  },
+  {
+    "id": "hearts2hearts_n25",
+    "category": "기록",
+    "text": "하츠투하츠가 2025 멜론뮤직어워즈에서 받은 상은?",
+    "options": [
+      "올해의 신인상",
+      "올해의 앨범",
+      "올해의 레코드",
+      "올해의 아티스트"
+    ],
+    "answer": "올해의 신인상",
+    "explanation": "하츠투하츠는 MMA 2025에서 올해의 신인상을 받았어요."
+  },
+  {
+    "id": "hearts2hearts_n26",
+    "category": "활동",
+    "text": "하츠투하츠가 2025년 6월 홍보대사로 위촉된 도시는?",
+    "options": [
+      "서울",
+      "부산",
+      "제주",
+      "인천"
+    ],
+    "answer": "서울",
+    "explanation": "2025년 6월 17일 엔하이픈 등과 함께 서울특별시 홍보대사로 위촉됐어요."
+  },
+  {
+    "id": "hearts2hearts_n27",
+    "category": "그룹",
+    "text": "하츠투하츠는 어느 그룹 이후 가장 많은 인원으로 데뷔한 SM 걸그룹일까요?",
+    "options": [
+      "소녀시대",
+      "f(x)",
+      "레드벨벳",
+      "에스파"
+    ],
+    "answer": "소녀시대",
+    "explanation": "8인조 하츠투하츠는 9인조 소녀시대 이후 SM 최다 인원 걸그룹이에요."
+  },
+  {
+    "id": "hearts2hearts_n28",
+    "category": "멤버",
+    "text": "하츠투하츠 리더 지우의 본명은?",
+    "options": [
+      "최지우",
+      "김지우",
+      "박지우",
+      "이지우"
+    ],
+    "answer": "최지우",
+    "explanation": "지우의 본명은 최지우예요."
+  },
+  {
+    "id": "hearts2hearts_n29",
+    "category": "활동",
+    "text": "2026년 2월 서울 올림픽홀에서 열린 하츠투하츠 첫 팬미팅의 이름은?",
+    "options": [
+      "HEARTS 2 HOUSE",
+      "Chase Our Hearts",
+      "Ready! S2U",
+      "SMTOWN LIVE"
+    ],
+    "answer": "HEARTS 2 HOUSE",
+    "explanation": "첫 팬미팅 'HEARTS 2 HOUSE'는 2026년 2월 21~22일 올림픽홀에서 열렸어요."
+  },
+  {
+    "id": "hearts2hearts_n30",
+    "category": "멤버",
+    "text": "다음 중 하츠투하츠 멤버가 아닌 사람은?",
+    "options": [
+      "닝닝",
+      "유하",
+      "주은",
+      "이안"
+    ],
+    "answer": "닝닝",
+    "explanation": "닝닝은 에스파 멤버이고, 유하·주은·이안은 하츠투하츠 멤버예요."
   }
 ]

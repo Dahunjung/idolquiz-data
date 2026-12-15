@@ -149,5 +149,330 @@
     ],
     "answer": "One and Only",
     "image": "images/boynextdoor_mv1.jpg"
+  },
+  {
+    "id": "boynextdoor_n01",
+    "category": "멤버",
+    "text": "보이넥스트도어의 리더는?",
+    "options": [
+      "명재현",
+      "태산",
+      "성호",
+      "리우"
+    ],
+    "answer": "명재현",
+    "explanation": "보이넥스트도어의 리더는 명재현이에요."
+  },
+  {
+    "id": "boynextdoor_n02",
+    "category": "멤버",
+    "text": "보이넥스트도어의 막내(2006년생)는?",
+    "options": [
+      "운학",
+      "이한",
+      "태산",
+      "리우"
+    ],
+    "answer": "운학",
+    "explanation": "운학은 2006년 11월 29일생으로 막내예요."
+  },
+  {
+    "id": "boynextdoor_n03",
+    "category": "멤버",
+    "text": "보이넥스트도어 태산의 본명은?",
+    "options": [
+      "한동민",
+      "김동현",
+      "이상혁",
+      "박성호"
+    ],
+    "answer": "한동민",
+    "explanation": "태산의 본명은 한동민이에요."
+  },
+  {
+    "id": "boynextdoor_n04",
+    "category": "멤버",
+    "text": "보이넥스트도어 이한의 본명은?",
+    "options": [
+      "김동현",
+      "한동민",
+      "김운학",
+      "이상혁"
+    ],
+    "answer": "김동현",
+    "explanation": "이한의 본명은 김동현이에요."
+  },
+  {
+    "id": "boynextdoor_n05",
+    "category": "멤버",
+    "text": "보이넥스트도어 리우의 본명은?",
+    "options": [
+      "이상혁",
+      "박성호",
+      "김동현",
+      "한동민"
+    ],
+    "answer": "이상혁",
+    "explanation": "리우의 본명은 이상혁이에요."
+  },
+  {
+    "id": "boynextdoor_n06",
+    "category": "데뷔",
+    "text": "보이넥스트도어의 데뷔 날짜는?",
+    "options": [
+      "2023년 5월 30일",
+      "2023년 7월 10일",
+      "2023년 9월 4일",
+      "2023년 3월 27일"
+    ],
+    "answer": "2023년 5월 30일",
+    "explanation": "보이넥스트도어는 2023년 5월 30일 싱글 《WHO!》로 데뷔했어요."
+  },
+  {
+    "id": "boynextdoor_n07",
+    "category": "앨범",
+    "text": "보이넥스트도어의 데뷔 싱글 앨범 이름은?",
+    "options": [
+      "WHO!",
+      "WHY..",
+      "HOW?",
+      "19.99"
+    ],
+    "answer": "WHO!",
+    "explanation": "첫 싱글 《WHO!》로 데뷔했고, 이후 《WHY..》《HOW?》로 이어졌어요."
+  },
+  {
+    "id": "boynextdoor_n08",
+    "category": "앨범",
+    "text": "보이넥스트도어 첫 미니앨범 《WHY..》의 타이틀곡은?",
+    "options": [
+      "뭣 같아",
+      "Earth, Wind & Fire",
+      "One and Only",
+      "Nice Guy"
+    ],
+    "answer": "뭣 같아",
+    "explanation": "2023년 9월 발매된 《WHY..》의 타이틀곡은 '뭣 같아'예요."
+  },
+  {
+    "id": "boynextdoor_n09",
+    "category": "앨범",
+    "text": "보이넥스트도어 미니앨범 《HOW?》(2024)의 타이틀곡은?",
+    "options": [
+      "Earth, Wind & Fire",
+      "뭣 같아",
+      "I Feel Good",
+      "Hollywood Action"
+    ],
+    "answer": "Earth, Wind & Fire",
+    "explanation": "2024년 4월 발매된 《HOW?》의 타이틀곡은 'Earth, Wind & Fire'예요."
+  },
+  {
+    "id": "boynextdoor_n10",
+    "category": "앨범",
+    "text": "보이넥스트도어 미니앨범 《19.99》(2024)의 타이틀곡은?",
+    "options": [
+      "Nice Guy",
+      "I Feel Good",
+      "Earth, Wind & Fire",
+      "VIRAL"
+    ],
+    "answer": "Nice Guy",
+    "explanation": "2024년 9월 9일 발매된 《19.99》의 타이틀곡은 'Nice Guy'예요."
+  },
+  {
+    "id": "boynextdoor_n11",
+    "category": "노래",
+    "text": "보이넥스트도어가 《19.99》 발매 전에 먼저 공개한 곡은?",
+    "options": [
+      "부모님 관람불가",
+      "오늘만 I LOVE YOU",
+      "Lucky Charm",
+      "Fadeaway"
+    ],
+    "answer": "부모님 관람불가",
+    "explanation": "'부모님 관람불가'는 2024년 9월 2일 먼저 공개된 《19.99》 수록곡이에요."
+  },
+  {
+    "id": "boynextdoor_n12",
+    "category": "앨범",
+    "text": "보이넥스트도어 미니앨범 《No Genre》(2025)의 타이틀곡은?",
+    "options": [
+      "I Feel Good",
+      "Nice Guy",
+      "Hollywood Action",
+      "부모님 관람불가"
+    ],
+    "answer": "I Feel Good",
+    "explanation": "2025년 5월 13일 발매된 《No Genre》의 타이틀곡은 'I Feel Good'이에요."
+  },
+  {
+    "id": "boynextdoor_n13",
+    "category": "앨범",
+    "text": "보이넥스트도어 미니앨범 《The Action》(2025)의 타이틀곡은?",
+    "options": [
+      "Hollywood Action",
+      "I Feel Good",
+      "Earth, Wind & Fire",
+      "Nice Guy"
+    ],
+    "answer": "Hollywood Action",
+    "explanation": "2025년 10월 20일 발매된 《The Action》의 타이틀곡은 'Hollywood Action'이에요."
+  },
+  {
+    "id": "boynextdoor_n14",
+    "category": "앨범",
+    "text": "보이넥스트도어의 첫 정규 앨범(2026년 6월) 이름은?",
+    "options": [
+      "HOME",
+      "No Genre",
+      "The Action",
+      "WHO!"
+    ],
+    "answer": "HOME",
+    "explanation": "2026년 6월 8일 첫 정규 앨범 《HOME》을 발매했어요."
+  },
+  {
+    "id": "boynextdoor_n15",
+    "category": "노래",
+    "text": "보이넥스트도어 정규 1집 《HOME》의 타이틀곡은?",
+    "options": [
+      "VIRAL",
+      "Hollywood Action",
+      "I Feel Good",
+      "Nice Guy"
+    ],
+    "answer": "VIRAL",
+    "explanation": "정규 1집 《HOME》의 타이틀곡은 'VIRAL'이에요."
+  },
+  {
+    "id": "boynextdoor_n16",
+    "category": "기록",
+    "text": "보이넥스트도어가 데뷔 후 처음 음악방송 1위를 한 프로그램은?",
+    "options": [
+      "더 쇼",
+      "인기가요",
+      "뮤직뱅크",
+      "쇼! 음악중심"
+    ],
+    "answer": "더 쇼",
+    "explanation": "2023년 9월 12일 SBS M '더 쇼'에서 '뭣 같아'로 첫 1위를 했어요."
+  },
+  {
+    "id": "boynextdoor_n17",
+    "category": "기록",
+    "text": "보이넥스트도어에게 첫 음악방송 1위를 안겨 준 곡은?",
+    "options": [
+      "뭣 같아",
+      "One and Only",
+      "Earth, Wind & Fire",
+      "Serenade"
+    ],
+    "answer": "뭣 같아",
+    "explanation": "2023년 9월 '뭣 같아'로 더 쇼와 쇼 챔피언에서 1위를 했어요."
+  },
+  {
+    "id": "boynextdoor_n18",
+    "category": "기록",
+    "text": "보이넥스트도어의 앨범 중 처음으로 첫 주 판매량 100만 장을 넘긴 앨범은?",
+    "options": [
+      "No Genre",
+      "19.99",
+      "HOW?",
+      "WHY.."
+    ],
+    "answer": "No Genre",
+    "explanation": "《No Genre》는 한터차트 기준 첫 주 약 116만 장으로 첫 초동 밀리언셀러가 됐어요."
+  },
+  {
+    "id": "boynextdoor_n19",
+    "category": "활동",
+    "text": "보이넥스트도어의 일본 데뷔 싱글 제목은?",
+    "options": [
+      "AND,",
+      "BOYLIFE",
+      "Boom Boom Boom",
+      "SAY CHEESE"
+    ],
+    "answer": "AND,",
+    "explanation": "2024년 7월 10일 일본 싱글 《AND,》로 일본에 데뷔했어요."
+  },
+  {
+    "id": "boynextdoor_n20",
+    "category": "노래",
+    "text": "보이넥스트도어가 부른 네이버 웹툰 '가비지타임' OST는?",
+    "options": [
+      "Fadeaway",
+      "Lucky Charm",
+      "Serenade",
+      "Crying"
+    ],
+    "answer": "Fadeaway",
+    "explanation": "2023년 11월 공개된 'Fadeaway'는 웹툰 가비지타임 완결 기념 OST예요."
+  },
+  {
+    "id": "boynextdoor_n21",
+    "category": "노래",
+    "text": "보이넥스트도어가 부른 JTBC 드라마 '낮과 밤이 다른 그녀' OST는?",
+    "options": [
+      "Lucky Charm",
+      "Fadeaway",
+      "Nice Guy",
+      "오늘만 I LOVE YOU"
+    ],
+    "answer": "Lucky Charm",
+    "explanation": "'Lucky Charm'은 2024년 6월 공개된 '낮과 밤이 다른 그녀' OST예요."
+  },
+  {
+    "id": "boynextdoor_n22",
+    "category": "노래",
+    "text": "보이넥스트도어가 2025년 1월 발매한 디지털 싱글은?",
+    "options": [
+      "오늘만 I LOVE YOU",
+      "부모님 관람불가",
+      "Hollywood Action",
+      "VIRAL"
+    ],
+    "answer": "오늘만 I LOVE YOU",
+    "explanation": "'오늘만 I LOVE YOU'는 2025년 1월 6일 발매된 디지털 싱글이에요."
+  },
+  {
+    "id": "boynextdoor_n23",
+    "category": "활동",
+    "text": "보이넥스트도어의 첫 단독 투어 이름은?",
+    "options": [
+      "KNOCK ON Vol.1",
+      "HERE AND NOW",
+      "24/7:With:Us",
+      "ONEDOORful Day"
+    ],
+    "answer": "KNOCK ON Vol.1",
+    "explanation": "첫 단독 투어 'KNOCK ON Vol.1'은 2024년 12월 인천에서 시작했어요."
+  },
+  {
+    "id": "boynextdoor_n24",
+    "category": "활동",
+    "text": "보이넥스트도어가 2025년 8월 출연한 미국 시카고의 대형 음악 페스티벌은?",
+    "options": [
+      "롤라팔루자",
+      "코첼라",
+      "거버너스 볼",
+      "프리마베라 사운드"
+    ],
+    "answer": "롤라팔루자",
+    "explanation": "2025년 8월 시카고 그랜트 공원에서 열린 롤라팔루자 시카고 무대에 올랐어요."
+  },
+  {
+    "id": "boynextdoor_n25",
+    "category": "활동",
+    "text": "Mnet '엠카운트다운'에서 성한빈과 함께 MC를 맡았던 보이넥스트도어 멤버는?",
+    "options": [
+      "명재현",
+      "운학",
+      "이한",
+      "성호"
+    ],
+    "answer": "명재현",
+    "explanation": "명재현은 2024~2025년 엠카운트다운 MC로 활동했어요."
   }
 ]

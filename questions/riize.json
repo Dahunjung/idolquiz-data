@@ -138,5 +138,330 @@
     ],
     "answer": "Get A Guitar",
     "image": "images/riize_mv1.jpg"
+  },
+  {
+    "id": "riize_n01",
+    "category": "데뷔",
+    "text": "라이즈의 데뷔 날짜는?",
+    "options": [
+      "2023년 9월 4일",
+      "2023년 9월 14일",
+      "2023년 8월 4일",
+      "2023년 10월 4일"
+    ],
+    "answer": "2023년 9월 4일",
+    "explanation": "라이즈는 2023년 9월 4일 싱글 앨범 《Get A Guitar》로 데뷔했어요."
+  },
+  {
+    "id": "riize_n02",
+    "category": "데뷔",
+    "text": "라이즈가 데뷔할 당시 멤버는 몇 명이었을까요?",
+    "options": [
+      "5명",
+      "6명",
+      "7명",
+      "8명"
+    ],
+    "answer": "7명",
+    "explanation": "쇼타로·은석·성찬·원빈·승한·소희·앤톤 7명으로 데뷔했어요."
+  },
+  {
+    "id": "riize_n03",
+    "category": "기록",
+    "text": "라이즈 데뷔 싱글 앨범 《Get A Guitar》의 첫 주 판매량은 약 몇 장을 넘었을까요?",
+    "options": [
+      "10만 장",
+      "50만 장",
+      "100만 장",
+      "300만 장"
+    ],
+    "answer": "100만 장",
+    "explanation": "데뷔 앨범이 첫 주에 100만 장 넘게 팔려 밀리언셀러가 됐어요."
+  },
+  {
+    "id": "riize_n04",
+    "category": "멤버",
+    "text": "라이즈의 맏형은 누구일까요?",
+    "options": [
+      "쇼타로",
+      "은석",
+      "성찬",
+      "원빈"
+    ],
+    "answer": "쇼타로",
+    "explanation": "쇼타로는 2000년 11월 25일생으로 맏형이에요."
+  },
+  {
+    "id": "riize_n05",
+    "category": "멤버",
+    "text": "라이즈의 막내는 누구일까요?",
+    "options": [
+      "앤톤",
+      "소희",
+      "원빈",
+      "성찬"
+    ],
+    "answer": "앤톤",
+    "explanation": "앤톤은 2004년 3월 21일생으로 막내예요."
+  },
+  {
+    "id": "riize_n06",
+    "category": "멤버",
+    "text": "앤톤의 아버지인 가수 겸 작곡가는?",
+    "options": [
+      "윤상",
+      "윤종신",
+      "김동률",
+      "이적"
+    ],
+    "answer": "윤상",
+    "explanation": "앤톤은 가수 겸 작곡가 윤상의 아들이에요."
+  },
+  {
+    "id": "riize_n07",
+    "category": "멤버",
+    "text": "라이즈 합류 전 NCT 멤버로 활동했던 두 사람은?",
+    "options": [
+      "쇼타로·성찬",
+      "원빈·소희",
+      "은석·앤톤",
+      "성찬·원빈"
+    ],
+    "answer": "쇼타로·성찬",
+    "explanation": "쇼타로와 성찬은 2023년 NCT를 떠나 라이즈에 합류했어요."
+  },
+  {
+    "id": "riize_n08",
+    "category": "멤버",
+    "text": "쇼타로의 국적은?",
+    "options": [
+      "일본",
+      "중국",
+      "태국",
+      "미국"
+    ],
+    "answer": "일본",
+    "explanation": "쇼타로는 일본 출신 멤버예요."
+  },
+  {
+    "id": "riize_n09",
+    "category": "멤버",
+    "text": "앤톤이 태어난 해는?",
+    "options": [
+      "2002년",
+      "2003년",
+      "2004년",
+      "2005년"
+    ],
+    "answer": "2004년",
+    "explanation": "앤톤은 2004년 3월 21일생이에요."
+  },
+  {
+    "id": "riize_n10",
+    "category": "그룹",
+    "text": "라이즈가 내세운 음악 장르(콘셉트)는?",
+    "options": [
+      "이모셔널 팝",
+      "하이틴 팝",
+      "시티 팝",
+      "퍼포먼스 팝"
+    ],
+    "answer": "이모셔널 팝",
+    "explanation": "일상의 경험에서 나온 감정을 노래하는 '이모셔널 팝'을 내세웠어요."
+  },
+  {
+    "id": "riize_n11",
+    "category": "그룹",
+    "text": "팬덤명 BRIIZE로 바뀌기 전 처음 발표됐던 팬덤 이름은?",
+    "options": [
+      "SUNZ",
+      "WIIND",
+      "RIIZEN",
+      "BREEZE"
+    ],
+    "answer": "SUNZ",
+    "explanation": "처음엔 'SUNZ'로 발표했다가 이틀 만에 'BRIIZE'로 바꿨어요."
+  },
+  {
+    "id": "riize_n12",
+    "category": "기록",
+    "text": "라이즈가 첫 음악방송 1위를 차지한 곡은?",
+    "options": [
+      "Love 119",
+      "Get A Guitar",
+      "Talk Saxy",
+      "Siren"
+    ],
+    "answer": "Love 119",
+    "explanation": "2024년 1월 'Love 119'로 첫 음악방송 1위를 했어요."
+  },
+  {
+    "id": "riize_n13",
+    "category": "기록",
+    "text": "라이즈가 'Love 119'로 첫 1위를 차지한 음악방송은?",
+    "options": [
+      "엠카운트다운",
+      "더 쇼",
+      "쇼 챔피언",
+      "뮤직뱅크"
+    ],
+    "answer": "엠카운트다운",
+    "explanation": "2024년 1월 18일 Mnet '엠카운트다운'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "riize_n14",
+    "category": "기록",
+    "text": "라이즈가 2023 멜론뮤직어워드(MMA)에서 받은 상은?",
+    "options": [
+      "신인상",
+      "대상",
+      "올해의 앨범",
+      "베스트 퍼포먼스"
+    ],
+    "answer": "신인상",
+    "explanation": "데뷔한 해인 2023년 멜론뮤직어워드에서 신인상을 받았어요."
+  },
+  {
+    "id": "riize_n15",
+    "category": "노래",
+    "text": "라이즈의 'Talk Saxy'가 발매된 해는?",
+    "options": [
+      "2022년",
+      "2023년",
+      "2024년",
+      "2025년"
+    ],
+    "answer": "2023년",
+    "explanation": "'Talk Saxy'는 데뷔한 해인 2023년 10월에 발매됐어요."
+  },
+  {
+    "id": "riize_n16",
+    "category": "노래",
+    "text": "라이즈의 'Love 119'가 발매된 해는?",
+    "options": [
+      "2023년",
+      "2024년",
+      "2025년",
+      "2026년"
+    ],
+    "answer": "2024년",
+    "explanation": "'Love 119'는 2024년 1월에 발매됐어요."
+  },
+  {
+    "id": "riize_n17",
+    "category": "앨범",
+    "text": "라이즈의 첫 미니앨범은?",
+    "options": [
+      "RIIZING",
+      "ODYSSEY",
+      "Get A Guitar",
+      "FAME"
+    ],
+    "answer": "RIIZING",
+    "explanation": "2024년 6월 첫 미니앨범 《RIIZING》을 발매했어요."
+  },
+  {
+    "id": "riize_n18",
+    "category": "노래",
+    "text": "첫 미니앨범 《RIIZING》의 타이틀곡은?",
+    "options": [
+      "Boom Boom Bass",
+      "Siren",
+      "Impossible",
+      "Fly Up"
+    ],
+    "answer": "Boom Boom Bass",
+    "explanation": "《RIIZING》의 타이틀곡은 'Boom Boom Bass'예요."
+  },
+  {
+    "id": "riize_n19",
+    "category": "노래",
+    "text": "다음 중 미니앨범 《RIIZING》에 실린 곡은?",
+    "options": [
+      "One Kiss",
+      "Fly Up",
+      "Get A Guitar",
+      "Combo"
+    ],
+    "answer": "One Kiss",
+    "explanation": "《RIIZING》에는 'Boom Boom Bass', 'Siren', 'Impossible', '9 Days', 'Honestly', 'One Kiss'가 실렸어요."
+  },
+  {
+    "id": "riize_n20",
+    "category": "노래",
+    "text": "데뷔 1주년인 2024년 9월 4일 발매된 《RIIZING : Epilogue》의 타이틀곡은?",
+    "options": [
+      "Combo",
+      "Boom Boom Bass",
+      "Fly Up",
+      "Lucky"
+    ],
+    "answer": "Combo",
+    "explanation": "《RIIZING : Epilogue》의 타이틀곡은 'Combo'예요."
+  },
+  {
+    "id": "riize_n21",
+    "category": "앨범",
+    "text": "라이즈의 첫 정규 앨범은?",
+    "options": [
+      "ODYSSEY",
+      "RIIZING",
+      "FAME",
+      "Get A Guitar"
+    ],
+    "answer": "ODYSSEY",
+    "explanation": "2025년 5월 첫 정규 앨범 《ODYSSEY》를 발매했어요."
+  },
+  {
+    "id": "riize_n22",
+    "category": "노래",
+    "text": "정규 1집 《ODYSSEY》의 타이틀곡은?",
+    "options": [
+      "Fly Up",
+      "Boom Boom Bass",
+      "Combo",
+      "Talk Saxy"
+    ],
+    "answer": "Fly Up",
+    "explanation": "《ODYSSEY》의 타이틀곡은 1950년대 로큰롤에서 영감을 받은 'Fly Up'이에요."
+  },
+  {
+    "id": "riize_n23",
+    "category": "앨범",
+    "text": "라이즈가 2025년 11월 발매한 싱글 앨범의 이름은?",
+    "options": [
+      "FAME",
+      "ODYSSEY",
+      "RIIZING",
+      "Lucky"
+    ],
+    "answer": "FAME",
+    "explanation": "2025년 11월 싱글 앨범 《FAME》을 발매했어요."
+  },
+  {
+    "id": "riize_n24",
+    "category": "활동",
+    "text": "라이즈가 2024년 9월 일본 정식 데뷔 때 발매한 싱글은?",
+    "options": [
+      "Lucky",
+      "Talk Saxy",
+      "Fly Up",
+      "Boom Boom Bass"
+    ],
+    "answer": "Lucky",
+    "explanation": "2024년 9월 5일 싱글 《Lucky》로 일본에 정식 데뷔했어요."
+  },
+  {
+    "id": "riize_n25",
+    "category": "멤버",
+    "text": "쇼타로가 태어난 해는?",
+    "options": [
+      "1999년",
+      "2000년",
+      "2001년",
+      "2002년"
+    ],
+    "answer": "2000년",
+    "explanation": "쇼타로는 2000년 11월 25일생이에요."
   }
 ]

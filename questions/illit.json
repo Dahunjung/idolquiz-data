@@ -137,5 +137,330 @@
     ],
     "answer": "Magnetic",
     "image": "images/illit_mv1.jpg"
+  },
+  {
+    "id": "illit_n01",
+    "category": "멤버",
+    "text": "다음 중 일본 출신인 아일릿 멤버는?",
+    "options": [
+      "모카",
+      "윤아",
+      "민주",
+      "원희"
+    ],
+    "answer": "모카",
+    "explanation": "모카와 이로하가 일본 출신 멤버예요."
+  },
+  {
+    "id": "illit_n02",
+    "category": "멤버",
+    "text": "아일릿의 막내는 누구일까요?",
+    "options": [
+      "이로하",
+      "원희",
+      "모카",
+      "민주"
+    ],
+    "answer": "이로하",
+    "explanation": "2008년 2월생 이로하가 막내예요."
+  },
+  {
+    "id": "illit_n03",
+    "category": "멤버",
+    "text": "아일릿 멤버 중 가장 나이가 많은 맏언니는?",
+    "options": [
+      "윤아",
+      "민주",
+      "모카",
+      "원희"
+    ],
+    "answer": "윤아",
+    "explanation": "윤아는 2004년 1월 15일생으로 멤버 중 가장 언니예요."
+  },
+  {
+    "id": "illit_n04",
+    "category": "그룹",
+    "text": "'R U Next?' 파이널 글로벌 투표에서 1위를 차지한 아일릿 멤버는?",
+    "options": [
+      "원희",
+      "윤아",
+      "이로하",
+      "민주"
+    ],
+    "answer": "원희",
+    "explanation": "원희는 R U Next? 파이널 글로벌 투표 1위로 데뷔를 확정했어요."
+  },
+  {
+    "id": "illit_n05",
+    "category": "멤버",
+    "text": "아일릿 원희가 태어난 해는?",
+    "options": [
+      "2007년",
+      "2004년",
+      "2006년",
+      "2008년"
+    ],
+    "answer": "2007년",
+    "explanation": "원희는 2007년 6월 26일생이에요."
+  },
+  {
+    "id": "illit_n06",
+    "category": "그룹",
+    "text": "아일릿을 탄생시킨 'R U Next?'를 방송한 방송사는?",
+    "options": [
+      "JTBC",
+      "Mnet",
+      "SBS",
+      "KBS2"
+    ],
+    "answer": "JTBC",
+    "explanation": "R U Next?는 2023년 JTBC에서 방송됐어요."
+  },
+  {
+    "id": "illit_n07",
+    "category": "데뷔",
+    "text": "아일릿의 데뷔 날짜는?",
+    "options": [
+      "2024년 3월 25일",
+      "2024년 1월 15일",
+      "2024년 4월 29일",
+      "2023년 9월 1일"
+    ],
+    "answer": "2024년 3월 25일",
+    "explanation": "아일릿은 2024년 3월 25일 미니 1집으로 데뷔했어요."
+  },
+  {
+    "id": "illit_n08",
+    "category": "앨범",
+    "text": "아일릿의 데뷔 미니앨범 이름은?",
+    "options": [
+      "SUPER REAL ME",
+      "I'LL LIKE YOU",
+      "bomb",
+      "NOT CUTE ANYMORE"
+    ],
+    "answer": "SUPER REAL ME",
+    "explanation": "데뷔 앨범은 미니 1집 'SUPER REAL ME'예요."
+  },
+  {
+    "id": "illit_n09",
+    "category": "기록",
+    "text": "'Magnetic'이 처음 진입한 미국 빌보드 HOT 100 순위는?",
+    "options": [
+      "91위",
+      "51위",
+      "71위",
+      "99위"
+    ],
+    "answer": "91위",
+    "explanation": "Magnetic은 HOT 100에 91위로 진입해 K팝 그룹 데뷔곡 최초의 HOT 100 진입 기록을 세웠어요."
+  },
+  {
+    "id": "illit_n10",
+    "category": "기록",
+    "text": "아일릿이 데뷔 후 처음으로 음악방송 1위를 한 프로그램은?",
+    "options": [
+      "더 쇼",
+      "인기가요",
+      "엠카운트다운",
+      "뮤직뱅크"
+    ],
+    "answer": "더 쇼",
+    "explanation": "2024년 4월 2일 SBS M '더 쇼'에서 Magnetic으로 첫 1위를 했어요."
+  },
+  {
+    "id": "illit_n11",
+    "category": "앨범",
+    "text": "2024년 10월 발매된 아일릿의 미니 2집 이름은?",
+    "options": [
+      "I'LL LIKE YOU",
+      "SUPER REAL ME",
+      "bomb",
+      "MAMIHLAPINATAPAI"
+    ],
+    "answer": "I'LL LIKE YOU",
+    "explanation": "미니 2집 'I'LL LIKE YOU'는 2024년 10월 21일에 나왔어요."
+  },
+  {
+    "id": "illit_n12",
+    "category": "노래",
+    "text": "미니 2집 'I'LL LIKE YOU'의 타이틀곡은?",
+    "options": [
+      "Cherish (My Love)",
+      "Tick-Tack",
+      "Magnetic",
+      "It's Me"
+    ],
+    "answer": "Cherish (My Love)",
+    "explanation": "I'LL LIKE YOU의 타이틀곡은 'Cherish (My Love)'예요."
+  },
+  {
+    "id": "illit_n13",
+    "category": "노래",
+    "text": "아일릿의 'Tick-Tack'이 수록된 앨범은?",
+    "options": [
+      "I'LL LIKE YOU",
+      "SUPER REAL ME",
+      "bomb",
+      "MAMIHLAPINATAPAI"
+    ],
+    "answer": "I'LL LIKE YOU",
+    "explanation": "Tick-Tack은 미니 2집 I'LL LIKE YOU의 수록곡이에요."
+  },
+  {
+    "id": "illit_n14",
+    "category": "노래",
+    "text": "미니 3집 'bomb'의 타이틀곡은?",
+    "options": [
+      "빌려온 고양이 (Do the Dance)",
+      "Cherish (My Love)",
+      "It's Me",
+      "Almond Chocolate"
+    ],
+    "answer": "빌려온 고양이 (Do the Dance)",
+    "explanation": "2025년 6월 발매된 bomb의 타이틀곡은 '빌려온 고양이 (Do the Dance)'예요."
+  },
+  {
+    "id": "illit_n15",
+    "category": "앨범",
+    "text": "아일릿의 미니 3집 'bomb'이 발매된 해는?",
+    "options": [
+      "2025년",
+      "2024년",
+      "2026년",
+      "2023년"
+    ],
+    "answer": "2025년",
+    "explanation": "bomb은 2025년 6월 16일에 발매됐어요."
+  },
+  {
+    "id": "illit_n16",
+    "category": "노래",
+    "text": "2025년 밸런타인데이(2월 14일)에 발매된 아일릿의 일본어 디지털 싱글은?",
+    "options": [
+      "Almond Chocolate",
+      "Topping",
+      "Lucky Girl Syndrome",
+      "Pimple"
+    ],
+    "answer": "Almond Chocolate",
+    "explanation": "Almond Chocolate는 2025년 2월 14일 일본에서 먼저 발매됐어요."
+  },
+  {
+    "id": "illit_n17",
+    "category": "활동",
+    "text": "2025년 9월 발매된 아일릿의 일본 데뷔 싱글은?",
+    "options": [
+      "時よ止まれ (Toki Yo Tomare)",
+      "Almond Chocolate",
+      "Sunday Morning",
+      "Secret Quest"
+    ],
+    "answer": "時よ止まれ (Toki Yo Tomare)",
+    "explanation": "아일릿은 2025년 9월 1일 싱글 '時よ止まれ'로 일본에 정식 데뷔했어요."
+  },
+  {
+    "id": "illit_n18",
+    "category": "노래",
+    "text": "2026년 4월 발매된 미니 4집 'MAMIHLAPINATAPAI'의 타이틀곡은?",
+    "options": [
+      "It's Me",
+      "Cherish (My Love)",
+      "Magnetic",
+      "Tick-Tack"
+    ],
+    "answer": "It's Me",
+    "explanation": "미니 4집 MAMIHLAPINATAPAI의 타이틀곡은 'It's Me'예요."
+  },
+  {
+    "id": "illit_n19",
+    "category": "활동",
+    "text": "아일릿이 부른 'Secret Quest'가 한국어판 엔딩 테마로 쓰인 애니메이션은?",
+    "options": [
+      "포켓몬스터",
+      "원피스",
+      "명탐정 코난",
+      "짱구는 못말려"
+    ],
+    "answer": "포켓몬스터",
+    "explanation": "Secret Quest는 포켓몬스터(Pokémon Horizons) 한국어 더빙판 엔딩 테마예요."
+  },
+  {
+    "id": "illit_n20",
+    "category": "기록",
+    "text": "아일릿이 2024 MAMA 어워즈에서 받은 상은?",
+    "options": [
+      "베스트 뉴 아티스트",
+      "올해의 앨범",
+      "올해의 가수",
+      "베스트 댄스 퍼포먼스 남자 그룹"
+    ],
+    "answer": "베스트 뉴 아티스트",
+    "explanation": "아일릿은 2024 MAMA에서 신인상(베스트 뉴 아티스트)을 받았어요."
+  },
+  {
+    "id": "illit_n21",
+    "category": "기록",
+    "text": "아일릿이 일본 정식 데뷔 전인 2024년에 신인상을 받은 일본 시상식은?",
+    "options": [
+      "일본 레코드 대상",
+      "홍백가합전",
+      "MTV VMAJ",
+      "오리콘 연간 랭킹"
+    ],
+    "answer": "일본 레코드 대상",
+    "explanation": "아일릿은 제66회 일본 레코드 대상에서 신인상을 받았어요."
+  },
+  {
+    "id": "illit_n22",
+    "category": "기록",
+    "text": "2024년 6월 아일릿이 처음으로 선정된 미국 빌보드의 타이틀은?",
+    "options": [
+      "K팝 이달의 루키",
+      "올해의 아티스트",
+      "이달의 앨범",
+      "핫샷 데뷔"
+    ],
+    "answer": "K팝 이달의 루키",
+    "explanation": "아일릿은 빌보드가 처음 선정한 'K팝 이달의 루키(K-pop Rookie of the Month)'였어요."
+  },
+  {
+    "id": "illit_n23",
+    "category": "그룹",
+    "text": "그룹명 아일릿(I'LL-IT)에 담긴 뜻은?",
+    "options": [
+      "I'll과 it 사이에 하고 싶은 무엇이든 넣는다",
+      "빛나는(ILLuminate) 소녀들",
+      "일곱 개의 별",
+      "잇(IT)걸이 되겠다"
+    ],
+    "answer": "I'll과 it 사이에 하고 싶은 무엇이든 넣는다",
+    "explanation": "I'll과 it 사이에 원하는 동사를 넣어 무엇이든 할 수 있다는 뜻이에요."
+  },
+  {
+    "id": "illit_n24",
+    "category": "활동",
+    "text": "KBS2 '뮤직뱅크' MC로 활동한 아일릿 멤버는?",
+    "options": [
+      "민주",
+      "원희",
+      "윤아",
+      "이로하"
+    ],
+    "answer": "민주",
+    "explanation": "민주는 배우 문상민과 함께 뮤직뱅크 MC로 활동했어요."
+  },
+  {
+    "id": "illit_n25",
+    "category": "기록",
+    "text": "아일릿 'Magnetic'이 1위에 오른 국내 차트는?",
+    "options": [
+      "써클 디지털 차트",
+      "오리콘 주간 싱글",
+      "빌보드 HOT 100",
+      "UK 싱글 차트"
+    ],
+    "answer": "써클 디지털 차트",
+    "explanation": "Magnetic은 국내 써클 디지털 차트 1위에 올랐어요."
   }
 ]

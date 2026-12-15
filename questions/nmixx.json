@@ -149,5 +149,304 @@
     ],
     "answer": "O.O",
     "image": "images/nmixx_mv1.jpg"
+  },
+  {
+    "id": "nmixx_n01",
+    "category": "데뷔",
+    "text": "엔믹스가 데뷔할 당시 멤버는 몇 명이었을까요?",
+    "options": [
+      "7명",
+      "6명",
+      "5명",
+      "8명"
+    ],
+    "answer": "7명",
+    "explanation": "엔믹스는 2022년 7인조로 데뷔했어요."
+  },
+  {
+    "id": "nmixx_n02",
+    "category": "데뷔",
+    "text": "엔믹스의 데뷔 싱글 앨범 이름은?",
+    "options": [
+      "AD MARE",
+      "ENTWURF",
+      "expérgo",
+      "Fe3O4: BREAK"
+    ],
+    "answer": "AD MARE",
+    "explanation": "엔믹스는 2022년 싱글 앨범 'AD MARE'로 데뷔했어요."
+  },
+  {
+    "id": "nmixx_n03",
+    "category": "데뷔",
+    "text": "엔믹스가 데뷔한 달은?",
+    "options": [
+      "2월",
+      "5월",
+      "9월",
+      "11월"
+    ],
+    "answer": "2월",
+    "explanation": "엔믹스는 2022년 2월 22일에 데뷔했어요."
+  },
+  {
+    "id": "nmixx_n04",
+    "category": "멤버",
+    "text": "엔믹스의 막내는 누구일까요?",
+    "options": [
+      "규진",
+      "지우",
+      "배이",
+      "설윤"
+    ],
+    "answer": "규진",
+    "explanation": "2006년생 규진이 엔믹스의 막내예요."
+  },
+  {
+    "id": "nmixx_n05",
+    "category": "멤버",
+    "text": "엔믹스의 맏언니는 누구일까요?",
+    "options": [
+      "릴리",
+      "해원",
+      "설윤",
+      "배이"
+    ],
+    "answer": "릴리",
+    "explanation": "2002년생 릴리가 엔믹스의 맏언니예요."
+  },
+  {
+    "id": "nmixx_n06",
+    "category": "멤버",
+    "text": "호주 국적을 가진 엔믹스 멤버는?",
+    "options": [
+      "릴리",
+      "해원",
+      "지우",
+      "규진"
+    ],
+    "answer": "릴리",
+    "explanation": "릴리는 한국과 호주 국적을 가지고 있어요."
+  },
+  {
+    "id": "nmixx_n07",
+    "category": "멤버",
+    "text": "대전 출신인 엔믹스 멤버는?",
+    "options": [
+      "설윤",
+      "해원",
+      "규진",
+      "지우"
+    ],
+    "answer": "설윤",
+    "explanation": "설윤은 대전 출신이에요."
+  },
+  {
+    "id": "nmixx_n08",
+    "category": "멤버",
+    "text": "인천 출신인 엔믹스 멤버는?",
+    "options": [
+      "해원",
+      "설윤",
+      "배이",
+      "릴리"
+    ],
+    "answer": "해원",
+    "explanation": "해원은 인천 출신이에요."
+  },
+  {
+    "id": "nmixx_n09",
+    "category": "멤버",
+    "text": "설윤과 배이가 태어난 해는?",
+    "options": [
+      "2004년",
+      "2003년",
+      "2005년",
+      "2002년"
+    ],
+    "answer": "2004년",
+    "explanation": "설윤과 배이는 둘 다 2004년생이에요."
+  },
+  {
+    "id": "nmixx_n10",
+    "category": "그룹",
+    "text": "엔믹스 이름의 'N'이 뜻하는 것이 아닌 것은?",
+    "options": [
+      "Nature",
+      "Now",
+      "New",
+      "Next"
+    ],
+    "answer": "Nature",
+    "explanation": "'N'은 Now, New, Next와 미지수 n을 뜻해요."
+  },
+  {
+    "id": "nmixx_n11",
+    "category": "그룹",
+    "text": "팬덤 이름 NSWER의 'R'이 뜻하는 단어는?",
+    "options": [
+      "Route",
+      "Road",
+      "Rainbow",
+      "Rhythm"
+    ],
+    "answer": "Route",
+    "explanation": "NSWER는 North, South, East, West, Route의 머리글자예요."
+  },
+  {
+    "id": "nmixx_n12",
+    "category": "그룹",
+    "text": "진니가 엔믹스를 떠난 해는?",
+    "options": [
+      "2022년",
+      "2023년",
+      "2024년",
+      "2021년"
+    ],
+    "answer": "2022년",
+    "explanation": "진니는 2022년 12월 팀을 떠났어요."
+  },
+  {
+    "id": "nmixx_n13",
+    "category": "앨범",
+    "text": "'DICE'가 타이틀곡인 엔믹스의 싱글 앨범은?",
+    "options": [
+      "ENTWURF",
+      "AD MARE",
+      "expérgo",
+      "A Midsummer NMIXX's Dream"
+    ],
+    "answer": "ENTWURF",
+    "explanation": "'DICE'는 2022년 9월 싱글 앨범 'ENTWURF'의 타이틀곡이에요."
+  },
+  {
+    "id": "nmixx_n14",
+    "category": "기록",
+    "text": "엔믹스에게 첫 음악방송 1위를 안겨 준 곡은?",
+    "options": [
+      "Love Me Like This",
+      "O.O",
+      "DICE",
+      "Party O'Clock"
+    ],
+    "answer": "Love Me Like This",
+    "explanation": "엔믹스는 'Love Me Like This'로 첫 음악방송 1위를 했어요."
+  },
+  {
+    "id": "nmixx_n15",
+    "category": "기록",
+    "text": "엔믹스가 첫 음악방송 1위를 한 프로그램은?",
+    "options": [
+      "쇼챔피언",
+      "더 쇼",
+      "엠카운트다운",
+      "뮤직뱅크"
+    ],
+    "answer": "쇼챔피언",
+    "explanation": "엔믹스는 2023년 3월 MBC M '쇼챔피언'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "nmixx_n16",
+    "category": "기록",
+    "text": "엔믹스가 첫 음악방송 1위를 차지한 해는?",
+    "options": [
+      "2023년",
+      "2022년",
+      "2024년",
+      "2025년"
+    ],
+    "answer": "2023년",
+    "explanation": "엔믹스의 첫 음악방송 1위는 2023년 3월이에요."
+  },
+  {
+    "id": "nmixx_n17",
+    "category": "앨범",
+    "text": "'Love Me Like This'가 타이틀곡인 엔믹스의 첫 미니앨범은?",
+    "options": [
+      "expérgo",
+      "ENTWURF",
+      "Fe3O4: BREAK",
+      "AD MARE"
+    ],
+    "answer": "expérgo",
+    "explanation": "'Love Me Like This'는 2023년 3월 첫 미니앨범 'expérgo'의 타이틀곡이에요."
+  },
+  {
+    "id": "nmixx_n18",
+    "category": "앨범",
+    "text": "'Party O'Clock'이 타이틀곡인 싱글 앨범은?",
+    "options": [
+      "A Midsummer NMIXX's Dream",
+      "ENTWURF",
+      "expérgo",
+      "Fe3O4: STICK OUT"
+    ],
+    "answer": "A Midsummer NMIXX's Dream",
+    "explanation": "'Party O'Clock'은 2023년 7월 'A Midsummer NMIXX's Dream'의 타이틀곡이에요."
+  },
+  {
+    "id": "nmixx_n19",
+    "category": "앨범",
+    "text": "'DASH'가 타이틀곡인 미니앨범은?",
+    "options": [
+      "Fe3O4: BREAK",
+      "Fe3O4: STICK OUT",
+      "Fe3O4: FORWARD",
+      "expérgo"
+    ],
+    "answer": "Fe3O4: BREAK",
+    "explanation": "'DASH'는 2024년 1월 'Fe3O4: BREAK'의 타이틀곡이에요."
+  },
+  {
+    "id": "nmixx_n20",
+    "category": "앨범",
+    "text": "'별별별 (See that?)'이 타이틀곡인 미니앨범은?",
+    "options": [
+      "Fe3O4: STICK OUT",
+      "Fe3O4: BREAK",
+      "Fe3O4: FORWARD",
+      "Blue Valentine"
+    ],
+    "answer": "Fe3O4: STICK OUT",
+    "explanation": "'별별별 (See that?)'은 2024년 8월 'Fe3O4: STICK OUT'의 타이틀곡이에요."
+  },
+  {
+    "id": "nmixx_n21",
+    "category": "앨범",
+    "text": "'KNOW ABOUT ME'가 타이틀곡인 미니앨범은?",
+    "options": [
+      "Fe3O4: FORWARD",
+      "Fe3O4: STICK OUT",
+      "Fe3O4: BREAK",
+      "Blue Valentine"
+    ],
+    "answer": "Fe3O4: FORWARD",
+    "explanation": "'KNOW ABOUT ME'는 2025년 3월 'Fe3O4: FORWARD'의 타이틀곡이에요."
+  },
+  {
+    "id": "nmixx_n22",
+    "category": "앨범",
+    "text": "엔믹스의 첫 정규 앨범은?",
+    "options": [
+      "Blue Valentine",
+      "Fe3O4: FORWARD",
+      "expérgo",
+      "ENTWURF"
+    ],
+    "answer": "Blue Valentine",
+    "explanation": "엔믹스는 2025년 10월 첫 정규 앨범 'Blue Valentine'을 발매했어요."
+  },
+  {
+    "id": "nmixx_n23",
+    "category": "활동",
+    "text": "엔믹스의 첫 월드투어 이름은?",
+    "options": [
+      "EPISODE 1: ZERO FRONTIER",
+      "CHECKMATE",
+      "READY TO BE",
+      "EASY CRAZY HOT"
+    ],
+    "answer": "EPISODE 1: ZERO FRONTIER",
+    "explanation": "첫 월드투어 'EPISODE 1: ZERO FRONTIER'는 2025년 11월 인천에서 시작했어요."
   }
 ]

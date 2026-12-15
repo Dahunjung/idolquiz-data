@@ -149,5 +149,369 @@
     ],
     "answer": "Pirate King",
     "image": "images/ateez_mv1.jpg"
+  },
+  {
+    "id": "ateez_n01",
+    "category": "멤버",
+    "text": "에이티즈의 막내는 누구일까요?",
+    "options": [
+      "종호",
+      "우영",
+      "민기",
+      "산"
+    ],
+    "answer": "종호",
+    "explanation": "종호는 2000년 10월 12일생으로 막내예요."
+  },
+  {
+    "id": "ateez_n02",
+    "category": "멤버",
+    "text": "에이티즈의 맏형은 누구일까요?",
+    "options": [
+      "성화",
+      "홍중",
+      "윤호",
+      "여상"
+    ],
+    "answer": "성화",
+    "explanation": "성화는 1998년 4월 3일생으로 멤버 중 가장 나이가 많아요."
+  },
+  {
+    "id": "ateez_n03",
+    "category": "멤버",
+    "text": "종호가 태어난 해는?",
+    "options": [
+      "1998년",
+      "1999년",
+      "2000년",
+      "2001년"
+    ],
+    "answer": "2000년",
+    "explanation": "종호는 2000년생으로, 1998·1999년생 형들보다 어려요."
+  },
+  {
+    "id": "ateez_n04",
+    "category": "멤버",
+    "text": "윤호의 고향은?",
+    "options": [
+      "광주",
+      "대구",
+      "부산",
+      "대전"
+    ],
+    "answer": "광주",
+    "explanation": "윤호는 광주 출신이에요."
+  },
+  {
+    "id": "ateez_n05",
+    "category": "멤버",
+    "text": "여상의 고향은?",
+    "options": [
+      "포항",
+      "안양",
+      "부천",
+      "남해"
+    ],
+    "answer": "포항",
+    "explanation": "여상은 경북 포항 출신이에요."
+  },
+  {
+    "id": "ateez_n06",
+    "category": "멤버",
+    "text": "산의 고향은?",
+    "options": [
+      "경남 남해",
+      "경북 포항",
+      "경기 부천",
+      "경기 고양"
+    ],
+    "answer": "경남 남해",
+    "explanation": "산은 경상남도 남해 출신이에요."
+  },
+  {
+    "id": "ateez_n07",
+    "category": "데뷔",
+    "text": "에이티즈의 데뷔 날짜는?",
+    "options": [
+      "2018년 10월 24일",
+      "2018년 10월 4일",
+      "2018년 11월 24일",
+      "2018년 9월 24일"
+    ],
+    "answer": "2018년 10월 24일",
+    "explanation": "에이티즈는 2018년 10월 24일 데뷔했어요."
+  },
+  {
+    "id": "ateez_n08",
+    "category": "데뷔",
+    "text": "에이티즈의 데뷔 앨범은?",
+    "options": [
+      "TREASURE EP.1 : All To Zero",
+      "TREASURE EP.2 : Zero To One",
+      "TREASURE EP.3 : One To All",
+      "ZERO : FEVER Part.1"
+    ],
+    "answer": "TREASURE EP.1 : All To Zero",
+    "explanation": "데뷔 미니앨범은 《TREASURE EP.1 : All To Zero》예요."
+  },
+  {
+    "id": "ateez_n09",
+    "category": "데뷔",
+    "text": "데뷔 앨범에서 'Pirate King'과 함께 타이틀곡이었던 곡은?",
+    "options": [
+      "TREASURE",
+      "Say My Name",
+      "WAVE",
+      "Answer"
+    ],
+    "answer": "TREASURE",
+    "explanation": "데뷔 앨범은 'Pirate King'과 'TREASURE' 더블 타이틀이었어요."
+  },
+  {
+    "id": "ateez_n10",
+    "category": "그룹",
+    "text": "에이티즈(ATEEZ)라는 이름은 무엇의 줄임말일까요?",
+    "options": [
+      "A TEEnager Z",
+      "All Team EZ",
+      "A To Z Eight",
+      "ATtitude EaZy"
+    ],
+    "answer": "A TEEnager Z",
+    "explanation": "'A TEEnager Z'의 줄임말로, 10대의 A부터 Z까지 모든 것을 보여 주겠다는 뜻이에요."
+  },
+  {
+    "id": "ateez_n11",
+    "category": "그룹",
+    "text": "에이티즈가 데뷔 전 KQ엔터테인먼트 연습생 시절 쓰던 팀 이름은?",
+    "options": [
+      "KQ Fellaz",
+      "KQ Boys",
+      "Treasure Boys",
+      "KQ Pirates"
+    ],
+    "answer": "KQ Fellaz",
+    "explanation": "데뷔 전에는 'KQ Fellaz'라는 이름으로 활동했어요."
+  },
+  {
+    "id": "ateez_n12",
+    "category": "활동",
+    "text": "에이티즈의 데뷔 과정을 담은 2018년 Mnet 리얼리티는?",
+    "options": [
+      "Code Name is ATEEZ",
+      "ONE DREAM.TXT",
+      "GOING SEVENTEEN",
+      "달려라 방탄"
+    ],
+    "answer": "Code Name is ATEEZ",
+    "explanation": "2018년 Mnet에서 'Code Name is ATEEZ'가 방송됐어요."
+  },
+  {
+    "id": "ateez_n13",
+    "category": "기록",
+    "text": "에이티즈가 첫 음악방송 1위를 차지한 곡은?",
+    "options": [
+      "WAVE",
+      "Say My Name",
+      "Pirate King",
+      "WONDERLAND"
+    ],
+    "answer": "WAVE",
+    "explanation": "2019년 6월 'WAVE'로 첫 음악방송 1위를 했어요."
+  },
+  {
+    "id": "ateez_n14",
+    "category": "기록",
+    "text": "에이티즈가 'WAVE'로 첫 1위를 차지한 음악방송은?",
+    "options": [
+      "엠카운트다운",
+      "더 쇼",
+      "쇼 챔피언",
+      "뮤직뱅크"
+    ],
+    "answer": "엠카운트다운",
+    "explanation": "2019년 6월 20일 Mnet '엠카운트다운'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "ateez_n15",
+    "category": "앨범",
+    "text": "에이티즈의 첫 정규 앨범은?",
+    "options": [
+      "TREASURE EP.FIN : All To Action",
+      "TREASURE EP.3 : One To All",
+      "THE WORLD EP.FIN : WILL",
+      "ZERO : FEVER Part.3"
+    ],
+    "answer": "TREASURE EP.FIN : All To Action",
+    "explanation": "2019년 발매한 《TREASURE EP.FIN : All To Action》이 정규 1집이에요."
+  },
+  {
+    "id": "ateez_n16",
+    "category": "노래",
+    "text": "정규 1집 《TREASURE EP.FIN : All To Action》의 타이틀곡은?",
+    "options": [
+      "WONDERLAND",
+      "WAVE",
+      "Answer",
+      "INCEPTION"
+    ],
+    "answer": "WONDERLAND",
+    "explanation": "정규 1집 타이틀곡은 'WONDERLAND'예요."
+  },
+  {
+    "id": "ateez_n17",
+    "category": "노래",
+    "text": "《ZERO : FEVER Part.1》의 타이틀곡은?",
+    "options": [
+      "INCEPTION",
+      "불놀이야 (I'm The One)",
+      "Deja Vu",
+      "Guerrilla"
+    ],
+    "answer": "INCEPTION",
+    "explanation": "2020년 《ZERO : FEVER Part.1》의 타이틀곡은 'INCEPTION'이에요."
+  },
+  {
+    "id": "ateez_n18",
+    "category": "노래",
+    "text": "《ZERO : FEVER Part.2》의 타이틀곡은?",
+    "options": [
+      "불놀이야 (I'm The One)",
+      "INCEPTION",
+      "Deja Vu",
+      "Answer"
+    ],
+    "answer": "불놀이야 (I'm The One)",
+    "explanation": "2021년 《ZERO : FEVER Part.2》의 타이틀곡은 '불놀이야 (I'm The One)'예요."
+  },
+  {
+    "id": "ateez_n19",
+    "category": "노래",
+    "text": "《THE WORLD EP.1 : MOVEMENT》의 타이틀곡은?",
+    "options": [
+      "Guerrilla",
+      "BOUNCY (K-HOT CHILLI PEPPERS)",
+      "HALAZIA",
+      "Deja Vu"
+    ],
+    "answer": "Guerrilla",
+    "explanation": "2022년 《THE WORLD EP.1 : MOVEMENT》의 타이틀곡은 'Guerrilla'예요."
+  },
+  {
+    "id": "ateez_n20",
+    "category": "앨범",
+    "text": "'HALAZIA'가 타이틀곡인 싱글 앨범은?",
+    "options": [
+      "SPIN OFF : FROM THE WITNESS",
+      "THE WORLD EP.1 : MOVEMENT",
+      "THE WORLD EP.2 : OUTLAW",
+      "ZERO : FEVER EPILOGUE"
+    ],
+    "answer": "SPIN OFF : FROM THE WITNESS",
+    "explanation": "'HALAZIA'는 2022년 싱글 앨범 《SPIN OFF : FROM THE WITNESS》의 타이틀곡이에요."
+  },
+  {
+    "id": "ateez_n21",
+    "category": "노래",
+    "text": "《THE WORLD EP.2 : OUTLAW》의 타이틀곡은?",
+    "options": [
+      "BOUNCY (K-HOT CHILLI PEPPERS)",
+      "미친 폼 (Crazy Form)",
+      "Guerrilla",
+      "WORK"
+    ],
+    "answer": "BOUNCY (K-HOT CHILLI PEPPERS)",
+    "explanation": "2023년 6월 《THE WORLD EP.2 : OUTLAW》의 타이틀곡은 'BOUNCY'예요."
+  },
+  {
+    "id": "ateez_n22",
+    "category": "노래",
+    "text": "정규 2집 《THE WORLD EP.FIN : WILL》의 타이틀곡은?",
+    "options": [
+      "미친 폼 (Crazy Form)",
+      "BOUNCY (K-HOT CHILLI PEPPERS)",
+      "Ice On My Teeth",
+      "HALAZIA"
+    ],
+    "answer": "미친 폼 (Crazy Form)",
+    "explanation": "2023년 12월 정규 2집의 타이틀곡은 '미친 폼 (Crazy Form)'이에요."
+  },
+  {
+    "id": "ateez_n23",
+    "category": "기록",
+    "text": "에이티즈가 처음으로 미국 빌보드 200 1위에 오른 앨범은?",
+    "options": [
+      "THE WORLD EP.FIN : WILL",
+      "THE WORLD EP.2 : OUTLAW",
+      "GOLDEN HOUR : Part.1",
+      "ZERO : FEVER Part.3"
+    ],
+    "answer": "THE WORLD EP.FIN : WILL",
+    "explanation": "정규 2집 《THE WORLD EP.FIN : WILL》이 빌보드 200 1위로 데뷔했어요."
+  },
+  {
+    "id": "ateez_n24",
+    "category": "노래",
+    "text": "《GOLDEN HOUR : Part.1》의 타이틀곡은?",
+    "options": [
+      "WORK",
+      "Ice On My Teeth",
+      "BOUNCY (K-HOT CHILLI PEPPERS)",
+      "Lemon Drop"
+    ],
+    "answer": "WORK",
+    "explanation": "2024년 《GOLDEN HOUR : Part.1》의 타이틀곡은 'WORK'예요."
+  },
+  {
+    "id": "ateez_n25",
+    "category": "기록",
+    "text": "에이티즈가 2024년 K팝 보이그룹 최초로 무대에 오른 미국 음악 페스티벌은?",
+    "options": [
+      "코첼라",
+      "롤라팔루자",
+      "글래스톤베리",
+      "서머소닉"
+    ],
+    "answer": "코첼라",
+    "explanation": "2024년 4월 코첼라에 K팝 보이그룹 최초로 출연했어요."
+  },
+  {
+    "id": "ateez_n26",
+    "category": "기록",
+    "text": "에이티즈가 2019 MTV EMA에서 받은 상은?",
+    "options": [
+      "Best Korean Act",
+      "Best New",
+      "Best Push",
+      "Biggest Fans"
+    ],
+    "answer": "Best Korean Act",
+    "explanation": "2019 MTV 유럽 뮤직 어워드에서 'Best Korean Act'를 받았어요."
+  },
+  {
+    "id": "ateez_n27",
+    "category": "활동",
+    "text": "에이티즈가 2021년 출연한 Mnet 보이그룹 경연 프로그램은?",
+    "options": [
+      "킹덤: 레전더리 워",
+      "로드 투 킹덤",
+      "보이즈 플래닛",
+      "퀸덤"
+    ],
+    "answer": "킹덤: 레전더리 워",
+    "explanation": "2021년 Mnet '킹덤: 레전더리 워'에 출연했어요."
+  },
+  {
+    "id": "ateez_n28",
+    "category": "활동",
+    "text": "에이티즈의 일본 데뷔 앨범은?",
+    "options": [
+      "TREASURE EP.EXTRA : Shift The Map",
+      "TREASURE EP.FIN : All To Action",
+      "Into the A to Z",
+      "SPIN OFF : FROM THE WITNESS"
+    ],
+    "answer": "TREASURE EP.EXTRA : Shift The Map",
+    "explanation": "2019년 12월 《TREASURE EP.EXTRA : Shift The Map》으로 일본에 데뷔했어요."
   }
 ]

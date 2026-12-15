@@ -149,5 +149,317 @@
     ],
     "answer": "ELEVEN",
     "image": "images/ive_mv1.jpg"
+  },
+  {
+    "id": "ive_n01",
+    "category": "멤버",
+    "text": "아이브의 막내는 누구일까요?",
+    "options": [
+      "이서",
+      "장원영",
+      "리즈",
+      "레이"
+    ],
+    "answer": "이서",
+    "explanation": "이서는 2007년 2월 21일생으로 멤버 중 가장 어려요."
+  },
+  {
+    "id": "ive_n02",
+    "category": "멤버",
+    "text": "일본 출신 아이브 멤버는?",
+    "options": [
+      "레이",
+      "가을",
+      "리즈",
+      "이서"
+    ],
+    "answer": "레이",
+    "explanation": "레이는 일본 나고야 출신이에요."
+  },
+  {
+    "id": "ive_n03",
+    "category": "멤버",
+    "text": "아이즈원(IZ*ONE) 출신 아이브 멤버 두 명은?",
+    "options": [
+      "안유진·장원영",
+      "장원영·리즈",
+      "안유진·가을",
+      "레이·이서"
+    ],
+    "answer": "안유진·장원영",
+    "explanation": "안유진과 장원영은 아이즈원 출신이에요."
+  },
+  {
+    "id": "ive_n04",
+    "category": "데뷔",
+    "text": "안유진과 장원영이 아이즈원으로 데뷔한 오디션 프로그램은?",
+    "options": [
+      "프로듀스48",
+      "프로듀스101",
+      "SIXTEEN",
+      "아이랜드"
+    ],
+    "answer": "프로듀스48",
+    "explanation": "두 사람은 2018년 Mnet '프로듀스48'을 통해 아이즈원 멤버가 됐어요."
+  },
+  {
+    "id": "ive_n05",
+    "category": "멤버",
+    "text": "아이브의 맏언니(가장 나이가 많은 멤버)는?",
+    "options": [
+      "가을",
+      "안유진",
+      "레이",
+      "리즈"
+    ],
+    "answer": "가을",
+    "explanation": "가을은 2002년 9월 24일생으로 멤버 중 가장 나이가 많아요."
+  },
+  {
+    "id": "ive_n06",
+    "category": "멤버",
+    "text": "리즈의 본명은?",
+    "options": [
+      "김지원",
+      "김가을",
+      "이현서",
+      "김지수"
+    ],
+    "answer": "김지원",
+    "explanation": "리즈의 본명은 김지원이에요."
+  },
+  {
+    "id": "ive_n07",
+    "category": "멤버",
+    "text": "제주도 출신 아이브 멤버는?",
+    "options": [
+      "리즈",
+      "가을",
+      "이서",
+      "안유진"
+    ],
+    "answer": "리즈",
+    "explanation": "리즈는 제주 출신이에요."
+  },
+  {
+    "id": "ive_n08",
+    "category": "멤버",
+    "text": "리더 안유진의 출신 도시는?",
+    "options": [
+      "대전",
+      "서울",
+      "인천",
+      "제주"
+    ],
+    "answer": "대전",
+    "explanation": "안유진은 대전에서 태어났어요."
+  },
+  {
+    "id": "ive_n09",
+    "category": "그룹",
+    "text": "그룹 이름 IVE에 담긴 뜻은?",
+    "options": [
+      "I HAVE",
+      "I LOVE",
+      "I WAVE",
+      "I DIVE"
+    ],
+    "answer": "I HAVE",
+    "explanation": "IVE는 'I HAVE'의 줄임말 I'VE에서 왔어요."
+  },
+  {
+    "id": "ive_n10",
+    "category": "데뷔",
+    "text": "아이브의 데뷔 날짜는?",
+    "options": [
+      "2021년 12월 1일",
+      "2021년 11월 1일",
+      "2022년 1월 1일",
+      "2021년 10월 20일"
+    ],
+    "answer": "2021년 12월 1일",
+    "explanation": "아이브는 2021년 12월 1일 싱글 앨범 'ELEVEN'으로 데뷔했어요."
+  },
+  {
+    "id": "ive_n11",
+    "category": "기록",
+    "text": "아이브가 데뷔 일주일 만에 첫 음악방송 1위를 차지한 프로그램은?",
+    "options": [
+      "쇼챔피언",
+      "인기가요",
+      "뮤직뱅크",
+      "엠카운트다운"
+    ],
+    "answer": "쇼챔피언",
+    "explanation": "2021년 12월 8일 쇼챔피언에서 'ELEVEN'으로 첫 1위를 했어요."
+  },
+  {
+    "id": "ive_n12",
+    "category": "기록",
+    "text": "아이브에게 첫 대상(멜론뮤직어워드 올해의 노래)을 안긴 곡은?",
+    "options": [
+      "LOVE DIVE",
+      "ELEVEN",
+      "After LIKE",
+      "I AM"
+    ],
+    "answer": "LOVE DIVE",
+    "explanation": "'LOVE DIVE'로 2022 멜론뮤직어워드 올해의 노래를 받아 첫 대상을 차지했어요."
+  },
+  {
+    "id": "ive_n13",
+    "category": "앨범",
+    "text": "아이브의 첫 정규 앨범 이름은?",
+    "options": [
+      "I've IVE",
+      "I've MINE",
+      "IVE SWITCH",
+      "IVE EMPATHY"
+    ],
+    "answer": "I've IVE",
+    "explanation": "2023년 첫 정규 앨범 'I've IVE'를 발매했어요."
+  },
+  {
+    "id": "ive_n14",
+    "category": "앨범",
+    "text": "첫 정규 앨범 'I've IVE'의 타이틀곡은?",
+    "options": [
+      "I AM",
+      "Baddie",
+      "해야 (HEYA)",
+      "After LIKE"
+    ],
+    "answer": "I AM",
+    "explanation": "'I've IVE'의 타이틀곡은 'I AM'이에요 (선공개곡 'Kitsch')."
+  },
+  {
+    "id": "ive_n15",
+    "category": "앨범",
+    "text": "'Baddie'가 수록된 아이브의 첫 미니앨범은?",
+    "options": [
+      "I've MINE",
+      "I've IVE",
+      "IVE SWITCH",
+      "IVE SECRET"
+    ],
+    "answer": "I've MINE",
+    "explanation": "2023년 첫 미니앨범 'I've MINE'에 'Baddie'가 실렸어요."
+  },
+  {
+    "id": "ive_n16",
+    "category": "앨범",
+    "text": "미니앨범 'IVE SWITCH'(2024)의 타이틀곡은?",
+    "options": [
+      "해야 (HEYA)",
+      "Baddie",
+      "REBEL HEART",
+      "XOXZ"
+    ],
+    "answer": "해야 (HEYA)",
+    "explanation": "2024년 'IVE SWITCH'의 타이틀곡은 '해야 (HEYA)'예요."
+  },
+  {
+    "id": "ive_n17",
+    "category": "앨범",
+    "text": "미니앨범 'IVE EMPATHY'(2025)의 타이틀곡은?",
+    "options": [
+      "REBEL HEART",
+      "해야 (HEYA)",
+      "XOXZ",
+      "Either Way"
+    ],
+    "answer": "REBEL HEART",
+    "explanation": "2025년 'IVE EMPATHY'의 타이틀곡은 'REBEL HEART'예요."
+  },
+  {
+    "id": "ive_n18",
+    "category": "앨범",
+    "text": "'XOXZ'가 타이틀곡인 아이브의 앨범은?",
+    "options": [
+      "IVE SECRET",
+      "IVE EMPATHY",
+      "IVE SWITCH",
+      "I've MINE"
+    ],
+    "answer": "IVE SECRET",
+    "explanation": "2025년 미니앨범 'IVE SECRET'의 타이틀곡이 'XOXZ'예요."
+  },
+  {
+    "id": "ive_n19",
+    "category": "활동",
+    "text": "아이브의 첫 월드투어 이름은?",
+    "options": [
+      "SHOW WHAT I HAVE",
+      "SHOW WHAT I AM",
+      "The Prom Queens",
+      "DIVE INTO IVE"
+    ],
+    "answer": "SHOW WHAT I HAVE",
+    "explanation": "2023년 10월 첫 월드투어 'SHOW WHAT I HAVE'를 시작했어요."
+  },
+  {
+    "id": "ive_n20",
+    "category": "활동",
+    "text": "아이브가 2021년부터 선보인 자체 리얼리티 시리즈는?",
+    "options": [
+      "1, 2, 3 IVE",
+      "TWICE TV",
+      "GOING SEVENTEEN",
+      "블핑하우스"
+    ],
+    "answer": "1, 2, 3 IVE",
+    "explanation": "'1, 2, 3 IVE'는 아이브의 리얼리티 시리즈예요."
+  },
+  {
+    "id": "ive_n21",
+    "category": "활동",
+    "text": "아이브가 2024년 출연한 미국 시카고의 음악 페스티벌은?",
+    "options": [
+      "롤라팔루자",
+      "코첼라",
+      "거버너스 볼",
+      "헤드 인 더 클라우즈"
+    ],
+    "answer": "롤라팔루자",
+    "explanation": "아이브는 2024년 롤라팔루자 시카고 무대에 올랐어요."
+  },
+  {
+    "id": "ive_n22",
+    "category": "활동",
+    "text": "아이브가 일본어 음반 'ELEVEN -Japanese ver.-'로 일본에 데뷔한 해는?",
+    "options": [
+      "2022년",
+      "2021년",
+      "2023년",
+      "2024년"
+    ],
+    "answer": "2022년",
+    "explanation": "2022년 10월 19일 'ELEVEN -Japanese ver.-'를 발매했어요."
+  },
+  {
+    "id": "ive_n23",
+    "category": "멤버",
+    "text": "다음 중 2004년생이 아닌 아이브 멤버는?",
+    "options": [
+      "안유진",
+      "레이",
+      "장원영",
+      "리즈"
+    ],
+    "answer": "안유진",
+    "explanation": "안유진은 2003년생, 레이·장원영·리즈는 2004년생이에요."
+  },
+  {
+    "id": "ive_n24",
+    "category": "노래",
+    "text": "'After LIKE'에 샘플링된 글로리아 게이너의 곡은?",
+    "options": [
+      "I Will Survive",
+      "Dancing Queen",
+      "Hot Stuff",
+      "Never Can Say Goodbye"
+    ],
+    "answer": "I Will Survive",
+    "explanation": "'After LIKE'는 글로리아 게이너의 'I Will Survive'를 샘플링했어요."
   }
 ]

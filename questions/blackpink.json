@@ -163,5 +163,317 @@
     ],
     "answer": "휘파람",
     "image": "images/blackpink_mv1.jpg"
+  },
+  {
+    "id": "blackpink_n01",
+    "category": "멤버",
+    "text": "블랙핑크의 맏언니(가장 나이가 많은 멤버)는?",
+    "options": [
+      "지수",
+      "제니",
+      "로제",
+      "리사"
+    ],
+    "answer": "지수",
+    "explanation": "지수는 1995년 1월 3일생으로 멤버 중 가장 나이가 많아요."
+  },
+  {
+    "id": "blackpink_n02",
+    "category": "멤버",
+    "text": "태국 출신 블랙핑크 멤버는?",
+    "options": [
+      "리사",
+      "로제",
+      "제니",
+      "지수"
+    ],
+    "answer": "리사",
+    "explanation": "리사는 태국 부리람 주 출신이에요."
+  },
+  {
+    "id": "blackpink_n03",
+    "category": "멤버",
+    "text": "뉴질랜드 오클랜드에서 태어난 블랙핑크 멤버는?",
+    "options": [
+      "로제",
+      "제니",
+      "리사",
+      "지수"
+    ],
+    "answer": "로제",
+    "explanation": "로제는 뉴질랜드 오클랜드에서 태어났어요."
+  },
+  {
+    "id": "blackpink_n04",
+    "category": "멤버",
+    "text": "로제의 한국 이름은?",
+    "options": [
+      "박채영",
+      "박수영",
+      "김채원",
+      "박지영"
+    ],
+    "answer": "박채영",
+    "explanation": "로제의 본명은 로잰 박(Roseanne Park), 한국 이름은 박채영이에요."
+  },
+  {
+    "id": "blackpink_n05",
+    "category": "멤버",
+    "text": "리사의 본명은?",
+    "options": [
+      "라리사 마노반",
+      "라리사 박",
+      "리사 김",
+      "라리사 쑤완"
+    ],
+    "answer": "라리사 마노반",
+    "explanation": "리사의 본명은 라리사 마노반이에요."
+  },
+  {
+    "id": "blackpink_n06",
+    "category": "활동",
+    "text": "블랙핑크 멤버 중 가장 먼저 솔로 데뷔한 사람은?",
+    "options": [
+      "제니",
+      "로제",
+      "리사",
+      "지수"
+    ],
+    "answer": "제니",
+    "explanation": "제니는 2018년 11월 'SOLO'로 멤버 중 처음 솔로 데뷔했어요."
+  },
+  {
+    "id": "blackpink_n07",
+    "category": "노래",
+    "text": "지수의 첫 솔로 앨범 'ME'의 타이틀곡은?",
+    "options": [
+      "꽃 (FLOWER)",
+      "On The Ground",
+      "LALISA",
+      "SOLO"
+    ],
+    "answer": "꽃 (FLOWER)",
+    "explanation": "지수는 2023년 3월 31일 싱글 앨범 'ME'와 타이틀곡 '꽃 (FLOWER)'을 발표했어요."
+  },
+  {
+    "id": "blackpink_n08",
+    "category": "노래",
+    "text": "로제의 솔로 데뷔 싱글 앨범 'R'의 타이틀곡은?",
+    "options": [
+      "On The Ground",
+      "꽃 (FLOWER)",
+      "MONEY",
+      "SOLO"
+    ],
+    "answer": "On The Ground",
+    "explanation": "로제는 2021년 3월 12일 'R'의 타이틀곡 'On The Ground'로 솔로 데뷔했어요."
+  },
+  {
+    "id": "blackpink_n09",
+    "category": "데뷔",
+    "text": "블랙핑크의 데뷔 날짜는?",
+    "options": [
+      "2016년 8월 8일",
+      "2016년 6월 29일",
+      "2016년 10월 20일",
+      "2016년 11월 1일"
+    ],
+    "answer": "2016년 8월 8일",
+    "explanation": "블랙핑크는 2016년 8월 8일 싱글 앨범 'SQUARE ONE'으로 데뷔했어요."
+  },
+  {
+    "id": "blackpink_n10",
+    "category": "앨범",
+    "text": "블랙핑크의 데뷔 싱글 앨범 이름은?",
+    "options": [
+      "SQUARE ONE",
+      "SQUARE TWO",
+      "SQUARE UP",
+      "BORN PINK"
+    ],
+    "answer": "SQUARE ONE",
+    "explanation": "데뷔 싱글 앨범 'SQUARE ONE'에는 '휘파람'과 '붐바야'가 실렸어요."
+  },
+  {
+    "id": "blackpink_n11",
+    "category": "기록",
+    "text": "블랙핑크가 '휘파람'으로 첫 음악방송 1위를 차지한 프로그램은?",
+    "options": [
+      "인기가요",
+      "엠카운트다운",
+      "뮤직뱅크",
+      "쇼! 음악중심"
+    ],
+    "answer": "인기가요",
+    "explanation": "2016년 8월 21일 SBS 인기가요에서 데뷔 14일 만에 첫 1위를 했어요."
+  },
+  {
+    "id": "blackpink_n12",
+    "category": "앨범",
+    "text": "두 번째 싱글 앨범 'SQUARE TWO'의 타이틀곡은?",
+    "options": [
+      "불장난",
+      "마지막처럼",
+      "붐바야",
+      "Forever Young"
+    ],
+    "answer": "불장난",
+    "explanation": "2016년 11월 1일 발매된 'SQUARE TWO'에는 '불장난'과 'STAY'가 실렸어요."
+  },
+  {
+    "id": "blackpink_n13",
+    "category": "앨범",
+    "text": "미니앨범 'SQUARE UP'(2018)의 타이틀곡은?",
+    "options": [
+      "뚜두뚜두 (DDU-DU DDU-DU)",
+      "Kill This Love",
+      "Lovesick Girls",
+      "Pink Venom"
+    ],
+    "answer": "뚜두뚜두 (DDU-DU DDU-DU)",
+    "explanation": "2018년 6월 15일 발매된 'SQUARE UP'의 타이틀곡은 '뚜두뚜두'예요."
+  },
+  {
+    "id": "blackpink_n14",
+    "category": "앨범",
+    "text": "첫 정규 앨범 'THE ALBUM'(2020)의 타이틀곡은?",
+    "options": [
+      "Lovesick Girls",
+      "Shut Down",
+      "Kill This Love",
+      "불장난"
+    ],
+    "answer": "Lovesick Girls",
+    "explanation": "2020년 10월 2일 발매된 'THE ALBUM'의 타이틀곡은 'Lovesick Girls'예요."
+  },
+  {
+    "id": "blackpink_n15",
+    "category": "앨범",
+    "text": "정규 2집 'BORN PINK'보다 먼저 공개된 선공개곡은?",
+    "options": [
+      "Pink Venom",
+      "Shut Down",
+      "Lovesick Girls",
+      "JUMP"
+    ],
+    "answer": "Pink Venom",
+    "explanation": "2022년 8월 'Pink Venom'이 선공개되고, 9월 'BORN PINK'가 타이틀곡 'Shut Down'과 함께 나왔어요."
+  },
+  {
+    "id": "blackpink_n16",
+    "category": "활동",
+    "text": "블랙핑크가 레이디 가가와 함께 부른 곡은?",
+    "options": [
+      "Sour Candy",
+      "Ice Cream",
+      "Kiss and Make Up",
+      "Bet You Wanna"
+    ],
+    "answer": "Sour Candy",
+    "explanation": "2020년 5월 레이디 가가의 앨범 'Chromatica'에 'Sour Candy'로 참여했어요."
+  },
+  {
+    "id": "blackpink_n17",
+    "category": "활동",
+    "text": "블랙핑크가 두아 리파와 함께 부른 곡은?",
+    "options": [
+      "Kiss and Make Up",
+      "Sour Candy",
+      "Ice Cream",
+      "Stay"
+    ],
+    "answer": "Kiss and Make Up",
+    "explanation": "2018년 10월 두아 리파와 'Kiss and Make Up'을 발표했어요."
+  },
+  {
+    "id": "blackpink_n18",
+    "category": "기록",
+    "text": "블랙핑크가 아시아 가수 최초로 코첼라 헤드라이너를 맡은 해는?",
+    "options": [
+      "2023년",
+      "2019년",
+      "2021년",
+      "2022년"
+    ],
+    "answer": "2023년",
+    "explanation": "2023년 4월 코첼라에서 아시아 가수 최초로 헤드라이너 무대에 올랐어요."
+  },
+  {
+    "id": "blackpink_n19",
+    "category": "활동",
+    "text": "2020년 넷플릭스에서 공개된 블랙핑크 다큐멘터리 제목은?",
+    "options": [
+      "BLACKPINK: Light Up the Sky",
+      "BLACKPINK: The Movie",
+      "BLACKPINK House",
+      "24/365 with BLACKPINK"
+    ],
+    "answer": "BLACKPINK: Light Up the Sky",
+    "explanation": "2020년 10월 14일 넷플릭스 다큐멘터리 'Light Up the Sky'가 공개됐어요."
+  },
+  {
+    "id": "blackpink_n20",
+    "category": "앨범",
+    "text": "블랙핑크의 일본 첫 정규 앨범 이름은?",
+    "options": [
+      "BLACKPINK IN YOUR AREA",
+      "BORN PINK",
+      "SQUARE UP",
+      "THE ALBUM"
+    ],
+    "answer": "BLACKPINK IN YOUR AREA",
+    "explanation": "2018년 일본 첫 정규 앨범 'BLACKPINK IN YOUR AREA'를 발매했어요."
+  },
+  {
+    "id": "blackpink_n21",
+    "category": "기록",
+    "text": "K팝 그룹 최초로 유튜브 조회수 10억 회를 넘은 블랙핑크 뮤직비디오는?",
+    "options": [
+      "뚜두뚜두 (DDU-DU DDU-DU)",
+      "휘파람",
+      "Kill This Love",
+      "How You Like That"
+    ],
+    "answer": "뚜두뚜두 (DDU-DU DDU-DU)",
+    "explanation": "'뚜두뚜두' 뮤직비디오는 2019년 11월 K팝 그룹 최초로 10억 뷰를 넘었어요."
+  },
+  {
+    "id": "blackpink_n22",
+    "category": "노래",
+    "text": "블랙핑크가 2025년 7월에 발표한 싱글은?",
+    "options": [
+      "JUMP",
+      "Shut Down",
+      "Pink Venom",
+      "Lovesick Girls"
+    ],
+    "answer": "JUMP",
+    "explanation": "2025년 7월 11일 싱글 'JUMP'를 발표했어요."
+  },
+  {
+    "id": "blackpink_n23",
+    "category": "활동",
+    "text": "블랙핑크가 2018년에 시작한 첫 월드투어 이름은?",
+    "options": [
+      "IN YOUR AREA",
+      "BORN PINK",
+      "DEADLINE",
+      "SQUARE UP"
+    ],
+    "answer": "IN YOUR AREA",
+    "explanation": "첫 월드투어 'IN YOUR AREA'는 2018년부터 2020년까지 열렸어요."
+  },
+  {
+    "id": "blackpink_n24",
+    "category": "데뷔",
+    "text": "데뷔 전 YG가 블랙핑크 멤버 중 가장 먼저 공개한 사람은?",
+    "options": [
+      "제니",
+      "리사",
+      "지수",
+      "로제"
+    ],
+    "answer": "제니",
+    "explanation": "2016년 6월 1일 제니가 가장 먼저 공개됐고 리사, 지수, 로제 순으로 공개됐어요."
   }
 ]

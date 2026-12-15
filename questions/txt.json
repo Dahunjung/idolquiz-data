@@ -149,5 +149,356 @@
     ],
     "answer": "어느날 머리에서 뿔이 자랐다 (CROWN)",
     "image": "images/txt_mv1.jpg"
+  },
+  {
+    "id": "txt_n01",
+    "category": "멤버",
+    "text": "투모로우바이투게더의 막내는 누구일까요?",
+    "options": [
+      "휴닝카이",
+      "태현",
+      "범규",
+      "수빈"
+    ],
+    "answer": "휴닝카이",
+    "explanation": "휴닝카이는 2002년 8월생으로 팀의 막내예요."
+  },
+  {
+    "id": "txt_n02",
+    "category": "멤버",
+    "text": "투모로우바이투게더의 맏형은 누구일까요?",
+    "options": [
+      "연준",
+      "수빈",
+      "범규",
+      "태현"
+    ],
+    "answer": "연준",
+    "explanation": "연준은 1999년생으로 멤버 중 가장 나이가 많아요."
+  },
+  {
+    "id": "txt_n03",
+    "category": "멤버",
+    "text": "휴닝카이가 태어난 곳은?",
+    "options": [
+      "미국 하와이",
+      "캐나다 토론토",
+      "호주 시드니",
+      "영국 런던"
+    ],
+    "answer": "미국 하와이",
+    "explanation": "휴닝카이는 미국 하와이 호놀룰루에서 태어났어요."
+  },
+  {
+    "id": "txt_n04",
+    "category": "멤버",
+    "text": "범규의 고향은?",
+    "options": [
+      "대구",
+      "부산",
+      "광주",
+      "대전"
+    ],
+    "answer": "대구",
+    "explanation": "범규는 대구 출신이에요."
+  },
+  {
+    "id": "txt_n05",
+    "category": "멤버",
+    "text": "휴닝카이의 동생 휴닝바히에가 활동한 그룹은?",
+    "options": [
+      "Kep1er",
+      "NMIXX",
+      "ILLIT",
+      "LE SSERAFIM"
+    ],
+    "answer": "Kep1er",
+    "explanation": "휴닝바히에는 2022년 Kep1er로 데뷔했어요."
+  },
+  {
+    "id": "txt_n06",
+    "category": "멤버",
+    "text": "수빈이 태어난 해는?",
+    "options": [
+      "1999년",
+      "2000년",
+      "2001년",
+      "2002년"
+    ],
+    "answer": "2000년",
+    "explanation": "수빈은 2000년 12월 5일생이에요."
+  },
+  {
+    "id": "txt_n07",
+    "category": "멤버",
+    "text": "다음 중 성(姓)이 '최'가 아닌 멤버는?",
+    "options": [
+      "연준",
+      "수빈",
+      "범규",
+      "태현"
+    ],
+    "answer": "태현",
+    "explanation": "연준·수빈·범규는 최씨, 태현의 본명은 강태현이에요."
+  },
+  {
+    "id": "txt_n08",
+    "category": "데뷔",
+    "text": "투모로우바이투게더의 데뷔 날짜는?",
+    "options": [
+      "2019년 3월 4일",
+      "2019년 2월 4일",
+      "2019년 3월 14일",
+      "2019년 4월 3일"
+    ],
+    "answer": "2019년 3월 4일",
+    "explanation": "2019년 3월 4일 《꿈의 장: STAR》로 데뷔했어요."
+  },
+  {
+    "id": "txt_n09",
+    "category": "데뷔",
+    "text": "투모로우바이투게더의 데뷔 앨범은?",
+    "options": [
+      "꿈의 장: STAR",
+      "꿈의 장: MAGIC",
+      "혼돈의 장: FREEZE",
+      "이름의 장: TEMPTATION"
+    ],
+    "answer": "꿈의 장: STAR",
+    "explanation": "데뷔 미니앨범은 《꿈의 장: STAR》예요."
+  },
+  {
+    "id": "txt_n10",
+    "category": "기록",
+    "text": "투모로우바이투게더가 데뷔곡으로 첫 음악방송 1위를 차지한 프로그램은?",
+    "options": [
+      "더 쇼",
+      "쇼 챔피언",
+      "엠카운트다운",
+      "인기가요"
+    ],
+    "answer": "더 쇼",
+    "explanation": "데뷔 약 일주일 만인 2019년 3월 SBS MTV '더 쇼'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "txt_n11",
+    "category": "앨범",
+    "text": "투모로우바이투게더의 첫 정규 앨범은?",
+    "options": [
+      "꿈의 장: MAGIC",
+      "꿈의 장: STAR",
+      "꿈의 장: ETERNITY",
+      "혼돈의 장: FREEZE"
+    ],
+    "answer": "꿈의 장: MAGIC",
+    "explanation": "2019년 10월 발매한 《꿈의 장: MAGIC》이 정규 1집이에요."
+  },
+  {
+    "id": "txt_n12",
+    "category": "노래",
+    "text": "정규 1집 《꿈의 장: MAGIC》의 타이틀곡은?",
+    "options": [
+      "9와 4분의 3 승강장에서 너를 기다려 (Run Away)",
+      "세계가 불타버린 밤, 우린... (Can't You See Me?)",
+      "5시 53분의 하늘에서 발견한 너와 나",
+      "LO$ER=LO♡ER"
+    ],
+    "answer": "9와 4분의 3 승강장에서 너를 기다려 (Run Away)",
+    "explanation": "《꿈의 장: MAGIC》의 타이틀곡은 '9와 4분의 3 승강장에서 너를 기다려 (Run Away)'예요."
+  },
+  {
+    "id": "txt_n13",
+    "category": "노래",
+    "text": "미니 2집 《꿈의 장: ETERNITY》의 타이틀곡은?",
+    "options": [
+      "세계가 불타버린 밤, 우린... (Can't You See Me?)",
+      "9와 4분의 3 승강장에서 너를 기다려 (Run Away)",
+      "5시 53분의 하늘에서 발견한 너와 나",
+      "Good Boy Gone Bad"
+    ],
+    "answer": "세계가 불타버린 밤, 우린... (Can't You See Me?)",
+    "explanation": "2020년 5월 《꿈의 장: ETERNITY》의 타이틀곡은 'Can't You See Me?'예요."
+  },
+  {
+    "id": "txt_n14",
+    "category": "노래",
+    "text": "《minisode1 : Blue Hour》의 타이틀곡은?",
+    "options": [
+      "5시 53분의 하늘에서 발견한 너와 나",
+      "세계가 불타버린 밤, 우린... (Can't You See Me?)",
+      "0X1=LOVESONG (I Know I Love You)",
+      "Sugar Rush Ride"
+    ],
+    "answer": "5시 53분의 하늘에서 발견한 너와 나",
+    "explanation": "2020년 10월 《minisode1 : Blue Hour》의 타이틀곡은 '5시 53분의 하늘에서 발견한 너와 나'예요."
+  },
+  {
+    "id": "txt_n15",
+    "category": "노래",
+    "text": "'0X1=LOVESONG (I Know I Love You)'에 피처링으로 참여한 가수는?",
+    "options": [
+      "서리 (Seori)",
+      "이하이",
+      "헤이즈",
+      "백예린"
+    ],
+    "answer": "서리 (Seori)",
+    "explanation": "'0X1=LOVESONG'은 서리(Seori)가 피처링했어요."
+  },
+  {
+    "id": "txt_n16",
+    "category": "앨범",
+    "text": "'LO$ER=LO♡ER'가 타이틀곡인 앨범은?",
+    "options": [
+      "혼돈의 장: FIGHT OR ESCAPE",
+      "혼돈의 장: FREEZE",
+      "minisode 2: Thursday's Child",
+      "이름의 장: FREEFALL"
+    ],
+    "answer": "혼돈의 장: FIGHT OR ESCAPE",
+    "explanation": "'LO$ER=LO♡ER'는 2021년 8월 정규 2집 리패키지 《혼돈의 장: FIGHT OR ESCAPE》의 타이틀곡이에요."
+  },
+  {
+    "id": "txt_n17",
+    "category": "노래",
+    "text": "《minisode 2: Thursday's Child》의 타이틀곡은?",
+    "options": [
+      "Good Boy Gone Bad",
+      "Sugar Rush Ride",
+      "Deja Vu",
+      "Chasing That Feeling"
+    ],
+    "answer": "Good Boy Gone Bad",
+    "explanation": "2022년 5월 《minisode 2: Thursday's Child》의 타이틀곡은 'Good Boy Gone Bad'예요."
+  },
+  {
+    "id": "txt_n18",
+    "category": "앨범",
+    "text": "'Sugar Rush Ride'가 타이틀곡인 앨범은?",
+    "options": [
+      "이름의 장: TEMPTATION",
+      "이름의 장: FREEFALL",
+      "minisode 3: TOMORROW",
+      "별의 장: SANCTUARY"
+    ],
+    "answer": "이름의 장: TEMPTATION",
+    "explanation": "'Sugar Rush Ride'는 2023년 1월 《이름의 장: TEMPTATION》의 타이틀곡이에요."
+  },
+  {
+    "id": "txt_n19",
+    "category": "앨범",
+    "text": "'Chasing That Feeling'이 타이틀곡인 정규 3집은?",
+    "options": [
+      "이름의 장: FREEFALL",
+      "이름의 장: TEMPTATION",
+      "혼돈의 장: FREEZE",
+      "별의 장: TOGETHER"
+    ],
+    "answer": "이름의 장: FREEFALL",
+    "explanation": "'Chasing That Feeling'은 2023년 10월 정규 3집 《이름의 장: FREEFALL》의 타이틀곡이에요."
+  },
+  {
+    "id": "txt_n20",
+    "category": "노래",
+    "text": "2024년 11월 미니 7집 《별의 장: SANCTUARY》의 타이틀곡은?",
+    "options": [
+      "Over The Moon",
+      "Deja Vu",
+      "Beautiful Strangers",
+      "Chasing That Feeling"
+    ],
+    "answer": "Over The Moon",
+    "explanation": "《별의 장: SANCTUARY》의 타이틀곡은 모아를 향한 세레나데 'Over The Moon'이에요."
+  },
+  {
+    "id": "txt_n21",
+    "category": "노래",
+    "text": "2025년 7월 정규 4집 《별의 장: TOGETHER》의 타이틀곡은?",
+    "options": [
+      "Beautiful Strangers",
+      "Over The Moon",
+      "Deja Vu",
+      "Sugar Rush Ride"
+    ],
+    "answer": "Beautiful Strangers",
+    "explanation": "《별의 장: TOGETHER》의 타이틀곡은 'Beautiful Strangers'예요."
+  },
+  {
+    "id": "txt_n22",
+    "category": "그룹",
+    "text": "팬덤 이름 MOA는 무엇의 줄임말일까요?",
+    "options": [
+      "Moment Of Alwaysness",
+      "Members Of Always",
+      "Memory Of Angels",
+      "Moment Of Adventure"
+    ],
+    "answer": "Moment Of Alwaysness",
+    "explanation": "MOA는 'Moment Of Alwaysness'의 줄임말로, 2019년 8월에 정해졌어요."
+  },
+  {
+    "id": "txt_n23",
+    "category": "활동",
+    "text": "2019년 Mnet에서 방송된 투모로우바이투게더의 리얼리티 프로그램은?",
+    "options": [
+      "ONE DREAM.TXT",
+      "GOING SEVENTEEN",
+      "달려라 방탄",
+      "Code Name is ATEEZ"
+    ],
+    "answer": "ONE DREAM.TXT",
+    "explanation": "2019년 여름 Mnet에서 'ONE DREAM.TXT'가 방송됐어요."
+  },
+  {
+    "id": "txt_n24",
+    "category": "활동",
+    "text": "투모로우바이투게더의 자체 웹 예능 이름은?",
+    "options": [
+      "TO DO X TXT",
+      "GOING SEVENTEEN",
+      "TIME TO TWICE",
+      "Run BTS!"
+    ],
+    "answer": "TO DO X TXT",
+    "explanation": "'TO DO X TXT'는 투모로우바이투게더의 자체 예능이에요."
+  },
+  {
+    "id": "txt_n25",
+    "category": "활동",
+    "text": "투모로우바이투게더의 일본 데뷔 싱글은?",
+    "options": [
+      "MAGIC HOUR",
+      "DRAMA",
+      "Still Dreaming",
+      "SWEET"
+    ],
+    "answer": "MAGIC HOUR",
+    "explanation": "2020년 1월 15일 싱글 《MAGIC HOUR》로 일본에 데뷔했어요."
+  },
+  {
+    "id": "txt_n26",
+    "category": "활동",
+    "text": "투모로우바이투게더의 일본 첫 정규 앨범은?",
+    "options": [
+      "Still Dreaming",
+      "SWEET",
+      "MAGIC HOUR",
+      "DRAMA"
+    ],
+    "answer": "Still Dreaming",
+    "explanation": "2021년 발매한 《Still Dreaming》이 일본 정규 1집이에요."
+  },
+  {
+    "id": "txt_n27",
+    "category": "기록",
+    "text": "투모로우바이투게더가 2022년 한국 보이그룹 최초로 무대에 선 미국 음악 페스티벌은?",
+    "options": [
+      "롤라팔루자",
+      "코첼라",
+      "글래스톤베리",
+      "서머소닉"
+    ],
+    "answer": "롤라팔루자",
+    "explanation": "2022년 롤라팔루자 시카고에 한국 보이그룹 최초로 출연했어요."
   }
 ]

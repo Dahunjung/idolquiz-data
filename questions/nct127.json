@@ -138,5 +138,343 @@
     ],
     "answer": "Fire Truck",
     "image": "images/nct127_mv1.jpg"
+  },
+  {
+    "id": "nct127_n01",
+    "category": "데뷔",
+    "text": "엔시티 127의 데뷔 날짜는?",
+    "options": [
+      "2016년 7월 7일",
+      "2016년 1월 27일",
+      "2016년 4월 9일",
+      "2016년 8월 25일"
+    ],
+    "answer": "2016년 7월 7일",
+    "explanation": "2016년 7월 7일 'Fire Truck'으로 데뷔 무대를 가졌어요."
+  },
+  {
+    "id": "nct127_n02",
+    "category": "데뷔",
+    "text": "엔시티 127의 데뷔 미니앨범 이름은?",
+    "options": [
+      "NCT #127",
+      "NCT #127 LIMITLESS",
+      "NCT #127 CHERRY BOMB",
+      "NCT #127 Regular-Irregular"
+    ],
+    "answer": "NCT #127",
+    "explanation": "데뷔 미니앨범은 《NCT #127》이에요."
+  },
+  {
+    "id": "nct127_n03",
+    "category": "데뷔",
+    "text": "엔시티 127이 데뷔할 당시 멤버는 몇 명이었을까요?",
+    "options": [
+      "5명",
+      "6명",
+      "7명",
+      "9명"
+    ],
+    "answer": "7명",
+    "explanation": "태일·태용·유타·재현·윈윈·마크·해찬 7명으로 데뷔했어요."
+  },
+  {
+    "id": "nct127_n04",
+    "category": "멤버",
+    "text": "엔시티 127의 리더는 누구일까요?",
+    "options": [
+      "태용",
+      "도영",
+      "재현",
+      "유타"
+    ],
+    "answer": "태용",
+    "explanation": "엔시티 127의 리더는 태용이에요."
+  },
+  {
+    "id": "nct127_n05",
+    "category": "멤버",
+    "text": "엔시티 127 데뷔 당시 막내는 누구였을까요?",
+    "options": [
+      "해찬",
+      "마크",
+      "윈윈",
+      "재현"
+    ],
+    "answer": "해찬",
+    "explanation": "데뷔 멤버 중 2000년생 해찬이 막내였어요."
+  },
+  {
+    "id": "nct127_n06",
+    "category": "멤버",
+    "text": "2016년 12월, 'LIMITLESS' 활동부터 엔시티 127에 새로 합류한 두 멤버는?",
+    "options": [
+      "쟈니·도영",
+      "정우·마크",
+      "윈윈·유타",
+      "재현·해찬"
+    ],
+    "answer": "쟈니·도영",
+    "explanation": "쟈니와 도영이 2016년 12월 합류해 'LIMITLESS'부터 함께했어요."
+  },
+  {
+    "id": "nct127_n07",
+    "category": "멤버",
+    "text": "2018년 정규 1집 《Regular-Irregular》부터 엔시티 127에 합류한 멤버는?",
+    "options": [
+      "정우",
+      "도영",
+      "쟈니",
+      "해찬"
+    ],
+    "answer": "정우",
+    "explanation": "정우는 2018년 정규 1집부터 엔시티 127에 합류했어요."
+  },
+  {
+    "id": "nct127_n08",
+    "category": "멤버",
+    "text": "엔시티 127 멤버 중 일본 오사카 출신은?",
+    "options": [
+      "유타",
+      "윈윈",
+      "쟈니",
+      "마크"
+    ],
+    "answer": "유타",
+    "explanation": "유타는 일본 오사카 출신이에요."
+  },
+  {
+    "id": "nct127_n09",
+    "category": "멤버",
+    "text": "엔시티 127 멤버 중 미국 시카고 출신은?",
+    "options": [
+      "쟈니",
+      "마크",
+      "유타",
+      "재현"
+    ],
+    "answer": "쟈니",
+    "explanation": "쟈니는 미국 시카고 출신이에요."
+  },
+  {
+    "id": "nct127_n10",
+    "category": "멤버",
+    "text": "엔시티 127 데뷔 멤버 중 캐나다 출신은?",
+    "options": [
+      "마크",
+      "쟈니",
+      "윈윈",
+      "태용"
+    ],
+    "answer": "마크",
+    "explanation": "마크는 캐나다 출신이에요."
+  },
+  {
+    "id": "nct127_n11",
+    "category": "기록",
+    "text": "엔시티 127이 첫 음악방송 1위를 차지한 곡은?",
+    "options": [
+      "Cherry Bomb",
+      "LIMITLESS (무한적아)",
+      "Fire Truck",
+      "Regular"
+    ],
+    "answer": "Cherry Bomb",
+    "explanation": "2017년 6월 'Cherry Bomb'으로 엠카운트다운에서 첫 1위를 했어요."
+  },
+  {
+    "id": "nct127_n12",
+    "category": "기록",
+    "text": "엔시티 127이 2022년 처음으로 대상을 받은 시상식은?",
+    "options": [
+      "서울가요대상",
+      "골든디스크어워즈",
+      "멜론뮤직어워드",
+      "MAMA 어워즈"
+    ],
+    "answer": "서울가요대상",
+    "explanation": "2022년 1월 제31회 서울가요대상에서 첫 대상을 받았어요."
+  },
+  {
+    "id": "nct127_n13",
+    "category": "앨범",
+    "text": "엔시티 127의 정규 1집은?",
+    "options": [
+      "NCT #127 Regular-Irregular",
+      "NCT #127 Neo Zone",
+      "Sticker",
+      "NCT #127 WE ARE SUPERHUMAN"
+    ],
+    "answer": "NCT #127 Regular-Irregular",
+    "explanation": "2018년 10월 정규 1집 《NCT #127 Regular-Irregular》를 발매했어요."
+  },
+  {
+    "id": "nct127_n14",
+    "category": "노래",
+    "text": "정규 1집 《Regular-Irregular》의 타이틀곡은?",
+    "options": [
+      "Regular",
+      "Simon Says",
+      "Superhuman",
+      "Punch"
+    ],
+    "answer": "Regular",
+    "explanation": "정규 1집 타이틀곡은 'Regular'예요."
+  },
+  {
+    "id": "nct127_n15",
+    "category": "노래",
+    "text": "정규 1집 리패키지 《NCT #127 Regulate》의 타이틀곡은?",
+    "options": [
+      "Simon Says",
+      "Regular",
+      "Cherry Bomb",
+      "Superhuman"
+    ],
+    "answer": "Simon Says",
+    "explanation": "2018년 11월 리패키지 《Regulate》의 타이틀곡은 'Simon Says'예요."
+  },
+  {
+    "id": "nct127_n16",
+    "category": "노래",
+    "text": "2019년 미니앨범 《NCT #127 WE ARE SUPERHUMAN》의 타이틀곡은?",
+    "options": [
+      "Superhuman",
+      "Simon Says",
+      "Punch",
+      "Regular"
+    ],
+    "answer": "Superhuman",
+    "explanation": "《WE ARE SUPERHUMAN》의 타이틀곡은 'Superhuman'이에요."
+  },
+  {
+    "id": "nct127_n17",
+    "category": "앨범",
+    "text": "'영웅 (英雄; Kick It)'이 타이틀곡인 정규 앨범은?",
+    "options": [
+      "NCT #127 Neo Zone",
+      "NCT #127 Regular-Irregular",
+      "Sticker",
+      "질주 (2 Baddies)"
+    ],
+    "answer": "NCT #127 Neo Zone",
+    "explanation": "'영웅 (英雄; Kick It)'은 2020년 정규 2집 《Neo Zone》의 타이틀곡이에요."
+  },
+  {
+    "id": "nct127_n18",
+    "category": "노래",
+    "text": "정규 2집 리패키지 《Neo Zone: The Final Round》의 타이틀곡은?",
+    "options": [
+      "Punch",
+      "Simon Says",
+      "Favorite (Vampire)",
+      "Superhuman"
+    ],
+    "answer": "Punch",
+    "explanation": "2020년 5월 리패키지 《Neo Zone: The Final Round》의 타이틀곡은 'Punch'예요."
+  },
+  {
+    "id": "nct127_n19",
+    "category": "노래",
+    "text": "정규 3집 리패키지 《Favorite》의 타이틀곡은?",
+    "options": [
+      "Favorite (Vampire)",
+      "Punch",
+      "Sticker",
+      "Ay-Yo"
+    ],
+    "answer": "Favorite (Vampire)",
+    "explanation": "2021년 10월 리패키지 《Favorite》의 타이틀곡은 'Favorite (Vampire)'예요."
+  },
+  {
+    "id": "nct127_n20",
+    "category": "앨범",
+    "text": "'Fact Check (불가사의; 不可思議)'가 타이틀곡인 앨범은 정규 몇 집일까요?",
+    "options": [
+      "정규 3집",
+      "정규 4집",
+      "정규 5집",
+      "정규 6집"
+    ],
+    "answer": "정규 5집",
+    "explanation": "2023년 10월 발매한 《Fact Check》는 정규 5집이에요."
+  },
+  {
+    "id": "nct127_n21",
+    "category": "노래",
+    "text": "2024년 정규 6집 《WALK》의 타이틀곡은?",
+    "options": [
+      "삐그덕 (Walk)",
+      "Fact Check (불가사의; 不可思議)",
+      "질주 (2 Baddies)",
+      "Ay-Yo"
+    ],
+    "answer": "삐그덕 (Walk)",
+    "explanation": "2024년 7월 정규 6집 《WALK》의 타이틀곡은 '삐그덕 (Walk)'이에요."
+  },
+  {
+    "id": "nct127_n22",
+    "category": "활동",
+    "text": "엔시티 127이 2018년 5월 일본 정식 데뷔 때 발매한 미니앨범은?",
+    "options": [
+      "Chain",
+      "Awaken",
+      "LOVEHOLIC",
+      "Limitless"
+    ],
+    "answer": "Chain",
+    "explanation": "2018년 5월 미니앨범 《Chain》으로 일본에 정식 데뷔했어요."
+  },
+  {
+    "id": "nct127_n23",
+    "category": "노래",
+    "text": "엔시티 127의 일본 정규 1집 《Awaken》의 타이틀곡은?",
+    "options": [
+      "Wakey-Wakey",
+      "Chain",
+      "Touch",
+      "Simon Says"
+    ],
+    "answer": "Wakey-Wakey",
+    "explanation": "2019년 일본 정규 1집 《Awaken》의 타이틀곡은 'Wakey-Wakey'예요."
+  },
+  {
+    "id": "nct127_n24",
+    "category": "활동",
+    "text": "엔시티 127이 2018년 처음 출연한 미국 방송 토크쇼는?",
+    "options": [
+      "지미 키멜 라이브",
+      "엘렌 쇼",
+      "새터데이 나이트 라이브",
+      "투나잇 쇼"
+    ],
+    "answer": "지미 키멜 라이브",
+    "explanation": "2018년 'Jimmy Kimmel Live!'에서 미국 방송 데뷔 무대를 가졌어요."
+  },
+  {
+    "id": "nct127_n25",
+    "category": "기록",
+    "text": "엔시티 127이 2019년 한국 가수 최초로 공연한 미국 행사는?",
+    "options": [
+      "메이시스 추수감사절 퍼레이드",
+      "슈퍼볼 하프타임 쇼",
+      "그래미 어워드",
+      "코첼라"
+    ],
+    "answer": "메이시스 추수감사절 퍼레이드",
+    "explanation": "2019년 메이시스 추수감사절 퍼레이드에서 한국 가수 최초로 공연했어요."
+  },
+  {
+    "id": "nct127_n26",
+    "category": "활동",
+    "text": "엔시티 127의 첫 월드투어 이름은?",
+    "options": [
+      "NEO CITY – The Origin",
+      "NEO CITY – The Link",
+      "NEO CITY – The Unity",
+      "NEO CITY – The Momentum"
+    ],
+    "answer": "NEO CITY – The Origin",
+    "explanation": "2019년 시작한 'NEO CITY – The Origin'이 첫 월드투어예요."
   }
 ]
