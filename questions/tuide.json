@@ -1,0 +1,435 @@
+[
+  {
+    "id": "tuide_q01",
+    "category": "데뷔",
+    "text": "튜이드가 데뷔한 해는?",
+    "options": [
+      "2023년",
+      "2024년",
+      "2025년",
+      "2026년"
+    ],
+    "answer": "2026년",
+    "explanation": "튜이드는 2026년 8월 미니 1집 'TUNE & PLAY'로 데뷔했어요."
+  },
+  {
+    "id": "tuide_q02",
+    "category": "데뷔",
+    "text": "튜이드의 데뷔 타이틀곡은?",
+    "options": [
+      "SUN KISS",
+      "Magnetic",
+      "ANTIFRAGILE",
+      "Gnarly"
+    ],
+    "answer": "SUN KISS",
+    "explanation": "데뷔 앨범 'TUNE & PLAY'의 타이틀곡은 'SUN KISS'예요."
+  },
+  {
+    "id": "tuide_q03",
+    "category": "앨범",
+    "text": "튜이드의 데뷔 앨범 이름은?",
+    "options": [
+      "TUNE & PLAY",
+      "SUPER REAL ME",
+      "FEARLESS",
+      "PLAY & TUNE"
+    ],
+    "answer": "TUNE & PLAY",
+    "explanation": "튜이드는 미니 1집 'TUNE & PLAY'로 데뷔했어요."
+  },
+  {
+    "id": "tuide_q04",
+    "category": "그룹",
+    "text": "튜이드가 소속된 하이브 산하 레이블은?",
+    "options": [
+      "ABD",
+      "ADOR",
+      "BELIFT LAB",
+      "SOURCE MUSIC"
+    ],
+    "answer": "ABD",
+    "explanation": "튜이드는 하이브의 걸그룹 전문 레이블 ABD의 첫 걸그룹이에요."
+  },
+  {
+    "id": "tuide_q05",
+    "category": "그룹",
+    "text": "튜이드의 소속 레이블 ABD는 어느 회사 산하일까요?",
+    "options": [
+      "하이브",
+      "SM엔터테인먼트",
+      "JYP엔터테인먼트",
+      "YG엔터테인먼트"
+    ],
+    "answer": "하이브",
+    "explanation": "ABD는 하이브 뮤직그룹이 2026년에 새로 만든 레이블이에요."
+  },
+  {
+    "id": "tuide_q06",
+    "category": "데뷔",
+    "text": "튜이드의 데뷔 당시 멤버 수는?",
+    "options": [
+      "5명",
+      "6명",
+      "7명",
+      "8명"
+    ],
+    "answer": "7명",
+    "explanation": "서희, 서연, 엘레나, 지아, 사키, 세아, 이하늬 7명으로 데뷔했어요."
+  },
+  {
+    "id": "tuide_q07",
+    "category": "그룹",
+    "text": "팀 이름 '튜이드(TUIDE)'는 어떤 영어 문구에서 따왔을까요?",
+    "options": [
+      "Tune the tide",
+      "True idol",
+      "Two sides",
+      "Tune it down"
+    ],
+    "answer": "Tune the tide",
+    "explanation": "'흐름을 조율하다'라는 뜻의 'Tune the tide'에서 따온 이름이에요."
+  },
+  {
+    "id": "tuide_q08",
+    "category": "그룹",
+    "text": "애프터스쿨·아이즈원을 만든 프로듀서로, 튜이드의 총괄 프로듀싱을 맡은 사람은?",
+    "options": [
+      "한성수",
+      "방시혁",
+      "민희진",
+      "테디"
+    ],
+    "answer": "한성수",
+    "explanation": "플레디스를 세운 한성수 MP가 튜이드의 총괄 프로듀서예요."
+  },
+  {
+    "id": "tuide_q09",
+    "category": "멤버",
+    "text": "트와이스 지효의 친동생으로 화제가 된 튜이드 멤버는?",
+    "options": [
+      "서연",
+      "서희",
+      "지아",
+      "세아"
+    ],
+    "answer": "서연",
+    "explanation": "서연은 트와이스 리더 지효의 막냇동생이에요."
+  },
+  {
+    "id": "tuide_q10",
+    "category": "멤버",
+    "text": "튜이드의 일본인 멤버는?",
+    "options": [
+      "사키",
+      "엘레나",
+      "세아",
+      "지아"
+    ],
+    "answer": "사키",
+    "explanation": "사키는 튜이드의 일본인 멤버예요."
+  },
+  {
+    "id": "tuide_q11",
+    "category": "멤버",
+    "text": "튜이드의 막내는?",
+    "options": [
+      "이하늬",
+      "세아",
+      "사키",
+      "서연"
+    ],
+    "answer": "이하늬",
+    "explanation": "2011년생 이하늬가 막내예요. 같은 해에 태어난 세아보다 생일이 조금 늦어요."
+  },
+  {
+    "id": "tuide_q12",
+    "category": "멤버",
+    "text": "튜이드의 맏언니는?",
+    "options": [
+      "서희",
+      "엘레나",
+      "지아",
+      "서연"
+    ],
+    "answer": "서희",
+    "explanation": "2006년생 서희가 팀의 맏언니예요."
+  },
+  {
+    "id": "tuide_q13",
+    "category": "멤버",
+    "text": "영국과 한국 복수국적을 가진 튜이드 멤버는?",
+    "options": [
+      "이하늬",
+      "엘레나",
+      "사키",
+      "서희"
+    ],
+    "answer": "이하늬",
+    "explanation": "이하늬는 아버지가 영국인, 어머니가 한국인인 영국·한국 복수국적자예요."
+  },
+  {
+    "id": "tuide_q14",
+    "category": "멤버",
+    "text": "미국에서 태어나 어린 시절을 보낸 튜이드 멤버는?",
+    "options": [
+      "엘레나",
+      "사키",
+      "세아",
+      "서연"
+    ],
+    "answer": "엘레나",
+    "explanation": "엘레나는 미국에서 태어나고 자란 멤버예요."
+  },
+  {
+    "id": "tuide_q15",
+    "category": "그룹",
+    "text": "튜이드는 하이브의 몇 번째 걸그룹일까요?",
+    "options": [
+      "세 번째",
+      "네 번째",
+      "다섯 번째",
+      "여섯 번째"
+    ],
+    "answer": "다섯 번째",
+    "explanation": "르세라핌, 뉴진스, 아일릿, 캣츠아이에 이은 하이브의 다섯 번째 걸그룹이에요."
+  },
+  {
+    "id": "tuide_q16",
+    "category": "노래",
+    "text": "튜이드가 데뷔 전에 퍼포먼스 영상으로 먼저 공개한 곡은?",
+    "options": [
+      "GRLS",
+      "Echo",
+      "ABD",
+      "Flip-Flop Girl"
+    ],
+    "answer": "GRLS",
+    "explanation": "데뷔 전 'GRLS' 퍼포먼스 영상을 먼저 공개해 큰 화제가 됐어요."
+  },
+  {
+    "id": "tuide_q17",
+    "category": "노래",
+    "text": "튜이드가 데뷔 앨범에서 내세운 음악 스타일 이름은?",
+    "options": [
+      "소울트로닉",
+      "하이퍼팝",
+      "Y2K 팝",
+      "시티팝"
+    ],
+    "answer": "소울트로닉",
+    "explanation": "소울의 따뜻함과 일렉트로닉을 섞은 '소울트로닉(Soultronic)'이라고 소개했어요."
+  },
+  {
+    "id": "tuide_q18",
+    "category": "그룹",
+    "text": "튜이드 소속 레이블 이름 'ABD'는 무엇의 줄임말일까요?",
+    "options": [
+      "A Bold Dream",
+      "All Big Dreams",
+      "A Bright Day",
+      "Always Be Different"
+    ],
+    "answer": "A Bold Dream",
+    "explanation": "'담대한 꿈'이라는 뜻의 'A Bold Dream'에서 따왔어요."
+  },
+  {
+    "id": "tuide_q19",
+    "category": "기록",
+    "text": "튜이드가 2026 MAMA 어워즈에서 받은 상은?",
+    "options": [
+      "베스트 뉴 아티스트",
+      "올해의 가수",
+      "올해의 노래",
+      "올해의 앨범"
+    ],
+    "answer": "베스트 뉴 아티스트",
+    "explanation": "2026 MAMA에서 신인상인 '베스트 뉴 아티스트'를 받았어요."
+  },
+  {
+    "id": "tuide_q20",
+    "category": "기록",
+    "text": "튜이드가 '멜론뮤직어워드(MMA) 2026'에서 받은 상은?",
+    "options": [
+      "글로벌 라이징 아티스트",
+      "올해의 베스트송",
+      "올해의 앨범",
+      "베스트 퍼포먼스"
+    ],
+    "answer": "글로벌 라이징 아티스트",
+    "explanation": "MMA2026에서 '글로벌 라이징 아티스트' 상을 받았어요."
+  },
+  {
+    "id": "tuide_q21",
+    "category": "기록",
+    "text": "튜이드가 데뷔 후 처음 참석한 시상식인 2026 KGMA에서 받은 상은?",
+    "options": [
+      "IS 라이징스타",
+      "베스트 퍼포먼스",
+      "대상",
+      "베스트 뮤직"
+    ],
+    "answer": "IS 라이징스타",
+    "explanation": "2026 KGMA에서 신인상인 'IS 라이징스타'를 받았어요."
+  },
+  {
+    "id": "tuide_q22",
+    "category": "기록",
+    "text": "튜이드가 데뷔 한 달 만에 1위에 오른 빌보드 차트는?",
+    "options": [
+      "이머징 아티스트",
+      "빌보드 200",
+      "핫 100",
+      "글로벌 200"
+    ],
+    "answer": "이머징 아티스트",
+    "explanation": "빌보드 '이머징 아티스트' 차트 1위에 올랐어요."
+  },
+  {
+    "id": "tuide_q23",
+    "category": "기록",
+    "text": "튜이드가 2026 아시아 아티스트 어워즈(AAA)에서 받은 상은?",
+    "options": [
+      "신인상",
+      "대상",
+      "베스트 퍼포먼스",
+      "베스트 뮤지션"
+    ],
+    "answer": "신인상",
+    "explanation": "2026 AAA에서 가수 부문 신인상을 받았어요."
+  },
+  {
+    "id": "tuide_q24",
+    "category": "데뷔",
+    "text": "튜이드는 2026년 어느 계절에 데뷔했을까요?",
+    "options": [
+      "봄",
+      "여름",
+      "가을",
+      "겨울"
+    ],
+    "answer": "여름",
+    "explanation": "2026년 8월에 데뷔했어요."
+  },
+  {
+    "id": "tuide_q25",
+    "category": "멤버",
+    "text": "데뷔 당시 튜이드 멤버들의 공통점은?",
+    "options": [
+      "전원 10대",
+      "전원 한국 국적",
+      "전원 서바이벌 출신",
+      "전원 같은 해 출생"
+    ],
+    "answer": "전원 10대",
+    "explanation": "2006년생부터 2011년생까지, 데뷔 당시 멤버 모두 10대였어요."
+  },
+  {
+    "id": "tuide_q26",
+    "category": "멤버",
+    "text": "튜이드 서연의 친언니 지효가 속한 그룹은?",
+    "options": [
+      "트와이스",
+      "있지",
+      "엔믹스",
+      "레드벨벳"
+    ],
+    "answer": "트와이스",
+    "explanation": "서연의 언니는 트와이스 리더 지효예요."
+  },
+  {
+    "id": "tuide_q27",
+    "category": "멤버",
+    "text": "데뷔 당시 튜이드 멤버들의 국적(복수국적 포함)에 없는 나라는?",
+    "options": [
+      "중국",
+      "미국",
+      "영국",
+      "일본"
+    ],
+    "answer": "중국",
+    "explanation": "튜이드는 한국, 미국, 영국, 일본 국적의 멤버로 이뤄졌어요."
+  },
+  {
+    "id": "tuide_q28",
+    "category": "그룹",
+    "text": "튜이드는 레이블 ABD의 몇 번째 아티스트일까요?",
+    "options": [
+      "첫 번째",
+      "두 번째",
+      "세 번째",
+      "네 번째"
+    ],
+    "answer": "첫 번째",
+    "explanation": "튜이드는 ABD가 처음 선보인 아티스트예요."
+  },
+  {
+    "id": "tuide_q29",
+    "category": "그룹",
+    "text": "튜이드가 팬들과 소통하는 공식 팬 플랫폼은?",
+    "options": [
+      "위버스",
+      "버블",
+      "유니버스",
+      "프롬"
+    ],
+    "answer": "위버스",
+    "explanation": "하이브 그룹답게 위버스에서 팬들과 소통해요."
+  },
+  {
+    "id": "tuide_q30",
+    "category": "기록",
+    "text": "튜이드는 2026 MAMA 어워즈에서 몇 관왕에 올랐을까요?",
+    "options": [
+      "1관왕",
+      "2관왕",
+      "3관왕",
+      "4관왕"
+    ],
+    "answer": "2관왕",
+    "explanation": "베스트 뉴 아티스트와 팬스 초이스 피메일 톱10을 받아 2관왕에 올랐어요."
+  },
+  {
+    "id": "tuide_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "SUN KISS",
+      "GRLS",
+      "Echo",
+      "Flip-Flop Girl"
+    ],
+    "answer": "SUN KISS",
+    "audio": "audio/tuide_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "tuide_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "GRLS",
+      "SUN KISS",
+      "ABD",
+      "Echo"
+    ],
+    "answer": "GRLS",
+    "audio": "audio/tuide_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "tuide_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "SUN KISS",
+      "GRLS",
+      "Echo",
+      "Flip-Flop Girl"
+    ],
+    "answer": "SUN KISS",
+    "image": "images/tuide_mv1.jpg"
+  }
+]

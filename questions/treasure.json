@@ -1,0 +1,435 @@
+[
+  {
+    "id": "treasure_q01",
+    "category": "데뷔",
+    "text": "트레저가 데뷔한 해는?",
+    "options": [
+      "2019년",
+      "2020년",
+      "2021년",
+      "2022년"
+    ],
+    "answer": "2020년",
+    "explanation": "트레저는 2020년 8월 싱글 앨범 'THE FIRST STEP : CHAPTER ONE'으로 데뷔했어요."
+  },
+  {
+    "id": "treasure_q02",
+    "category": "그룹",
+    "text": "트레저의 소속사는?",
+    "options": [
+      "SM엔터테인먼트",
+      "JYP엔터테인먼트",
+      "YG엔터테인먼트",
+      "하이브"
+    ],
+    "answer": "YG엔터테인먼트",
+    "explanation": "트레저는 YG엔터테인먼트 소속 보이그룹이에요."
+  },
+  {
+    "id": "treasure_q03",
+    "category": "데뷔",
+    "text": "트레저의 데뷔곡은?",
+    "options": [
+      "BOY",
+      "음 (MMM)",
+      "직진 (JIKJIN)",
+      "HELLO"
+    ],
+    "answer": "BOY",
+    "explanation": "데뷔 싱글 'THE FIRST STEP : CHAPTER ONE'의 타이틀곡은 'BOY'예요."
+  },
+  {
+    "id": "treasure_q04",
+    "category": "데뷔",
+    "text": "트레저의 데뷔 당시 멤버 수는?",
+    "options": [
+      "10명",
+      "11명",
+      "12명",
+      "13명"
+    ],
+    "answer": "12명",
+    "explanation": "트레저는 12인조로 데뷔했고, 2022년 마시호와 방예담이 탈퇴했어요."
+  },
+  {
+    "id": "treasure_q05",
+    "category": "그룹",
+    "text": "트레저의 공식 팬덤 이름은?",
+    "options": [
+      "트레저 메이커",
+      "트레저 헌터",
+      "트레저 키퍼",
+      "트레저 메이트"
+    ],
+    "answer": "트레저 메이커",
+    "explanation": "트레저의 팬덤 이름은 TREASURE MAKER(트레저 메이커), 줄여서 '트메'라고 불러요."
+  },
+  {
+    "id": "treasure_q06",
+    "category": "데뷔",
+    "text": "트레저 멤버들이 선발된 YG의 서바이벌 프로그램은?",
+    "options": [
+      "YG 보석함",
+      "믹스나인",
+      "WIN",
+      "LOUD"
+    ],
+    "answer": "YG 보석함",
+    "explanation": "트레저는 'YG 보석함(YG Treasure Box)'을 통해 결성됐어요."
+  },
+  {
+    "id": "treasure_q07",
+    "category": "멤버",
+    "text": "트레저의 데뷔 당시 공동 리더 두 명은?",
+    "options": [
+      "최현석, 지훈",
+      "준규, 아사히",
+      "하루토, 윤재혁",
+      "요시, 도영"
+    ],
+    "answer": "최현석, 지훈",
+    "explanation": "데뷔부터 2024년까지 최현석과 지훈이 리더를 맡았어요."
+  },
+  {
+    "id": "treasure_q08",
+    "category": "멤버",
+    "text": "트레저의 막내는?",
+    "options": [
+      "박정우",
+      "하루토",
+      "소정환",
+      "도영"
+    ],
+    "answer": "소정환",
+    "explanation": "2005년생 소정환이 트레저의 막내예요."
+  },
+  {
+    "id": "treasure_q09",
+    "category": "멤버",
+    "text": "2022년 트레저를 탈퇴한 두 멤버는?",
+    "options": [
+      "마시호, 방예담",
+      "요시, 아사히",
+      "준규, 도영",
+      "박정우, 소정환"
+    ],
+    "answer": "마시호, 방예담",
+    "explanation": "방예담과 마시호는 2022년 11월 트레저를 떠났어요."
+  },
+  {
+    "id": "treasure_q10",
+    "category": "기록",
+    "text": "트레저에게 첫 음악방송 1위를 안겨 준 곡은?",
+    "options": [
+      "BOY",
+      "직진 (JIKJIN)",
+      "HELLO",
+      "BONA BONA"
+    ],
+    "answer": "직진 (JIKJIN)",
+    "explanation": "2022년 2월 '직진(JIKJIN)'으로 쇼챔피언에서 첫 1위를 했어요."
+  },
+  {
+    "id": "treasure_q11",
+    "category": "기록",
+    "text": "트레저가 처음으로 음악방송 1위를 한 해는?",
+    "options": [
+      "2020년",
+      "2021년",
+      "2022년",
+      "2023년"
+    ],
+    "answer": "2022년",
+    "explanation": "데뷔 약 1년 반 만인 2022년 '직진'으로 첫 1위를 했어요."
+  },
+  {
+    "id": "treasure_q12",
+    "category": "노래",
+    "text": "트레저 정규 1집 'THE FIRST STEP : TREASURE EFFECT'의 타이틀곡은?",
+    "options": [
+      "MY TREASURE",
+      "BOY",
+      "음 (MMM)",
+      "HELLO"
+    ],
+    "answer": "MY TREASURE",
+    "explanation": "2021년 1월 발매된 정규 1집의 타이틀곡은 'MY TREASURE'예요."
+  },
+  {
+    "id": "treasure_q13",
+    "category": "노래",
+    "text": "'THE FIRST STEP : CHAPTER TWO'의 타이틀곡은?",
+    "options": [
+      "사랑해 (I LOVE YOU)",
+      "BOY",
+      "직진 (JIKJIN)",
+      "YELLOW"
+    ],
+    "answer": "사랑해 (I LOVE YOU)",
+    "explanation": "데뷔 후 두 번째 싱글의 타이틀곡은 '사랑해 (I LOVE YOU)'예요."
+  },
+  {
+    "id": "treasure_q14",
+    "category": "노래",
+    "text": "'THE FIRST STEP : CHAPTER THREE'의 타이틀곡은?",
+    "options": [
+      "음 (MMM)",
+      "MY TREASURE",
+      "BONA BONA",
+      "PARADISE"
+    ],
+    "answer": "음 (MMM)",
+    "explanation": "2020년 11월 발매된 세 번째 싱글의 타이틀곡은 '음 (MMM)'이에요."
+  },
+  {
+    "id": "treasure_q15",
+    "category": "노래",
+    "text": "'THE SECOND STEP : CHAPTER TWO'의 타이틀곡은?",
+    "options": [
+      "HELLO",
+      "직진 (JIKJIN)",
+      "KING KONG",
+      "사랑해 (I LOVE YOU)"
+    ],
+    "answer": "HELLO",
+    "explanation": "2022년 10월 발매된 미니 2집의 타이틀곡은 'HELLO'예요."
+  },
+  {
+    "id": "treasure_q16",
+    "category": "노래",
+    "text": "정규 2집 'REBOOT'의 타이틀곡은?",
+    "options": [
+      "BONA BONA",
+      "HELLO",
+      "YELLOW",
+      "MY TREASURE"
+    ],
+    "answer": "BONA BONA",
+    "explanation": "2023년 7월 발매된 정규 2집 'REBOOT'의 타이틀곡은 'BONA BONA'예요."
+  },
+  {
+    "id": "treasure_q17",
+    "category": "노래",
+    "text": "2025년 3월 발매된 'PLEASURE'의 타이틀곡은?",
+    "options": [
+      "YELLOW",
+      "PARADISE",
+      "KING KONG",
+      "BONA BONA"
+    ],
+    "answer": "YELLOW",
+    "explanation": "스페셜 미니앨범 'PLEASURE'의 타이틀곡은 'YELLOW'예요. 이 곡으로 쇼챔피언 1위도 했어요."
+  },
+  {
+    "id": "treasure_q18",
+    "category": "노래",
+    "text": "2025년 9월 발매된 미니앨범 'LOVE PULSE'의 타이틀곡은?",
+    "options": [
+      "PARADISE",
+      "YELLOW",
+      "HELLO",
+      "음 (MMM)"
+    ],
+    "answer": "PARADISE",
+    "explanation": "'LOVE PULSE'의 타이틀곡은 'PARADISE'예요."
+  },
+  {
+    "id": "treasure_q19",
+    "category": "앨범",
+    "text": "'직진 (JIKJIN)'이 타이틀곡인 앨범은?",
+    "options": [
+      "THE SECOND STEP : CHAPTER ONE",
+      "THE SECOND STEP : CHAPTER TWO",
+      "REBOOT",
+      "THE FIRST STEP : TREASURE EFFECT"
+    ],
+    "answer": "THE SECOND STEP : CHAPTER ONE",
+    "explanation": "'직진'은 2022년 2월 발매된 미니 1집 'THE SECOND STEP : CHAPTER ONE'의 타이틀곡이에요."
+  },
+  {
+    "id": "treasure_q20",
+    "category": "노래",
+    "text": "트레저가 2024년에 발표한 디지털 싱글은?",
+    "options": [
+      "KING KONG",
+      "BONA BONA",
+      "HELLO",
+      "음 (MMM)"
+    ],
+    "answer": "KING KONG",
+    "explanation": "2024년 5월 디지털 싱글 'KING KONG'을 발표했어요."
+  },
+  {
+    "id": "treasure_q21",
+    "category": "앨범",
+    "text": "트레저의 정규 2집 앨범 이름은?",
+    "options": [
+      "REBOOT",
+      "PLEASURE",
+      "LOVE PULSE",
+      "THE SECOND STEP : CHAPTER TWO"
+    ],
+    "answer": "REBOOT",
+    "explanation": "2023년 발매된 정규 2집의 이름은 'REBOOT'예요."
+  },
+  {
+    "id": "treasure_q22",
+    "category": "앨범",
+    "text": "트레저의 데뷔 싱글부터 정규 1집까지 이어진 앨범 시리즈 이름은?",
+    "options": [
+      "THE FIRST STEP",
+      "THE BEGINNING",
+      "TREASURE BOX",
+      "FIRST CHAPTER"
+    ],
+    "answer": "THE FIRST STEP",
+    "explanation": "데뷔 앨범부터 정규 1집까지 'THE FIRST STEP' 시리즈로 이어졌어요."
+  },
+  {
+    "id": "treasure_q23",
+    "category": "멤버",
+    "text": "트레저 멤버 하루토의 출신 국가는?",
+    "options": [
+      "일본",
+      "중국",
+      "태국",
+      "대한민국"
+    ],
+    "answer": "일본",
+    "explanation": "하루토는 일본 후쿠오카현 출신이에요."
+  },
+  {
+    "id": "treasure_q24",
+    "category": "멤버",
+    "text": "트레저 멤버 아사히의 출신 국가는?",
+    "options": [
+      "일본",
+      "중국",
+      "태국",
+      "대한민국"
+    ],
+    "answer": "일본",
+    "explanation": "아사히는 일본 오사카 출신이에요."
+  },
+  {
+    "id": "treasure_q25",
+    "category": "노래",
+    "text": "일본 애니메이션 '블랙클로버' 극장판 주제가로 쓰인 트레저의 일본 곡은?",
+    "options": [
+      "HERE I STAND",
+      "MY TREASURE",
+      "PARADISE",
+      "BOY"
+    ],
+    "answer": "HERE I STAND",
+    "explanation": "'HERE I STAND'는 블랙클로버 극장판 주제가로, 빌보드 재팬 핫100 1위에 올랐어요."
+  },
+  {
+    "id": "treasure_q26",
+    "category": "그룹",
+    "text": "준규·지훈·윤재혁·도영·소정환으로 이루어진 트레저의 유닛 이름은?",
+    "options": [
+      "T5",
+      "TR5",
+      "TS5",
+      "TRE5"
+    ],
+    "answer": "T5",
+    "explanation": "T5는 트레저의 첫 유닛으로, 'MOVE'를 발표했어요."
+  },
+  {
+    "id": "treasure_q27",
+    "category": "노래",
+    "text": "트레저 유닛 T5가 발표한 곡은?",
+    "options": [
+      "MOVE",
+      "JUMP",
+      "RUN",
+      "DANCE"
+    ],
+    "answer": "MOVE",
+    "explanation": "T5의 곡 'MOVE'는 트레저의 첫 유닛 곡이에요."
+  },
+  {
+    "id": "treasure_q30",
+    "category": "예능",
+    "text": "데뷔 전부터 트레저 공식 유튜브에 올라온 자체 예능의 이름은?",
+    "options": [
+      "트레저 맵",
+      "트레저 헌트",
+      "트레저 로그",
+      "트레저 박스"
+    ],
+    "answer": "트레저 맵",
+    "explanation": "'트레저 맵(TREASURE MAP)'은 2020년 1월 시작된 트레저의 대표 자체 예능이에요."
+  },
+  {
+    "id": "treasure_q32",
+    "category": "기록",
+    "text": "트레저가 데뷔한 해 2020 아시아 아티스트 어워즈(AAA)에서 받은 상은?",
+    "options": [
+      "신인상",
+      "대상",
+      "올해의 앨범상",
+      "베스트 퍼포먼스상"
+    ],
+    "answer": "신인상",
+    "explanation": "트레저는 2020년 AAA를 비롯해 MAMA, 골든디스크 등에서 신인상을 받았어요."
+  },
+  {
+    "id": "treasure_q34",
+    "category": "멤버",
+    "text": "2025년 1월부터 트레저의 새 리더를 맡은 두 멤버는?",
+    "options": [
+      "준규, 아사히",
+      "최현석, 지훈",
+      "하루토, 윤재혁",
+      "도영, 박정우"
+    ],
+    "answer": "준규, 아사히",
+    "explanation": "2025년 1월 리더가 최현석·지훈에서 준규·아사히로 바뀌었어요."
+  },
+  {
+    "id": "treasure_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "BOY",
+      "직진 (JIKJIN)",
+      "HELLO",
+      "BONA BONA"
+    ],
+    "answer": "BOY",
+    "audio": "audio/treasure_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "treasure_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "직진 (JIKJIN)",
+      "MY TREASURE",
+      "YELLOW",
+      "KING KONG"
+    ],
+    "answer": "직진 (JIKJIN)",
+    "audio": "audio/treasure_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "treasure_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "BOY",
+      "사랑해 (I LOVE YOU)",
+      "음 (MMM)",
+      "HELLO"
+    ],
+    "answer": "BOY",
+    "image": "images/treasure_mv1.jpg"
+  }
+]

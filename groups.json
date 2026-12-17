@@ -149,6 +149,36 @@
     "color": "#64748B"
   },
   {
+    "id": "alphadriveone",
+    "name": "ALPHA DRIVE ONE",
+    "koName": "알파드라이브원",
+    "type": "boy",
+    "agency": "웨이크원",
+    "debutYear": 2026,
+    "fandom": "ALLYZ",
+    "color": "#9A3412"
+  },
+  {
+    "id": "nctwish",
+    "name": "NCT WISH",
+    "koName": "엔시티 위시",
+    "type": "boy",
+    "agency": "SM엔터테인먼트",
+    "debutYear": 2024,
+    "fandom": "NCTzen",
+    "color": "#0891B2"
+  },
+  {
+    "id": "treasure",
+    "name": "TREASURE",
+    "koName": "트레저",
+    "type": "boy",
+    "agency": "YG엔터테인먼트",
+    "debutYear": 2020,
+    "fandom": "트레저 메이커",
+    "color": "#1E3A8A"
+  },
+  {
     "id": "blackpink",
     "name": "BLACKPINK",
     "koName": "블랙핑크",
@@ -296,5 +326,33 @@
     "debutYear": 2022,
     "fandom": "버니즈",
     "color": "#2B5C9E"
+  },
+  {
+    "id": "a2olite",
+    "name": "A2O LITE",
+    "koName": "에이투오 라이트",
+    "type": "girl",
+    "agency": "A2O엔터테인먼트",
+    "debutYear": 2026,
+    "color": "#FB923C"
+  },
+  {
+    "id": "qwer",
+    "name": "QWER",
+    "koName": "큐더블유이알",
+    "type": "girl",
+    "agency": "타마고 프로덕션",
+    "debutYear": 2023,
+    "fandom": "바위게",
+    "color": "#F59E0B"
+  },
+  {
+    "id": "tuide",
+    "name": "TUIDE",
+    "koName": "튜이드",
+    "type": "girl",
+    "agency": "ABD",
+    "debutYear": 2026,
+    "color": "#E879F9"
   }
 ]

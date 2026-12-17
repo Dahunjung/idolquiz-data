@@ -1,0 +1,420 @@
+[
+  {
+    "id": "a2olite_q01",
+    "category": "데뷔",
+    "text": "에이투오 라이트(A2O LITE)가 데뷔한 해는?",
+    "options": [
+      "2024년",
+      "2025년",
+      "2026년",
+      "2027년"
+    ],
+    "answer": "2026년",
+    "explanation": "2026년 10월 13일 디지털 싱글 'NEON'으로 데뷔했어요."
+  },
+  {
+    "id": "a2olite_q02",
+    "category": "데뷔",
+    "text": "에이투오 라이트의 데뷔곡은?",
+    "options": [
+      "NEON",
+      "Superstar",
+      "Love Got Me Ooh",
+      "B.B.B (Bigger Badder Better)"
+    ],
+    "answer": "NEON",
+    "explanation": "데뷔곡은 디지털 싱글 'NEON'이에요. 'Superstar'는 함께 데뷔한 A2O SOUL의 곡이에요."
+  },
+  {
+    "id": "a2olite_q03",
+    "category": "그룹",
+    "text": "에이투오 라이트의 데뷔 당시 멤버 수는?",
+    "options": [
+      "5명",
+      "7명",
+      "9명",
+      "11명"
+    ],
+    "answer": "9명",
+    "explanation": "한국·중국·일본·태국 등 여러 나라 출신 9명으로 데뷔했어요."
+  },
+  {
+    "id": "a2olite_q04",
+    "category": "그룹",
+    "text": "에이투오 라이트를 만든 프로듀서로, SM엔터테인먼트 창업자이기도 한 사람은?",
+    "options": [
+      "이수만",
+      "방시혁",
+      "박진영",
+      "양현석"
+    ],
+    "answer": "이수만",
+    "explanation": "이수만 프로듀서가 SM을 떠난 뒤 한국에 처음 내놓은 걸그룹이에요."
+  },
+  {
+    "id": "a2olite_q05",
+    "category": "그룹",
+    "text": "에이투오 라이트의 소속사는?",
+    "options": [
+      "A2O엔터테인먼트",
+      "SM엔터테인먼트",
+      "웨이크원",
+      "빌리프랩"
+    ],
+    "answer": "A2O엔터테인먼트",
+    "explanation": "이수만이 2024년에 세운 A2O엔터테인먼트 소속이에요."
+  },
+  {
+    "id": "a2olite_q06",
+    "category": "데뷔",
+    "text": "에이투오 라이트와 같은 날 함께 데뷔한 보이그룹은?",
+    "options": [
+      "A2O SOUL",
+      "NCT WISH",
+      "CORTIS",
+      "KickFlip"
+    ],
+    "answer": "A2O SOUL",
+    "explanation": "쇼케이스 'Welcome to Soulite'를 함께 열고 같은 날 첫 싱글을 냈어요."
+  },
+  {
+    "id": "a2olite_q07",
+    "category": "그룹",
+    "text": "에이투오 라이트와 함께 데뷔한 보이그룹 A2O SOUL의 데뷔 당시 멤버 수는?",
+    "options": [
+      "9명",
+      "11명",
+      "13명",
+      "15명"
+    ],
+    "answer": "15명",
+    "explanation": "A2O SOUL은 15인조 보이그룹으로 데뷔했어요."
+  },
+  {
+    "id": "a2olite_q08",
+    "category": "멤버",
+    "text": "에이투오 라이트의 최연장자 멤버는?",
+    "options": [
+      "영",
+      "히메키",
+      "보라",
+      "오아"
+    ],
+    "answer": "영",
+    "explanation": "2008년생 영이 팀에서 가장 언니예요."
+  },
+  {
+    "id": "a2olite_q09",
+    "category": "멤버",
+    "text": "에이투오 라이트에서 태국 출신 멤버는?",
+    "options": [
+      "라다",
+      "시리",
+      "메르시",
+      "히메키"
+    ],
+    "answer": "라다",
+    "explanation": "라다는 팀의 유일한 태국 멤버예요."
+  },
+  {
+    "id": "a2olite_q10",
+    "category": "멤버",
+    "text": "에이투오 라이트에서 일본 국적 멤버는?",
+    "options": [
+      "히메키",
+      "아이찡",
+      "보라",
+      "라다"
+    ],
+    "answer": "히메키",
+    "explanation": "히메키는 일본 출신이에요. (오아는 미국·일본 복수국적)"
+  },
+  {
+    "id": "a2olite_q11",
+    "category": "멤버",
+    "text": "에이투오 라이트에서 미국·일본 복수국적인 멤버는?",
+    "options": [
+      "오아",
+      "아윤",
+      "메르시",
+      "영"
+    ],
+    "answer": "오아",
+    "explanation": "오아는 미국과 일본 복수국적을 가지고 있어요."
+  },
+  {
+    "id": "a2olite_q12",
+    "category": "멤버",
+    "text": "데뷔 당시 에이투오 라이트의 한국인 멤버는 몇 명일까요?",
+    "options": [
+      "1명",
+      "2명",
+      "3명",
+      "4명"
+    ],
+    "answer": "3명",
+    "explanation": "영, 보라, 아윤 세 명이 한국 멤버예요."
+  },
+  {
+    "id": "a2olite_q13",
+    "category": "멤버",
+    "text": "다음 중 중국 출신 멤버가 아닌 사람은?",
+    "options": [
+      "시리",
+      "메르시",
+      "아이찡",
+      "보라"
+    ],
+    "answer": "보라",
+    "explanation": "시리·메르시·아이찡이 중국 멤버이고, 보라는 한국 멤버예요."
+  },
+  {
+    "id": "a2olite_q14",
+    "category": "멤버",
+    "text": "아역 모델 시절 사진이 화제가 된 에이투오 라이트의 '비주얼 센터'는?",
+    "options": [
+      "오아",
+      "히메키",
+      "시리",
+      "영"
+    ],
+    "answer": "오아",
+    "explanation": "오아는 비주얼 센터로 불리며 아역 모델 시절 사진이 화제가 됐어요."
+  },
+  {
+    "id": "a2olite_q15",
+    "category": "노래",
+    "text": "A2O가 내세우는 에이투오 라이트의 음악 장르 이름은?",
+    "options": [
+      "잘파 팝(Zalpha Pop)",
+      "하이퍼 팝",
+      "Y2K 팝",
+      "시티 팝"
+    ],
+    "answer": "잘파 팝(Zalpha Pop)",
+    "explanation": "'NEON'은 A2O의 대표 장르인 잘파 팝으로 소개됐어요."
+  },
+  {
+    "id": "a2olite_q16",
+    "category": "노래",
+    "text": "'잘파 팝'의 '잘파'는 어떤 두 세대를 합친 말일까요?",
+    "options": [
+      "Z세대 + 알파세대",
+      "X세대 + 알파세대",
+      "밀레니얼 + Z세대",
+      "베이비붐 + 알파세대"
+    ],
+    "answer": "Z세대 + 알파세대",
+    "explanation": "Z세대와 알파세대를 합쳐 '잘파'라고 불러요."
+  },
+  {
+    "id": "a2olite_q17",
+    "category": "그룹",
+    "text": "에이투오 라이트와 A2O SOUL이 함께하는 세계관의 이름은?",
+    "options": [
+      "ACE (A2O Cosmic Epic)",
+      "광야(KWANGYA)",
+      "SMCU",
+      "ARCADIA"
+    ],
+    "answer": "ACE (A2O Cosmic Epic)",
+    "explanation": "두 그룹은 'A2O Cosmic Epic', 줄여서 ACE라는 세계관을 공유해요. 광야는 SM의 세계관이에요."
+  },
+  {
+    "id": "a2olite_q18",
+    "category": "그룹",
+    "text": "에이투오 라이트 세계관 이야기가 시작되는 행성의 이름은?",
+    "options": [
+      "소울라이트(Soulite)",
+      "엘리시움(Elysium)",
+      "노바(Nova)",
+      "아이리스(Iris)"
+    ],
+    "answer": "소울라이트(Soulite)",
+    "explanation": "세계관은 감정이 사라져 가는 행성 소울라이트에서 시작해요. 데뷔 쇼케이스 이름도 'Welcome to Soulite'였어요."
+  },
+  {
+    "id": "a2olite_q19",
+    "category": "그룹",
+    "text": "그룹 이름 'A2O LITE'에 담긴 뜻으로 알맞은 것은?",
+    "options": [
+      "알파에서 오메가까지 + 빛(light)",
+      "아시아에서 오세아니아까지 + 가벼움",
+      "에이스 투 원 + 빛",
+      "아트 투 원 + 생명(life)"
+    ],
+    "answer": "알파에서 오메가까지 + 빛(light)",
+    "explanation": "A2O는 'alpha to omega', LITE는 빛(light)을 뜻해요."
+  },
+  {
+    "id": "a2olite_q20",
+    "category": "앨범",
+    "text": "데뷔곡 'NEON'은 어떤 형태로 발매됐을까요?",
+    "options": [
+      "디지털 싱글",
+      "정규 앨범",
+      "미니 앨범",
+      "실물 싱글 앨범"
+    ],
+    "answer": "디지털 싱글",
+    "explanation": "'NEON'은 실물 음반 없는 디지털 싱글이라, 음반 점수 0점으로 음악방송 1위를 하기도 했어요."
+  },
+  {
+    "id": "a2olite_q21",
+    "category": "기록",
+    "text": "'NEON'이 발매 후 멜론 TOP100 1위에 오르기까지 걸린 시간은?",
+    "options": [
+      "약 29시간",
+      "약 3일",
+      "약 1주일",
+      "약 한 달"
+    ],
+    "answer": "약 29시간",
+    "explanation": "발매 약 29시간 만에 멜론 TOP100 1위에 올라 신인 그룹 최단 기록을 세웠어요."
+  },
+  {
+    "id": "a2olite_q22",
+    "category": "기록",
+    "text": "에이투오 라이트가 데뷔 후 처음으로 음악방송 1위를 한 프로그램은?",
+    "options": [
+      "더 쇼",
+      "인기가요",
+      "뮤직뱅크",
+      "쇼! 음악중심"
+    ],
+    "answer": "더 쇼",
+    "explanation": "데뷔 7일 만에 SBS Life '더 쇼'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "a2olite_q23",
+    "category": "기록",
+    "text": "'NEON'은 퍼펙트 올킬을 걸그룹 중 두 번째로 빨리 달성했어요. 이보다 더 빨리 달성한 걸그룹은?",
+    "options": [
+      "BLACKPINK",
+      "IVE",
+      "aespa",
+      "ILLIT"
+    ],
+    "answer": "BLACKPINK",
+    "explanation": "가장 빠른 기록은 BLACKPINK의 'WHISTLE'이고, 에이투오 라이트가 그다음이에요."
+  },
+  {
+    "id": "a2olite_q24",
+    "category": "기록",
+    "text": "'NEON'으로 3주 연속 1위를 차지한 지상파 음악방송은?",
+    "options": [
+      "인기가요",
+      "뮤직뱅크",
+      "쇼! 음악중심",
+      "엠카운트다운"
+    ],
+    "answer": "인기가요",
+    "explanation": "SBS '인기가요'에서 3주 연속 1위를 했어요."
+  },
+  {
+    "id": "a2olite_q25",
+    "category": "그룹",
+    "text": "에이투오 라이트와 같은 소속사(A2O엔터테인먼트)의 선배 걸그룹은?",
+    "options": [
+      "A2O MAY",
+      "aespa",
+      "ILLIT",
+      "KISS OF LIFE"
+    ],
+    "answer": "A2O MAY",
+    "explanation": "A2O MAY는 A2O가 먼저 선보인 글로벌 걸그룹이에요."
+  },
+  {
+    "id": "a2olite_q26",
+    "category": "그룹",
+    "text": "에이투오 라이트를 만든 이수만 프로듀서가 예전에 세운 회사는?",
+    "options": [
+      "SM엔터테인먼트",
+      "JYP엔터테인먼트",
+      "YG엔터테인먼트",
+      "하이브"
+    ],
+    "answer": "SM엔터테인먼트",
+    "explanation": "이수만은 SM엔터테인먼트 창업자예요. 그래서 'NEON'이 'SM 감성'이라는 말도 들었어요."
+  },
+  {
+    "id": "a2olite_q27",
+    "category": "멤버",
+    "text": "데뷔 당시 에이투오 라이트 멤버들의 평균 나이는 약 몇 살이었을까요?",
+    "options": [
+      "약 13세",
+      "약 15세",
+      "약 17세",
+      "약 19세"
+    ],
+    "answer": "약 15세",
+    "explanation": "데뷔 당시 평균 나이가 약 15세로, 아주 어린 그룹으로 화제가 됐어요."
+  },
+  {
+    "id": "a2olite_q28",
+    "category": "멤버",
+    "text": "데뷔 당시 에이투오 라이트의 가장 어린 멤버들(2013년생)은 몇 살이었을까요?",
+    "options": [
+      "11세",
+      "12세",
+      "13세",
+      "14세"
+    ],
+    "answer": "13세",
+    "explanation": "아윤, 오아, 아이찡이 2013년생으로 데뷔 당시 13세였어요."
+  },
+  {
+    "id": "a2olite_q29",
+    "category": "그룹",
+    "text": "에이투오 라이트 데뷔와 함께 공개된, 멤버들의 AI 아바타와 대화하는 팬 플랫폼 이름은?",
+    "options": [
+      "블루밍 톡(Blooming Talk)",
+      "버블",
+      "위버스",
+      "프롬"
+    ],
+    "answer": "블루밍 톡(Blooming Talk)",
+    "explanation": "데뷔 쇼케이스에서 AI 팬 소통 플랫폼 '블루밍 톡'을 선보였어요."
+  },
+  {
+    "id": "a2olite_q32",
+    "category": "노래",
+    "text": "에이투오 라이트와 함께 데뷔한 A2O SOUL의 데뷔곡은?",
+    "options": [
+      "Superstar",
+      "NEON",
+      "Love Got Me Ooh",
+      "B.B.B (Bigger Badder Better)"
+    ],
+    "answer": "Superstar",
+    "explanation": "A2O SOUL은 같은 날 싱글 'Superstar'로 데뷔했어요."
+  },
+  {
+    "id": "a2olite_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "NEON",
+      "Superstar",
+      "Love Got Me Ooh",
+      "B.B.B (Bigger Badder Better)"
+    ],
+    "answer": "NEON",
+    "audio": "audio/a2olite_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "a2olite_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "NEON",
+      "Superstar",
+      "Love Got Me Ooh",
+      "B.B.B (Bigger Badder Better)"
+    ],
+    "answer": "NEON",
+    "image": "images/a2olite_mv1.jpg"
+  }
+]

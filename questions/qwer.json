@@ -1,0 +1,435 @@
+[
+  {
+    "id": "qwer_q01",
+    "category": "데뷔",
+    "text": "QWER이 데뷔한 해는?",
+    "options": [
+      "2021년",
+      "2022년",
+      "2023년",
+      "2024년"
+    ],
+    "answer": "2023년",
+    "explanation": "2023년 10월 첫 싱글 'Harmony from Discord'로 데뷔했어요."
+  },
+  {
+    "id": "qwer_q02",
+    "category": "데뷔",
+    "text": "QWER의 데뷔곡은?",
+    "options": [
+      "Discord",
+      "고민중독",
+      "내 이름 맑음",
+      "눈물참기"
+    ],
+    "answer": "Discord",
+    "explanation": "데뷔 싱글 'Harmony from Discord'의 타이틀곡은 'Discord'예요."
+  },
+  {
+    "id": "qwer_q03",
+    "category": "데뷔",
+    "text": "QWER의 데뷔 싱글 앨범 이름은?",
+    "options": [
+      "Harmony from Discord",
+      "MANITO",
+      "Algorithm's Blossom",
+      "CEREMONY"
+    ],
+    "answer": "Harmony from Discord",
+    "explanation": "2023년 첫 싱글 앨범 'Harmony from Discord'로 데뷔했어요."
+  },
+  {
+    "id": "qwer_q04",
+    "category": "그룹",
+    "text": "QWER의 멤버 수는? (데뷔 당시)",
+    "options": [
+      "3명",
+      "4명",
+      "5명",
+      "6명"
+    ],
+    "answer": "4명",
+    "explanation": "쵸단·마젠타·히나·시연 4명으로 데뷔했어요."
+  },
+  {
+    "id": "qwer_q05",
+    "category": "그룹",
+    "text": "QWER의 리더는?",
+    "options": [
+      "쵸단",
+      "마젠타",
+      "히나",
+      "시연"
+    ],
+    "answer": "쵸단",
+    "explanation": "드럼을 맡은 쵸단이 리더예요."
+  },
+  {
+    "id": "qwer_q06",
+    "category": "그룹",
+    "text": "QWER의 막내는?",
+    "options": [
+      "쵸단",
+      "마젠타",
+      "히나",
+      "시연"
+    ],
+    "answer": "히나",
+    "explanation": "2001년생 히나가 막내예요."
+  },
+  {
+    "id": "qwer_q07",
+    "category": "그룹",
+    "text": "QWER의 공식 팬덤명은?",
+    "options": [
+      "바위게",
+      "바론",
+      "미니언",
+      "포로"
+    ],
+    "answer": "바위게",
+    "explanation": "팬덤명 '바위게'는 리그 오브 레전드의 몬스터(Rift Scuttler)에서 따왔어요."
+  },
+  {
+    "id": "qwer_q08",
+    "category": "그룹",
+    "text": "QWER을 만든 소속사(제작사)는?",
+    "options": [
+      "타마고 프로덕션",
+      "하이브",
+      "카카오엔터테인먼트",
+      "안테나"
+    ],
+    "answer": "타마고 프로덕션",
+    "explanation": "크리에이터 김계란이 이끄는 타마고 프로덕션이 기획·제작했어요."
+  },
+  {
+    "id": "qwer_q09",
+    "category": "그룹",
+    "text": "QWER을 기획한 유명 크리에이터는?",
+    "options": [
+      "김계란",
+      "침착맨",
+      "곽튜브",
+      "빠니보틀"
+    ],
+    "answer": "김계란",
+    "explanation": "유튜버 김계란이 제작자로 나선 걸밴드예요."
+  },
+  {
+    "id": "qwer_q10",
+    "category": "그룹",
+    "text": "QWER을 만든 유튜브 프로젝트 이름은?",
+    "options": [
+      "최애의 아이들",
+      "걸스플래닛",
+      "아이돌 학교",
+      "방과후 설렘"
+    ],
+    "answer": "최애의 아이들",
+    "explanation": "타마고 프로덕션의 '최애의 아이들' 프로젝트로 결성됐어요."
+  },
+  {
+    "id": "qwer_q11",
+    "category": "그룹",
+    "text": "QWER이라는 그룹 이름은 어디에서 왔을까요?",
+    "options": [
+      "키보드 맨 윗줄 첫 네 글자",
+      "멤버 이름 첫 글자",
+      "데뷔 날짜",
+      "소속사 이름"
+    ],
+    "answer": "키보드 맨 윗줄 첫 네 글자",
+    "explanation": "QWERTY 키보드 맨 윗줄 첫 네 글자에서 따왔고, 리그 오브 레전드의 스킬 키이기도 해요."
+  },
+  {
+    "id": "qwer_q12",
+    "category": "그룹",
+    "text": "QWER은 어떤 형태의 그룹일까요?",
+    "options": [
+      "직접 악기를 연주하는 걸밴드",
+      "힙합 크루",
+      "보컬 듀오",
+      "댄스 그룹"
+    ],
+    "answer": "직접 악기를 연주하는 걸밴드",
+    "explanation": "멤버들이 드럼·베이스·기타를 연주하는 4인조 걸밴드예요."
+  },
+  {
+    "id": "qwer_q13",
+    "category": "그룹",
+    "text": "QWER 결성 프로젝트가 영감을 받은 일본 애니메이션은?",
+    "options": [
+      "최애의 아이",
+      "나루토",
+      "원피스",
+      "귀멸의 칼날"
+    ],
+    "answer": "최애의 아이",
+    "explanation": "김계란은 '최애의 아이'에서 영감을 받았다고 밝혔어요."
+  },
+  {
+    "id": "qwer_q14",
+    "category": "멤버",
+    "text": "QWER에서 드럼을 맡은 멤버는?",
+    "options": [
+      "쵸단",
+      "마젠타",
+      "히나",
+      "시연"
+    ],
+    "answer": "쵸단",
+    "explanation": "리더 쵸단이 드럼을 쳐요."
+  },
+  {
+    "id": "qwer_q15",
+    "category": "멤버",
+    "text": "QWER에서 베이스를 맡은 멤버는?",
+    "options": [
+      "쵸단",
+      "마젠타",
+      "히나",
+      "시연"
+    ],
+    "answer": "마젠타",
+    "explanation": "마젠타가 베이스를 맡고 있어요."
+  },
+  {
+    "id": "qwer_q16",
+    "category": "멤버",
+    "text": "QWER의 메인보컬은?",
+    "options": [
+      "쵸단",
+      "마젠타",
+      "히나",
+      "시연"
+    ],
+    "answer": "시연",
+    "explanation": "시연이 메인보컬이자 기타를 맡고 있어요."
+  },
+  {
+    "id": "qwer_q17",
+    "category": "멤버",
+    "text": "QWER에서 기타와 키보드를 맡은 막내 멤버는?",
+    "options": [
+      "쵸단",
+      "마젠타",
+      "히나",
+      "시연"
+    ],
+    "answer": "히나",
+    "explanation": "막내 히나가 기타와 키보드를 맡아요."
+  },
+  {
+    "id": "qwer_q20",
+    "category": "멤버",
+    "text": "시연이 QWER 이전에 활동했던 일본 아이돌 그룹은?",
+    "options": [
+      "NMB48",
+      "AKB48",
+      "노기자카46",
+      "모닝구무스메"
+    ],
+    "answer": "NMB48",
+    "explanation": "시연은 NMB48 팀M에서 활동한 뒤 졸업하고 QWER에 합류했어요."
+  },
+  {
+    "id": "qwer_q22",
+    "category": "멤버",
+    "text": "QWER 데뷔 전 틱톡 크리에이터로 유명했던 멤버는?",
+    "options": [
+      "쵸단",
+      "마젠타",
+      "히나",
+      "시연"
+    ],
+    "answer": "히나",
+    "explanation": "히나는 팔로워 수백만 명의 틱톡 크리에이터였어요."
+  },
+  {
+    "id": "qwer_q23",
+    "category": "노래",
+    "text": "미니 1집 'MANITO'의 타이틀곡은?",
+    "options": [
+      "고민중독",
+      "Discord",
+      "내 이름 맑음",
+      "눈물참기"
+    ],
+    "answer": "고민중독",
+    "explanation": "2024년 'MANITO'의 타이틀곡 '고민중독'(T.B.H)으로 크게 사랑받았어요."
+  },
+  {
+    "id": "qwer_q24",
+    "category": "노래",
+    "text": "미니 2집 'Algorithm's Blossom'의 타이틀곡은?",
+    "options": [
+      "내 이름 맑음",
+      "고민중독",
+      "CEREMONY",
+      "Discord"
+    ],
+    "answer": "내 이름 맑음",
+    "explanation": "2024년 9월 미니 2집 타이틀곡은 '내 이름 맑음'이에요."
+  },
+  {
+    "id": "qwer_q25",
+    "category": "노래",
+    "text": "2025년 미니 3집 '난 네 편이야, 온 세상이 불협일지라도'의 타이틀곡은?",
+    "options": [
+      "눈물참기",
+      "고민중독",
+      "내 이름 맑음",
+      "흰수염고래"
+    ],
+    "answer": "눈물참기",
+    "explanation": "2025년 6월 미니 3집 타이틀곡은 '눈물참기'(Dear)예요."
+  },
+  {
+    "id": "qwer_q26",
+    "category": "노래",
+    "text": "2026년 미니 4집 'CEREMONY'의 타이틀곡은?",
+    "options": [
+      "CEREMONY",
+      "눈물참기",
+      "고민중독",
+      "Discord"
+    ],
+    "answer": "CEREMONY",
+    "explanation": "앨범과 같은 이름의 'CEREMONY'가 타이틀곡이에요."
+  },
+  {
+    "id": "qwer_q27",
+    "category": "노래",
+    "text": "QWER이 2025년 리메이크한 '흰수염고래'의 원곡 가수는?",
+    "options": [
+      "YB(윤도현 밴드)",
+      "부활",
+      "넬",
+      "자우림"
+    ],
+    "answer": "YB(윤도현 밴드)",
+    "explanation": "YB의 '흰수염고래'를 재해석한 스페셜 싱글이에요."
+  },
+  {
+    "id": "qwer_q28",
+    "category": "노래",
+    "text": "'고민중독'의 영어 제목은?",
+    "options": [
+      "T.B.H",
+      "Discord",
+      "Dear",
+      "Fake Idol"
+    ],
+    "answer": "T.B.H",
+    "explanation": "'고민중독'의 영문 제목은 'T.B.H'예요."
+  },
+  {
+    "id": "qwer_q30",
+    "category": "앨범",
+    "text": "'고민중독'이 실린 앨범은?",
+    "options": [
+      "MANITO",
+      "Harmony from Discord",
+      "Algorithm's Blossom",
+      "CEREMONY"
+    ],
+    "answer": "MANITO",
+    "explanation": "2024년 4월 미니 1집 'MANITO'의 타이틀곡이에요."
+  },
+  {
+    "id": "qwer_q31",
+    "category": "기록",
+    "text": "QWER이 음악방송 첫 1위를 차지한 곡은?",
+    "options": [
+      "내 이름 맑음",
+      "고민중독",
+      "Discord",
+      "눈물참기"
+    ],
+    "answer": "내 이름 맑음",
+    "explanation": "2024년 10월 '쇼챔피언'에서 '내 이름 맑음'으로 첫 1위를 했어요."
+  },
+  {
+    "id": "qwer_q32",
+    "category": "기록",
+    "text": "QWER이 음악방송 첫 1위를 차지한 해는?",
+    "options": [
+      "2023년",
+      "2024년",
+      "2025년",
+      "2026년"
+    ],
+    "answer": "2024년",
+    "explanation": "데뷔 1주년을 앞둔 2024년 10월 '쇼챔피언'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "qwer_q33",
+    "category": "기록",
+    "text": "QWER이 첫 음악방송 1위를 차지한 프로그램은?",
+    "options": [
+      "쇼챔피언",
+      "인기가요",
+      "뮤직뱅크",
+      "쇼! 음악중심"
+    ],
+    "answer": "쇼챔피언",
+    "explanation": "2024년 10월 '쇼챔피언'에서 첫 트로피를 받았어요."
+  },
+  {
+    "id": "qwer_q34",
+    "category": "기록",
+    "text": "QWER의 첫 월드투어 이름은?",
+    "options": [
+      "ROCKATION",
+      "Born Pink",
+      "Ready to Be",
+      "Be There For Me"
+    ],
+    "answer": "ROCKATION",
+    "explanation": "2025년 서울을 시작으로 'ROCKATION' 월드투어를 열었어요."
+  },
+  {
+    "id": "qwer_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "고민중독",
+      "내 이름 맑음",
+      "Discord",
+      "눈물참기"
+    ],
+    "answer": "고민중독",
+    "audio": "audio/qwer_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "qwer_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "내 이름 맑음",
+      "고민중독",
+      "CEREMONY",
+      "Discord"
+    ],
+    "answer": "내 이름 맑음",
+    "audio": "audio/qwer_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "qwer_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Discord",
+      "고민중독",
+      "내 이름 맑음",
+      "눈물참기"
+    ],
+    "answer": "Discord",
+    "image": "images/qwer_mv1.jpg"
+  }
+]

@@ -1,0 +1,435 @@
+[
+  {
+    "id": "nctwish_q01",
+    "category": "데뷔",
+    "text": "NCT WISH가 데뷔한 해는?",
+    "options": [
+      "2022년",
+      "2023년",
+      "2024년",
+      "2025년"
+    ],
+    "answer": "2024년",
+    "explanation": "NCT WISH는 2024년 2월 도쿄에서 열린 SMTOWN LIVE 무대로 데뷔했어요."
+  },
+  {
+    "id": "nctwish_q02",
+    "category": "데뷔",
+    "text": "NCT WISH의 데뷔곡은?",
+    "options": [
+      "WISH",
+      "Songbird",
+      "Steady",
+      "poppop"
+    ],
+    "answer": "WISH",
+    "explanation": "데뷔 싱글 'WISH'를 일본어와 한국어 버전으로 함께 냈어요."
+  },
+  {
+    "id": "nctwish_q03",
+    "category": "그룹",
+    "text": "NCT WISH의 소속사는?",
+    "options": [
+      "SM엔터테인먼트",
+      "YG엔터테인먼트",
+      "JYP엔터테인먼트",
+      "HYBE"
+    ],
+    "answer": "SM엔터테인먼트",
+    "explanation": "NCT WISH는 SM엔터테인먼트의 NCT 유닛이에요."
+  },
+  {
+    "id": "nctwish_q04",
+    "category": "그룹",
+    "text": "NCT WISH 데뷔 당시 멤버 수는?",
+    "options": [
+      "5명",
+      "6명",
+      "7명",
+      "8명"
+    ],
+    "answer": "6명",
+    "explanation": "시온, 리쿠, 유우시, 재희, 료, 사쿠야 6명으로 데뷔했어요."
+  },
+  {
+    "id": "nctwish_q05",
+    "category": "멤버",
+    "text": "NCT WISH의 리더는?",
+    "options": [
+      "시온",
+      "리쿠",
+      "재희",
+      "유우시"
+    ],
+    "answer": "시온",
+    "explanation": "맏형 시온이 NCT WISH의 리더예요."
+  },
+  {
+    "id": "nctwish_q06",
+    "category": "멤버",
+    "text": "NCT WISH의 막내는?",
+    "options": [
+      "사쿠야",
+      "료",
+      "재희",
+      "리쿠"
+    ],
+    "answer": "사쿠야",
+    "explanation": "같은 해에 태어난 료보다 생일이 늦은 사쿠야가 막내예요."
+  },
+  {
+    "id": "nctwish_q07",
+    "category": "그룹",
+    "text": "NCT WISH 팬덤(NCT 전체 팬덤)의 이름은?",
+    "options": [
+      "NCTzen",
+      "CARAT",
+      "MOA",
+      "ENGENE"
+    ],
+    "answer": "NCTzen",
+    "explanation": "NCT 모든 유닛이 함께 쓰는 팬덤 이름은 엔시티즌(NCTzen), 애칭은 시즈니예요."
+  },
+  {
+    "id": "nctwish_q08",
+    "category": "데뷔",
+    "text": "NCT WISH 멤버들을 뽑은 서바이벌 프로그램은?",
+    "options": [
+      "NCT Universe : LASTART",
+      "LOUD",
+      "BOYS PLANET",
+      "R U Next?"
+    ],
+    "answer": "NCT Universe : LASTART",
+    "explanation": "2023년 'NCT Universe : LASTART'로 시온·유우시와 함께할 멤버를 뽑았어요."
+  },
+  {
+    "id": "nctwish_q09",
+    "category": "데뷔",
+    "text": "'NCT Universe : LASTART' 이전부터 SM루키즈였던 두 멤버는?",
+    "options": [
+      "시온·유우시",
+      "리쿠·료",
+      "재희·사쿠야",
+      "료·사쿠야"
+    ],
+    "answer": "시온·유우시",
+    "explanation": "LASTART는 SM루키즈 시온, 유우시와 함께할 멤버를 뽑는 프로그램이었어요."
+  },
+  {
+    "id": "nctwish_q10",
+    "category": "데뷔",
+    "text": "데뷔 전 NCT WISH가 쓰던 임시 팀 이름은?",
+    "options": [
+      "NCT NEW TEAM",
+      "NCT U",
+      "NCT NEXT",
+      "NCT JAPAN"
+    ],
+    "answer": "NCT NEW TEAM",
+    "explanation": "정식 이름이 정해지기 전에는 'NCT NEW TEAM'으로 활동했어요."
+  },
+  {
+    "id": "nctwish_q11",
+    "category": "노래",
+    "text": "NCT NEW TEAM 시절 발표한 프리 데뷔곡은?",
+    "options": [
+      "Hands Up",
+      "Dunk Shot",
+      "Surf",
+      "Miracle"
+    ],
+    "answer": "Hands Up",
+    "explanation": "2023년 10월 NCT NEW TEAM이라는 이름으로 'Hands Up'을 냈어요."
+  },
+  {
+    "id": "nctwish_q12",
+    "category": "데뷔",
+    "text": "NCT WISH가 데뷔 무대를 가진 도시는?",
+    "options": [
+      "도쿄",
+      "서울",
+      "오사카",
+      "방콕"
+    ],
+    "answer": "도쿄",
+    "explanation": "2024년 2월 도쿄 SMTOWN LIVE 2024 무대에서 'WISH'를 부르며 데뷔했어요."
+  },
+  {
+    "id": "nctwish_q13",
+    "category": "멤버",
+    "text": "다음 중 한국인 멤버는?",
+    "options": [
+      "재희",
+      "리쿠",
+      "료",
+      "사쿠야"
+    ],
+    "answer": "재희",
+    "explanation": "시온과 재희가 한국인 멤버이고, 리쿠·유우시·료·사쿠야는 일본인 멤버예요."
+  },
+  {
+    "id": "nctwish_q14",
+    "category": "멤버",
+    "text": "NCT WISH의 일본인 멤버는 몇 명일까요?",
+    "options": [
+      "2명",
+      "3명",
+      "4명",
+      "5명"
+    ],
+    "answer": "4명",
+    "explanation": "리쿠, 유우시, 료, 사쿠야 4명이 일본인 멤버예요."
+  },
+  {
+    "id": "nctwish_q15",
+    "category": "그룹",
+    "text": "NCT WISH는 NCT의 몇 번째 유닛으로 소개될까요?",
+    "options": [
+      "마지막 유닛",
+      "첫 번째 유닛",
+      "두 번째 유닛",
+      "세 번째 유닛"
+    ],
+    "answer": "마지막 유닛",
+    "explanation": "NCT WISH는 NCT의 마지막 고정 유닛으로 소개돼요."
+  },
+  {
+    "id": "nctwish_q16",
+    "category": "그룹",
+    "text": "NCT WISH 데뷔 당시 아티스트 디렉터(프로듀서)를 맡은 SM 선배 가수는?",
+    "options": [
+      "보아",
+      "태연",
+      "강타",
+      "규현"
+    ],
+    "answer": "보아",
+    "explanation": "보아가 NCT WISH의 프로듀서로 참여했어요 (2025년 SM을 떠날 때까지)."
+  },
+  {
+    "id": "nctwish_q17",
+    "category": "앨범",
+    "text": "NCT WISH가 'WISH' 다음으로 낸 싱글의 타이틀곡은?",
+    "options": [
+      "Songbird",
+      "Steady",
+      "COLOR",
+      "Hands Up"
+    ],
+    "answer": "Songbird",
+    "explanation": "2024년 여름 일본 싱글과 한국 싱글 앨범 'Songbird'를 냈어요."
+  },
+  {
+    "id": "nctwish_q18",
+    "category": "앨범",
+    "text": "NCT WISH 첫 번째 미니앨범의 타이틀곡은?",
+    "options": [
+      "Steady",
+      "poppop",
+      "COLOR",
+      "Songbird"
+    ],
+    "answer": "Steady",
+    "explanation": "2024년 9월 첫 미니앨범 'Steady'를 같은 이름의 타이틀곡으로 냈어요."
+  },
+  {
+    "id": "nctwish_q19",
+    "category": "앨범",
+    "text": "2025년 봄에 나온 NCT WISH 두 번째 미니앨범의 이름은?",
+    "options": [
+      "poppop",
+      "Steady",
+      "COLOR",
+      "WISHFUL"
+    ],
+    "answer": "poppop",
+    "explanation": "2025년 4월 두 번째 미니앨범 'poppop'을 냈어요."
+  },
+  {
+    "id": "nctwish_q20",
+    "category": "앨범",
+    "text": "NCT WISH 세 번째 미니앨범 'COLOR'의 타이틀곡은?",
+    "options": [
+      "COLOR",
+      "Surf",
+      "Baby Blue",
+      "poppop"
+    ],
+    "answer": "COLOR",
+    "explanation": "2025년 9월 미니 3집 'COLOR'를 같은 이름의 타이틀곡으로 냈어요."
+  },
+  {
+    "id": "nctwish_q22",
+    "category": "앨범",
+    "text": "NCT WISH 첫 정규앨범의 이름은?",
+    "options": [
+      "Ode to Love",
+      "WISHFUL",
+      "WISHLIST",
+      "I SPY"
+    ],
+    "answer": "Ode to Love",
+    "explanation": "2026년 4월 첫 정규앨범 'Ode to Love'를 냈어요."
+  },
+  {
+    "id": "nctwish_q23",
+    "category": "노래",
+    "text": "'Ode to Love'가 샘플링한 크랜베리스(The Cranberries)의 노래는?",
+    "options": [
+      "Ode to My Family",
+      "Zombie",
+      "Linger",
+      "Dreams"
+    ],
+    "answer": "Ode to My Family",
+    "explanation": "타이틀곡 'Ode to Love'는 크랜베리스의 'Ode to My Family'를 샘플링했어요."
+  },
+  {
+    "id": "nctwish_q24",
+    "category": "노래",
+    "text": "NCT WISH가 2025년 1월 리메이크해 낸 'Miracle'의 원곡 가수는?",
+    "options": [
+      "슈퍼주니어",
+      "동방신기",
+      "샤이니",
+      "H.O.T."
+    ],
+    "answer": "슈퍼주니어",
+    "explanation": "SM 30주년 프로젝트로 슈퍼주니어의 'Miracle'을 리메이크했어요."
+  },
+  {
+    "id": "nctwish_q25",
+    "category": "앨범",
+    "text": "NCT WISH의 첫 일본 정규앨범 이름은?",
+    "options": [
+      "WISHFUL",
+      "WISHLIST",
+      "Steady",
+      "Ode to Love"
+    ],
+    "answer": "WISHFUL",
+    "explanation": "2024년 11월 첫 일본어 앨범 'WISHFUL'을 냈어요."
+  },
+  {
+    "id": "nctwish_q26",
+    "category": "앨범",
+    "text": "2026년 1월에 나온 NCT WISH의 일본 미니앨범 이름은?",
+    "options": [
+      "WISHLIST",
+      "WISHFUL",
+      "COLOR",
+      "poppop"
+    ],
+    "answer": "WISHLIST",
+    "explanation": "2026년 1월 일본 미니앨범 'WISHLIST'를 냈어요."
+  },
+  {
+    "id": "nctwish_q27",
+    "category": "기록",
+    "text": "NCT WISH가 처음 음악방송 1위를 한 곡은?",
+    "options": [
+      "WISH",
+      "Songbird",
+      "Steady",
+      "Hands Up"
+    ],
+    "answer": "WISH",
+    "explanation": "데뷔곡 'WISH'로 데뷔 21일 만에 SBS M '더쇼'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "nctwish_q28",
+    "category": "기록",
+    "text": "NCT WISH가 첫 음악방송 1위를 차지한 프로그램은?",
+    "options": [
+      "더쇼",
+      "인기가요",
+      "뮤직뱅크",
+      "엠카운트다운"
+    ],
+    "answer": "더쇼",
+    "explanation": "데뷔 21일 만에 SBS M '더쇼'에서 첫 1위를 했어요."
+  },
+  {
+    "id": "nctwish_q29",
+    "category": "기록",
+    "text": "NCT WISH가 2025년 골든디스크 어워즈에서 받은 상은?",
+    "options": [
+      "신인상",
+      "대상",
+      "베스트 그룹상",
+      "올해의 앨범상"
+    ],
+    "answer": "신인상",
+    "explanation": "2025년 1월 골든디스크 어워즈에서 신인상을 받았어요."
+  },
+  {
+    "id": "nctwish_q30",
+    "category": "그룹",
+    "text": "NCT WISH의 일본 활동을 함께하는 레이블은?",
+    "options": [
+      "에이벡스",
+      "소니뮤직",
+      "유니버설뮤직",
+      "워너뮤직"
+    ],
+    "answer": "에이벡스",
+    "explanation": "일본 활동은 에이벡스(avex)와 함께해요."
+  },
+  {
+    "id": "nctwish_q34",
+    "category": "그룹",
+    "text": "NCT WISH 팀 이름의 바탕이 된 캐치프레이즈는?",
+    "options": [
+      "WISH for Our WISH",
+      "Make a Wish",
+      "Dream Come True",
+      "Wish You Were Here"
+    ],
+    "answer": "WISH for Our WISH",
+    "explanation": "NCT에 'WISH for Our WISH'의 WISH를 더해 NCT WISH가 되었어요."
+  },
+  {
+    "id": "nctwish_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "WISH",
+      "Songbird",
+      "Steady",
+      "poppop"
+    ],
+    "answer": "WISH",
+    "audio": "audio/nctwish_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "nctwish_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "poppop",
+      "COLOR",
+      "Ode to Love",
+      "Steady"
+    ],
+    "answer": "poppop",
+    "audio": "audio/nctwish_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "nctwish_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "WISH",
+      "Songbird",
+      "Steady",
+      "COLOR"
+    ],
+    "answer": "WISH",
+    "image": "images/nctwish_mv1.jpg"
+  }
+]
