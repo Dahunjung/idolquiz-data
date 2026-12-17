@@ -140,19 +140,6 @@
     "image": "images/zb1_mv1.jpg"
   },
   {
-    "id": "zb1_n01",
-    "category": "데뷔",
-    "text": "제로베이스원의 정식 데뷔 날짜는?",
-    "options": [
-      "2023년 7월 10일",
-      "2023년 4월 20일",
-      "2023년 8월 15일",
-      "2023년 6월 22일"
-    ],
-    "answer": "2023년 7월 10일",
-    "explanation": "제로베이스원은 2023년 7월 10일 첫 미니앨범으로 데뷔했어요."
-  },
-  {
     "id": "zb1_n02",
     "category": "앨범",
     "text": "제로베이스원의 데뷔곡 'In Bloom'이 실린 데뷔 앨범은?",
@@ -244,32 +231,6 @@
     "explanation": "김지웅은 1998년 12월 14일생으로 멤버 중 가장 나이가 많아요."
   },
   {
-    "id": "zb1_n09",
-    "category": "멤버",
-    "text": "제로베이스원 박건욱이 태어난 해는?",
-    "options": [
-      "2005년",
-      "2003년",
-      "2004년",
-      "2007년"
-    ],
-    "answer": "2005년",
-    "explanation": "박건욱은 2005년 1월 10일생이에요."
-  },
-  {
-    "id": "zb1_n10",
-    "category": "멤버",
-    "text": "성한빈과 김태래가 공통으로 태어난 도시는?",
-    "options": [
-      "천안",
-      "원주",
-      "오산",
-      "대전"
-    ],
-    "answer": "천안",
-    "explanation": "성한빈과 김태래는 모두 충청남도 천안 출생이에요."
-  },
-  {
     "id": "zb1_n11",
     "category": "기록",
     "text": "제로베이스원이 데뷔 후 처음으로 음악방송 1위를 한 프로그램은?",
@@ -307,32 +268,6 @@
     ],
     "answer": "올해의 신인상",
     "explanation": "제로베이스원은 2023 멜론뮤직어워드에서 올해의 신인상을 받았어요."
-  },
-  {
-    "id": "zb1_n14",
-    "category": "활동",
-    "text": "제로베이스원의 일본 데뷔 싱글 제목은?",
-    "options": [
-      "ゆらゆら -運命の花-",
-      "PREZENT",
-      "ICONIK",
-      "Only One Story"
-    ],
-    "answer": "ゆらゆら -運命の花-",
-    "explanation": "2024년 3월 일본 첫 싱글 'ゆらゆら -運命の花-'로 일본에 데뷔했어요."
-  },
-  {
-    "id": "zb1_n15",
-    "category": "기록",
-    "text": "제로베이스원의 일본 데뷔 싱글은 오리콘 주간 싱글 랭킹에서 몇 위로 첫 등장했을까요?",
-    "options": [
-      "1위",
-      "2위",
-      "3위",
-      "5위"
-    ],
-    "answer": "1위",
-    "explanation": "'ゆらゆら -運命の花-'는 첫 주 약 30만 장으로 오리콘 주간 싱글 1위에 올랐어요."
   },
   {
     "id": "zb1_n16",
@@ -413,19 +348,6 @@
     "explanation": "'Only One Story'는 2024년 애니메이션 포켓몬스터 오프닝 주제가로 쓰였어요."
   },
   {
-    "id": "zb1_n22",
-    "category": "활동",
-    "text": "제로베이스원이 2023년 8월 데뷔 팬콘서트를 연 장소는?",
-    "options": [
-      "고척스카이돔",
-      "KSPO DOME",
-      "잠실실내체육관",
-      "인스파이어 아레나"
-    ],
-    "answer": "고척스카이돔",
-    "explanation": "데뷔 직후인 2023년 8월 15일 고척스카이돔에서 팬콘서트를 열었어요."
-  },
-  {
     "id": "zb1_n23",
     "category": "활동",
     "text": "2023년 9월부터 Mnet '엠카운트다운' MC를 맡은 제로베이스원 멤버는?",
@@ -437,32 +359,6 @@
     ],
     "answer": "성한빈",
     "explanation": "성한빈은 2023년 9월부터 2025년 9월까지 엠카운트다운 MC로 활동했어요."
-  },
-  {
-    "id": "zb1_n24",
-    "category": "그룹",
-    "text": "2026년 2월 웨이크원이 발표한 제로베이스원 5인 체제에 포함되지 않은 멤버는?",
-    "options": [
-      "장하오",
-      "성한빈",
-      "석매튜",
-      "김태래"
-    ],
-    "answer": "장하오",
-    "explanation": "2026년 2월 장하오·리키·김규빈·한유진이 계약을 마치고 성한빈·김지웅·석매튜·김태래·박건욱 5인 체제가 됐어요."
-  },
-  {
-    "id": "zb1_n25",
-    "category": "그룹",
-    "text": "제로베이스원 활동을 마친 장하오·리키·김규빈·한유진이 2026년 재데뷔한 그룹 이름은?",
-    "options": [
-      "앤더블",
-      "알파드라이브원",
-      "클로즈 유어 아이즈",
-      "킥플립"
-    ],
-    "answer": "앤더블",
-    "explanation": "네 멤버는 원 소속사로 돌아가 2026년 5월 앤더블(AND2BLE)로 재데뷔했어요."
   },
   {
     "id": "zb1_m01",
@@ -491,84 +387,6 @@
     "explanation": "'캠프 제로베이스원'은 2023년 6월 22일 Mnet에서 첫 방송된 3부작 데뷔 전 리얼리티예요."
   },
   {
-    "id": "zb1_m03",
-    "category": "노래",
-    "text": "제로베이스원이 미니앨범 《CINEMA PARADISE》에 리메이크해 실은 '바다'의 원곡 가수는?",
-    "options": [
-      "유피(UP)",
-      "쿨",
-      "듀스",
-      "젝스키스"
-    ],
-    "answer": "유피(UP)",
-    "explanation": "'바다'는 1997년 발표된 유피(UP)의 곡으로, 제로베이스원이 《CINEMA PARADISE》에서 리메이크했어요."
-  },
-  {
-    "id": "zb1_m04",
-    "category": "노래",
-    "text": "제로베이스원이 미니앨범 《You had me at HELLO》 발매 전인 2024년 4월에 먼저 공개한 곡은?",
-    "options": [
-      "SWEAT",
-      "Kill The ROMEO",
-      "Solar Power",
-      "Sunday Ride"
-    ],
-    "answer": "SWEAT",
-    "explanation": "'SWEAT'는 2024년 4월 24일 《You had me at HELLO》의 선공개 곡으로 나왔어요."
-  },
-  {
-    "id": "zb1_m05",
-    "category": "노래",
-    "text": "제로베이스원이 미니앨범 《BLUE PARADISE》 발매 전인 2025년 1월에 먼저 공개한 곡은?",
-    "options": [
-      "Doctor! Doctor!",
-      "Devil Game",
-      "Out of Love",
-      "Step Back"
-    ],
-    "answer": "Doctor! Doctor!",
-    "explanation": "'Doctor! Doctor!'는 2025년 1월 20일 《BLUE PARADISE》 수록곡으로 먼저 공개됐어요."
-  },
-  {
-    "id": "zb1_m06",
-    "category": "활동",
-    "text": "제로베이스원이 'Doctor! Doctor!' 스트리밍 챌린지 목표를 달성한 뒤 팬덤 이름으로 1억 원을 기부한 곳은?",
-    "options": [
-      "서울대학교 어린이병원후원회",
-      "세브란스 어린이병원",
-      "유니세프 한국위원회",
-      "굿네이버스"
-    ],
-    "answer": "서울대학교 어린이병원후원회",
-    "explanation": "2025년 3월 제로즈의 이름으로 서울대학교 어린이병원후원회에 1억 원을 기부했어요."
-  },
-  {
-    "id": "zb1_m07",
-    "category": "노래",
-    "text": "제로베이스원이 부른 tvN 드라마 '엄마친구아들' OST는?",
-    "options": [
-      "내일의 너에게 닿기를",
-      "D-DAY",
-      "우주먼지",
-      "Always"
-    ],
-    "answer": "내일의 너에게 닿기를",
-    "explanation": "'내일의 너에게 닿기를'은 2024년 9월 공개된 '엄마친구아들' OST Part.3예요."
-  },
-  {
-    "id": "zb1_m08",
-    "category": "노래",
-    "text": "제로베이스원이 부른 tvN 드라마 '견우와 선녀' OST는?",
-    "options": [
-      "D-DAY",
-      "내일의 너에게 닿기를",
-      "Checkmate",
-      "Good Night"
-    ],
-    "answer": "D-DAY",
-    "explanation": "'D-DAY'는 2025년 6월 공개된 '견우와 선녀' OST Part.1이에요."
-  },
-  {
     "id": "zb1_m09",
     "category": "활동",
     "text": "제로베이스원의 첫 투어(2024년) 이름은?",
@@ -580,58 +398,6 @@
     ],
     "answer": "TIMELESS WORLD",
     "explanation": "첫 투어 'TIMELESS WORLD'는 2024년 9월 서울에서 시작해 12월 일본에서 마무리됐어요."
-  },
-  {
-    "id": "zb1_m10",
-    "category": "활동",
-    "text": "제로베이스원 첫 투어 'TIMELESS WORLD' 서울 공연(2024년 9월)이 열린 곳은?",
-    "options": [
-      "KSPO DOME",
-      "고척스카이돔",
-      "잠실실내체육관",
-      "인스파이어 아레나"
-    ],
-    "answer": "KSPO DOME",
-    "explanation": "'TIMELESS WORLD' 서울 공연은 2024년 9월 20~22일 올림픽공원 KSPO DOME에서 열렸어요."
-  },
-  {
-    "id": "zb1_m11",
-    "category": "활동",
-    "text": "제로베이스원이 2025년 4월 KSPO DOME에서 연 두 번째 팬콘서트의 이름은?",
-    "options": [
-      "BLUE MANSION",
-      "BLUE PARADISE",
-      "TIMELESS WORLD",
-      "ZEROSE PARK"
-    ],
-    "answer": "BLUE MANSION",
-    "explanation": "'2025 제로베이스원 팬콘 [BLUE MANSION]'은 2025년 4월 18~20일 KSPO DOME에서 열렸어요."
-  },
-  {
-    "id": "zb1_m12",
-    "category": "활동",
-    "text": "제로베이스원이 2024년 3월 KBS '불후의 명곡'에서 최종 우승한 회차는 어느 가수 편이었을까요?",
-    "options": [
-      "동방신기",
-      "신화",
-      "빅뱅",
-      "god"
-    ],
-    "answer": "동방신기",
-    "explanation": "2024년 3월 2일 방송된 '불후의 명곡' 동방신기 편에서 최종 우승했어요."
-  },
-  {
-    "id": "zb1_m13",
-    "category": "앨범",
-    "text": "제로베이스원의 일본 첫 EP 《PREZENT》(2025년 1월)의 타이틀곡은?",
-    "options": [
-      "NOW OR NEVER",
-      "Firework",
-      "HANA",
-      "ゆらゆら -運命の花-"
-    ],
-    "answer": "NOW OR NEVER",
-    "explanation": "《PREZENT》의 타이틀곡은 일본 오리지널 곡 'NOW OR NEVER'예요."
   },
   {
     "id": "zb1_m14",
@@ -658,70 +424,5 @@
     ],
     "answer": "박건욱",
     "explanation": "박건욱은 보이즈 플래닛 최종 5위로 데뷔했어요."
-  },
-  {
-    "id": "zb1_m16",
-    "category": "멤버",
-    "text": "제로베이스원 장하오가 2023 MAMA AWARDS 오프닝 무대에서 연주한 악기는?",
-    "options": [
-      "바이올린",
-      "첼로",
-      "피아노",
-      "기타"
-    ],
-    "answer": "바이올린",
-    "explanation": "장하오는 2023년 11월 도쿄돔에서 열린 MAMA AWARDS 오프닝에서 바이올린을 연주했어요."
-  },
-  {
-    "id": "zb1_m17",
-    "category": "멤버",
-    "text": "제로베이스원 한유진이 2024년 4월부터 MC를 맡은 음악방송은?",
-    "options": [
-      "인기가요",
-      "엠카운트다운",
-      "쇼! 음악중심",
-      "뮤직뱅크"
-    ],
-    "answer": "인기가요",
-    "explanation": "한유진은 2024년 4월 28일부터 이서·문성현과 함께 SBS '인기가요' MC를 맡았어요."
-  },
-  {
-    "id": "zb1_m18",
-    "category": "멤버",
-    "text": "제로베이스원 한유진이 태어난 해는?",
-    "options": [
-      "2005년",
-      "2006년",
-      "2007년",
-      "2008년"
-    ],
-    "answer": "2007년",
-    "explanation": "한유진은 2007년 3월 20일에 태어났어요."
-  },
-  {
-    "id": "zb1_m19",
-    "category": "그룹",
-    "text": "2026년 9월 데뷔한 제로베이스원의 첫 유닛 EMP의 멤버는?",
-    "options": [
-      "석매튜·박건욱",
-      "성한빈·김태래",
-      "김지웅·석매튜",
-      "김태래·박건욱"
-    ],
-    "answer": "석매튜·박건욱",
-    "explanation": "EMP는 석매튜와 박건욱으로 이루어진 첫 유닛으로 2026년 9월 21일 데뷔했어요."
-  },
-  {
-    "id": "zb1_m20",
-    "category": "앨범",
-    "text": "제로베이스원의 첫 정규 앨범 《NEVER SAY NEVER》가 발매된 때는?",
-    "options": [
-      "2024년 8월",
-      "2025년 2월",
-      "2025년 9월",
-      "2026년 2월"
-    ],
-    "answer": "2025년 9월",
-    "explanation": "《NEVER SAY NEVER》는 2025년 9월 1일 발매됐어요."
   }
 ]

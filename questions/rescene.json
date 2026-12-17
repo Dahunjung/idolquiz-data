@@ -249,32 +249,6 @@
     "explanation": "원이는 경상남도 거제시 출신이에요."
   },
   {
-    "id": "rescene_n02",
-    "category": "멤버",
-    "text": "리센느 리브의 고향은?",
-    "options": [
-      "수원",
-      "거제",
-      "고양",
-      "경주"
-    ],
-    "answer": "수원",
-    "explanation": "리브는 경기도 수원시 출신이에요."
-  },
-  {
-    "id": "rescene_n03",
-    "category": "멤버",
-    "text": "리센느 메이의 고향은?",
-    "options": [
-      "고양",
-      "수원",
-      "거제",
-      "경주"
-    ],
-    "answer": "고양",
-    "explanation": "메이는 경기도 고양시 출신이에요."
-  },
-  {
     "id": "rescene_n04",
     "category": "멤버",
     "text": "경주 출신으로 '신라공주'라는 애칭을 얻은 리센느 멤버는?",
@@ -286,32 +260,6 @@
     ],
     "answer": "제나",
     "explanation": "제나는 경상북도 경주 출신이라 '신라공주'로 불려요."
-  },
-  {
-    "id": "rescene_n05",
-    "category": "멤버",
-    "text": "리센느 미나미의 고향은 일본의 어느 지역일까요?",
-    "options": [
-      "지바현",
-      "오사카부",
-      "후쿠오카현",
-      "홋카이도"
-    ],
-    "answer": "지바현",
-    "explanation": "미나미는 일본 지바현 출신이에요."
-  },
-  {
-    "id": "rescene_n06",
-    "category": "데뷔",
-    "text": "리센느가 데뷔한 날짜는?",
-    "options": [
-      "2024년 3월 26일",
-      "2024년 2월 28일",
-      "2024년 5월 8일",
-      "2024년 8월 27일"
-    ],
-    "answer": "2024년 3월 26일",
-    "explanation": "리센느는 2024년 3월 26일 싱글 'Re:Scene'으로 데뷔했어요."
   },
   {
     "id": "rescene_n07",
@@ -340,19 +288,6 @@
     "explanation": "lip bomb은 'Heart Drop'과 'Bloom' 더블 타이틀곡으로 나왔어요."
   },
   {
-    "id": "rescene_n09",
-    "category": "앨범",
-    "text": "미니 3집 'lip bomb'의 메인 향기 콘셉트는?",
-    "options": [
-      "베리",
-      "머스크",
-      "앰버그리스",
-      "시트러스"
-    ],
-    "answer": "베리",
-    "explanation": "lip bomb은 크랜베리·블랙베리 등 다섯 가지 베리 향을 담았어요."
-  },
-  {
     "id": "rescene_n10",
     "category": "앨범",
     "text": "리센느 앨범 이름 'lip bomb'은 어떤 두 단어를 합친 말일까요?",
@@ -364,32 +299,6 @@
     ],
     "answer": "립밤 + 폭탄",
     "explanation": "'립밤(lip balm)'과 '폭탄(bomb)'을 합친 이름이에요."
-  },
-  {
-    "id": "rescene_n11",
-    "category": "노래",
-    "text": "2026년 11월 발매된 미니 4집 'PULSE'의 타이틀곡은?",
-    "options": [
-      "With",
-      "MEME",
-      "Dragon",
-      "Finest Thing"
-    ],
-    "answer": "With",
-    "explanation": "PULSE의 타이틀곡은 '위드(With)'예요."
-  },
-  {
-    "id": "rescene_n12",
-    "category": "앨범",
-    "text": "미니 4집 'PULSE'의 메인 향기 콘셉트는?",
-    "options": [
-      "머스크",
-      "베리",
-      "앰버그리스",
-      "라벤더"
-    ],
-    "answer": "머스크",
-    "explanation": "PULSE는 은은하게 오래 남는 머스크 향을 메인으로 내세웠어요."
   },
   {
     "id": "rescene_n13",
@@ -444,71 +353,6 @@
     "explanation": "미나미는 2021년 '방과후 설렘'에 출연해 파이널까지 올랐어요."
   },
   {
-    "id": "rescene_n17",
-    "category": "멤버",
-    "text": "'방과후 설렘'에서 미나미의 트레이너(담임)였던 (여자)아이들 멤버는?",
-    "options": [
-      "전소연",
-      "미연",
-      "민니",
-      "우기"
-    ],
-    "answer": "전소연",
-    "explanation": "전소연은 방과후 설렘의 트레이너였고 지금도 미나미를 '제자'라고 불러요."
-  },
-  {
-    "id": "rescene_n18",
-    "category": "활동",
-    "text": "리센느 원이가 운영하는 개인 유튜브 채널 이름은?",
-    "options": [
-      "안녕하세요원이입니다잘부탁드립니다",
-      "원이TV",
-      "리센느 오피셜",
-      "원이의 방"
-    ],
-    "answer": "안녕하세요원이입니다잘부탁드립니다",
-    "explanation": "줄여서 '안원잘부'라고 불러요."
-  },
-  {
-    "id": "rescene_n19",
-    "category": "활동",
-    "text": "멤버 고향 도시 중 가장 먼저 리센느를 홍보대사로 위촉한 곳은?",
-    "options": [
-      "거제",
-      "수원",
-      "경주",
-      "고양"
-    ],
-    "answer": "거제",
-    "explanation": "거제시가 2026년 5월 22일 가장 먼저 홍보대사로 위촉했어요."
-  },
-  {
-    "id": "rescene_m01",
-    "category": "멤버",
-    "text": "리센느 리더 원이의 생일은?",
-    "options": [
-      "5월 25일",
-      "10월 11일",
-      "8월 19일",
-      "11월 29일"
-    ],
-    "answer": "5월 25일",
-    "explanation": "원이는 5월 25일생이에요."
-  },
-  {
-    "id": "rescene_m02",
-    "category": "멤버",
-    "text": "리센느 멤버 중 생일이 11월인 두 사람은?",
-    "options": [
-      "미나미 · 제나",
-      "원이 · 리브",
-      "리브 · 메이",
-      "원이 · 메이"
-    ],
-    "answer": "미나미 · 제나",
-    "explanation": "미나미는 11월 29일, 제나는 11월 27일생이에요."
-  },
-  {
     "id": "rescene_m03",
     "category": "멤버",
     "text": "제나가 데뷔 전 참가한 채널A 오디션 프로그램은?",
@@ -561,97 +405,6 @@
     "explanation": "'Glow Up'은 비누향 콘셉트로 2025년 2월 나왔어요."
   },
   {
-    "id": "rescene_m07",
-    "category": "앨범",
-    "text": "리센느의 'Cotton Candy'가 수록된 앨범은?",
-    "options": [
-      "Glow Up",
-      "SCENEDROME",
-      "lip bomb",
-      "PULSE"
-    ],
-    "answer": "Glow Up",
-    "explanation": "'Cotton Candy'는 미니 2집 'Glow Up' 수록곡이에요."
-  },
-  {
-    "id": "rescene_m08",
-    "category": "노래",
-    "text": "2025년 7월 발매된 싱글 'Dearest'의 타이틀곡은?",
-    "options": [
-      "Deja Vu",
-      "Mood",
-      "Runaway",
-      "Heart Drop"
-    ],
-    "answer": "Deja Vu",
-    "explanation": "'Dearest'는 타이틀곡 'Deja Vu'와 'Mood' 두 곡이에요."
-  },
-  {
-    "id": "rescene_m09",
-    "category": "노래",
-    "text": "2026년 4월 8일 발매된 리센느의 첫 디지털 싱글은?",
-    "options": [
-      "Runaway",
-      "Pretty Girl",
-      "With",
-      "Deja Vu"
-    ],
-    "answer": "Runaway",
-    "explanation": "'Runaway'는 2026년 4월 8일 나온 디지털 싱글이에요."
-  },
-  {
-    "id": "rescene_m10",
-    "category": "노래",
-    "text": "리센느가 디즈니 애니메이션 '헥스: 마녀왕국' OST로 커버한 곡은?",
-    "options": [
-      "Magic",
-      "Let It Go",
-      "Bewitched",
-      "Spellbound"
-    ],
-    "answer": "Magic",
-    "explanation": "리센느는 더 카스(The Cars)의 'Magic'을 커버했어요."
-  },
-  {
-    "id": "rescene_m11",
-    "category": "노래",
-    "text": "리센느가 KBS2 드라마 '남주의 첫날밤을 가져버렸다'에 부른 OST는?",
-    "options": [
-      "BamBamBam",
-      "Love Frequency",
-      "Counting Star",
-      "Mood"
-    ],
-    "answer": "BamBamBam",
-    "explanation": "2025년 6월 'BamBamBam(밤밤밤)'을 OST Part 1로 불렀어요."
-  },
-  {
-    "id": "rescene_m12",
-    "category": "기록",
-    "text": "'LOVE ATTACK'이 발매 약 2년 만인 2026년 7월 지상파 첫 1위를 차지한 프로그램은?",
-    "options": [
-      "인기가요",
-      "뮤직뱅크",
-      "쇼! 음악중심",
-      "열린음악회"
-    ],
-    "answer": "인기가요",
-    "explanation": "2026년 7월 26일 SBS '인기가요'에서 지상파 첫 1위를 했어요."
-  },
-  {
-    "id": "rescene_m13",
-    "category": "노래",
-    "text": "그래미 수상 프로듀서 갈란티스가 리믹스한 리센느의 곡은?",
-    "options": [
-      "Busy Boy",
-      "Glow Up",
-      "UhUh",
-      "Runaway"
-    ],
-    "answer": "Busy Boy",
-    "explanation": "2026년 3월 'Busy Boy (Galantis Remix)'가 공개됐어요."
-  },
-  {
     "id": "rescene_m14",
     "category": "그룹",
     "text": "리센느 멤버들을 모티브로 만든 공식 동물 캐릭터의 이름은?",
@@ -663,57 +416,5 @@
     ],
     "answer": "레미니",
     "explanation": "공식 캐릭터 이름은 '레미니(REMINI)'예요."
-  },
-  {
-    "id": "rescene_m15",
-    "category": "기록",
-    "text": "리센느가 2026 KGMA에서 받은 최고 영예상의 이름은?",
-    "options": [
-      "그랜드 아너스 초이스",
-      "올해의 아티스트",
-      "올해의 노래",
-      "베스트 퍼포먼스"
-    ],
-    "answer": "그랜드 아너스 초이스",
-    "explanation": "2026 KGMA에서 '그랜드 아너스 초이스' 포함 4관왕을 했어요."
-  },
-  {
-    "id": "rescene_m16",
-    "category": "그룹",
-    "text": "2026 KGMA에서 베스트 프로듀서상을 받은 리센느 소속사 대표는?",
-    "options": [
-      "이주헌",
-      "박진영",
-      "방시혁",
-      "양현석"
-    ],
-    "answer": "이주헌",
-    "explanation": "더뮤즈엔터테인먼트 이주헌 대표가 베스트 프로듀서상을 받았어요."
-  },
-  {
-    "id": "rescene_m17",
-    "category": "기록",
-    "text": "리센느가 MMA 2026에서 받은 특별상은?",
-    "options": [
-      "핫트렌드",
-      "올해의 신인",
-      "베스트 송라이터",
-      "올해의 레코드"
-    ],
-    "answer": "핫트렌드",
-    "explanation": "MMA 2026에서 핫트렌드상 포함 3관왕을 했어요."
-  },
-  {
-    "id": "rescene_m18",
-    "category": "활동",
-    "text": "리센느가 2025년 2월 홍보대사로 위촉된 단체는?",
-    "options": [
-      "한국청소년연맹",
-      "대한적십자사",
-      "유니세프 한국위원회",
-      "한국관광공사"
-    ],
-    "answer": "한국청소년연맹",
-    "explanation": "리센느는 2025년 한국청소년연맹 홍보대사가 됐어요."
   }
 ]

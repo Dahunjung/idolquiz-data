@@ -203,45 +203,6 @@
     "explanation": "2015년 'I NEED U'로 SBS MTV '더 쇼'에서 첫 음악방송 1위를 했다."
   },
   {
-    "id": "bts_n03",
-    "category": "앨범",
-    "text": "'I NEED U'가 타이틀곡인 방탄소년단의 앨범은?",
-    "options": [
-      "화양연화 pt.1",
-      "화양연화 pt.2",
-      "WINGS",
-      "DARK&WILD"
-    ],
-    "answer": "화양연화 pt.1",
-    "explanation": "'I NEED U'는 2015년 미니앨범 '화양연화 pt.1'의 타이틀곡이다."
-  },
-  {
-    "id": "bts_n04",
-    "category": "앨범",
-    "text": "'화양연화 pt.2'의 타이틀곡은?",
-    "options": [
-      "RUN",
-      "I NEED U",
-      "쩔어",
-      "불타오르네"
-    ],
-    "answer": "RUN",
-    "explanation": "'화양연화 pt.2'(2015)의 타이틀곡은 'RUN'이다."
-  },
-  {
-    "id": "bts_n05",
-    "category": "기록",
-    "text": "방탄소년단이 처음으로 연말 시상식 대상을 받은 해는?",
-    "options": [
-      "2015년",
-      "2016년",
-      "2017년",
-      "2018년"
-    ],
-    "answer": "2016년",
-    "explanation": "2016년 멜론뮤직어워드에서 '올해의 앨범' 대상을 받은 것이 첫 대상이다."
-  },
-  {
     "id": "bts_n06",
     "category": "앨범",
     "text": "방탄소년단 정규 2집 'WINGS'의 타이틀곡은?",
@@ -320,45 +281,6 @@
     "explanation": "'작은 것들을 위한 시'는 미국 가수 Halsey가 피처링했다."
   },
   {
-    "id": "bts_n12",
-    "category": "앨범",
-    "text": "'ON'이 타이틀곡인 방탄소년단의 앨범은?",
-    "options": [
-      "MAP OF THE SOUL : 7",
-      "MAP OF THE SOUL : PERSONA",
-      "BE",
-      "LOVE YOURSELF 結 'Answer'"
-    ],
-    "answer": "MAP OF THE SOUL : 7",
-    "explanation": "'ON'은 2020년 정규 4집 'MAP OF THE SOUL : 7'의 타이틀곡이다."
-  },
-  {
-    "id": "bts_n13",
-    "category": "앨범",
-    "text": "'Life Goes On'이 타이틀곡인 방탄소년단의 앨범은?",
-    "options": [
-      "BE",
-      "MAP OF THE SOUL : 7",
-      "Proof",
-      "Butter"
-    ],
-    "answer": "BE",
-    "explanation": "'Life Goes On'은 2020년 앨범 'BE'의 타이틀곡이다."
-  },
-  {
-    "id": "bts_n14",
-    "category": "앨범",
-    "text": "방탄소년단 앤솔러지 앨범 'Proof'(2022)의 타이틀곡은?",
-    "options": [
-      "Yet To Come",
-      "Run BTS",
-      "For Youth",
-      "Permission to Dance"
-    ],
-    "answer": "Yet To Come",
-    "explanation": "'Proof'의 타이틀곡은 'Yet To Come (The Most Beautiful Moment)'이다."
-  },
-  {
     "id": "bts_n15",
     "category": "활동",
     "text": "방탄소년단이 2021년 'My Universe'를 함께 발표한 밴드는?",
@@ -383,19 +305,6 @@
     ],
     "answer": "Dynamite",
     "explanation": "'Dynamite'로 제63회 그래미 '베스트 팝 듀오/그룹 퍼포먼스' 후보에 올랐다."
-  },
-  {
-    "id": "bts_n17",
-    "category": "앨범",
-    "text": "2026년 3월 발매된 방탄소년단 정규 5집 'ARIRANG'의 타이틀곡은?",
-    "options": [
-      "SWIM",
-      "Yet To Come",
-      "Butter",
-      "Dynamite"
-    ],
-    "answer": "SWIM",
-    "explanation": "정규 5집 'ARIRANG'(2026년 3월 20일)의 타이틀곡은 'SWIM'이다."
   },
   {
     "id": "bts_n18",
@@ -424,19 +333,6 @@
     "explanation": "슈가는 'Agust D'라는 이름으로 솔로 앨범 'D-DAY' 등을 발표했다."
   },
   {
-    "id": "bts_n20",
-    "category": "멤버",
-    "text": "제이홉의 고향은?",
-    "options": [
-      "광주",
-      "대구",
-      "부산",
-      "일산"
-    ],
-    "answer": "광주",
-    "explanation": "제이홉(정호석)은 광주 출신이다."
-  },
-  {
     "id": "bts_n21",
     "category": "멤버",
     "text": "지민의 고향은?",
@@ -463,19 +359,6 @@
     "explanation": "뷔의 본명은 김태형이다."
   },
   {
-    "id": "bts_n23",
-    "category": "멤버",
-    "text": "정국이 태어난 해는?",
-    "options": [
-      "1995년",
-      "1996년",
-      "1997년",
-      "1998년"
-    ],
-    "answer": "1997년",
-    "explanation": "정국은 1997년생으로 방탄소년단의 막내다."
-  },
-  {
     "id": "bts_n24",
     "category": "활동",
     "text": "방탄소년단의 대표 자체 예능 '달려라 ○○'의 빈칸은?",
@@ -487,45 +370,6 @@
     ],
     "answer": "방탄",
     "explanation": "방탄소년단의 자체 예능은 '달려라 방탄(Run BTS!)'이다."
-  },
-  {
-    "id": "bts_n25",
-    "category": "그룹",
-    "text": "방탄소년단 공식 응원봉의 이름은?",
-    "options": [
-      "아미밤",
-      "캐럿봉",
-      "스테이봉",
-      "방탄봉"
-    ],
-    "answer": "아미밤",
-    "explanation": "방탄소년단 공식 응원봉은 팬덤 이름을 딴 '아미밤(ARMY BOMB)'이다."
-  },
-  {
-    "id": "bts_m01",
-    "category": "멤버",
-    "text": "슈가의 고향은?",
-    "options": [
-      "대구",
-      "광주",
-      "부산",
-      "대전"
-    ],
-    "answer": "대구",
-    "explanation": "슈가는 대구에서 태어났어요."
-  },
-  {
-    "id": "bts_m02",
-    "category": "멤버",
-    "text": "진의 생일은 몇 월일까요?",
-    "options": [
-      "9월",
-      "12월",
-      "3월",
-      "10월"
-    ],
-    "answer": "12월",
-    "explanation": "진의 생일은 12월 4일이에요."
   },
   {
     "id": "bts_m03",
@@ -554,110 +398,6 @@
     "explanation": "2019년 6월 웸블리 공연은 'LOVE YOURSELF : SPEAK YOURSELF' 투어의 일부였어요."
   },
   {
-    "id": "bts_m05",
-    "category": "앨범",
-    "text": "'불타오르네 (FIRE)'가 타이틀곡인 방탄소년단의 앨범은?",
-    "options": [
-      "화양연화 Young Forever",
-      "화양연화 pt.2",
-      "WINGS",
-      "DARK & WILD"
-    ],
-    "answer": "화양연화 Young Forever",
-    "explanation": "'불타오르네'는 2016년 스페셜 앨범 '화양연화 Young Forever'의 타이틀곡이에요."
-  },
-  {
-    "id": "bts_m06",
-    "category": "앨범",
-    "text": "'상남자 (Boy In Luv)'가 타이틀곡인 방탄소년단의 앨범은?",
-    "options": [
-      "Skool Luv Affair",
-      "O!RUL8,2?",
-      "DARK & WILD",
-      "2 COOL 4 SKOOL"
-    ],
-    "answer": "Skool Luv Affair",
-    "explanation": "'상남자'는 2014년 미니앨범 'Skool Luv Affair'의 타이틀곡이에요."
-  },
-  {
-    "id": "bts_m07",
-    "category": "앨범",
-    "text": "'N.O'가 타이틀곡인 방탄소년단의 앨범(2013)은?",
-    "options": [
-      "O!RUL8,2?",
-      "Skool Luv Affair",
-      "2 COOL 4 SKOOL",
-      "화양연화 pt.1"
-    ],
-    "answer": "O!RUL8,2?",
-    "explanation": "'N.O'는 2013년 9월 미니앨범 'O!RUL8,2?'의 타이틀곡이에요."
-  },
-  {
-    "id": "bts_m08",
-    "category": "앨범",
-    "text": "방탄소년단의 첫 정규앨범 'DARK & WILD'(2014)의 타이틀곡은?",
-    "options": [
-      "Danger",
-      "N.O",
-      "Just One Day",
-      "쩔어"
-    ],
-    "answer": "Danger",
-    "explanation": "정규 1집 'DARK & WILD'의 타이틀곡은 'Danger'예요."
-  },
-  {
-    "id": "bts_m09",
-    "category": "노래",
-    "text": "2020년 6월 발매된 방탄소년단의 일본 싱글은?",
-    "options": [
-      "Stay Gold",
-      "Lights",
-      "Film Out",
-      "For You"
-    ],
-    "answer": "Stay Gold",
-    "explanation": "'Stay Gold'는 2020년 6월 일본 싱글로 나와 일본 정규 4집에 실렸어요."
-  },
-  {
-    "id": "bts_m10",
-    "category": "멤버",
-    "text": "진이 OST 'Yours'를 부른 드라마는?",
-    "options": [
-      "지리산",
-      "이태원 클라쓰",
-      "그 해 우리는",
-      "화랑"
-    ],
-    "answer": "지리산",
-    "explanation": "진은 2021년 tvN 드라마 '지리산'의 OST 'Yours'를 불렀어요."
-  },
-  {
-    "id": "bts_m11",
-    "category": "멤버",
-    "text": "뷔가 OST 'Christmas Tree'를 부른 드라마는?",
-    "options": [
-      "그 해 우리는",
-      "이태원 클라쓰",
-      "지리산",
-      "스타트업"
-    ],
-    "answer": "그 해 우리는",
-    "explanation": "뷔는 드라마 '그 해 우리는'(2021) OST 'Christmas Tree'를 불렀어요."
-  },
-  {
-    "id": "bts_m12",
-    "category": "멤버",
-    "text": "뷔가 연기에 데뷔한 2016년 드라마는?",
-    "options": [
-      "화랑",
-      "도깨비",
-      "구르미 그린 달빛",
-      "태양의 후예"
-    ],
-    "answer": "화랑",
-    "explanation": "뷔는 2016년 KBS 드라마 '화랑'으로 연기에 데뷔했어요."
-  },
-  {
     "id": "bts_m13",
     "category": "노래",
     "text": "정국의 솔로 싱글 'Seven'(2023)에 피처링한 래퍼는?",
@@ -682,57 +422,5 @@
     ],
     "answer": "Dreamers",
     "explanation": "정국은 2022 FIFA 월드컵 공식 곡 'Dreamers'를 개막식에서 불렀어요."
-  },
-  {
-    "id": "bts_m15",
-    "category": "앨범",
-    "text": "지민의 첫 솔로 앨범(2023) 이름은?",
-    "options": [
-      "FACE",
-      "MUSE",
-      "Layover",
-      "GOLDEN"
-    ],
-    "answer": "FACE",
-    "explanation": "지민은 2023년 3월 첫 솔로 앨범 'FACE'를 냈어요."
-  },
-  {
-    "id": "bts_m16",
-    "category": "활동",
-    "text": "제이홉이 2022년 한국 가수 최초로 메인 무대 헤드라이너를 맡은 미국 음악 축제는?",
-    "options": [
-      "롤라팔루자",
-      "코첼라",
-      "글래스톤베리",
-      "서머소닉"
-    ],
-    "answer": "롤라팔루자",
-    "explanation": "제이홉은 2022년 7월 롤라팔루자 마지막 날 헤드라이너로 섰어요."
-  },
-  {
-    "id": "bts_m17",
-    "category": "앨범",
-    "text": "RM의 첫 솔로 정규앨범(2022)은?",
-    "options": [
-      "Indigo",
-      "mono.",
-      "Right Place, Wrong Person",
-      "Layover"
-    ],
-    "answer": "Indigo",
-    "explanation": "RM은 2022년 12월 첫 정규앨범 'Indigo'를 발매했어요."
-  },
-  {
-    "id": "bts_m18",
-    "category": "멤버",
-    "text": "정국이 데뷔 전인 2011년 오디션에 참가한 방송 프로그램은?",
-    "options": [
-      "슈퍼스타K",
-      "K팝스타",
-      "프로듀스 101",
-      "위대한 탄생"
-    ],
-    "answer": "슈퍼스타K",
-    "explanation": "정국은 2011년 '슈퍼스타K' 대구 예선에 참가한 뒤 여러 기획사의 제안을 받았어요."
   }
 ]

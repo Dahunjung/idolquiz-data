@@ -60,18 +60,6 @@
     "answer": "영웅 (英雄; Kick It)"
   },
   {
-    "id": "nct127_g06",
-    "category": "노래",
-    "text": "다음 중 엔시티 127의 노래가 아닌 것은?",
-    "options": [
-      "영웅 (英雄; Kick It)",
-      "Fact Check",
-      "Sticker",
-      "WAY 4 LUV"
-    ],
-    "answer": "WAY 4 LUV"
-  },
-  {
     "id": "nct127_g07",
     "category": "노래",
     "text": "다음 중 엔시티 127의 노래는?",
@@ -140,32 +128,6 @@
     "image": "images/nct127_mv1.jpg"
   },
   {
-    "id": "nct127_n01",
-    "category": "데뷔",
-    "text": "엔시티 127의 데뷔 날짜는?",
-    "options": [
-      "2016년 7월 7일",
-      "2016년 1월 27일",
-      "2016년 4월 9일",
-      "2016년 8월 25일"
-    ],
-    "answer": "2016년 7월 7일",
-    "explanation": "2016년 7월 7일 'Fire Truck'으로 데뷔 무대를 가졌어요."
-  },
-  {
-    "id": "nct127_n02",
-    "category": "데뷔",
-    "text": "엔시티 127의 데뷔 미니앨범 이름은?",
-    "options": [
-      "NCT #127",
-      "NCT #127 LIMITLESS",
-      "NCT #127 CHERRY BOMB",
-      "NCT #127 Regular-Irregular"
-    ],
-    "answer": "NCT #127",
-    "explanation": "데뷔 미니앨범은 《NCT #127》이에요."
-  },
-  {
     "id": "nct127_n03",
     "category": "데뷔",
     "text": "엔시티 127이 데뷔할 당시 멤버는 몇 명이었을까요?",
@@ -216,19 +178,6 @@
     ],
     "answer": "쟈니·도영",
     "explanation": "쟈니와 도영이 2016년 12월 합류해 'LIMITLESS'부터 함께했어요."
-  },
-  {
-    "id": "nct127_n07",
-    "category": "멤버",
-    "text": "2018년 정규 1집 《Regular-Irregular》부터 엔시티 127에 합류한 멤버는?",
-    "options": [
-      "정우",
-      "도영",
-      "쟈니",
-      "해찬"
-    ],
-    "answer": "정우",
-    "explanation": "정우는 2018년 정규 1집부터 엔시티 127에 합류했어요."
   },
   {
     "id": "nct127_n08",
@@ -374,71 +323,6 @@
     "explanation": "2020년 5월 리패키지 《Neo Zone: The Final Round》의 타이틀곡은 'Punch'예요."
   },
   {
-    "id": "nct127_n19",
-    "category": "노래",
-    "text": "정규 3집 리패키지 《Favorite》의 타이틀곡은?",
-    "options": [
-      "Favorite (Vampire)",
-      "Punch",
-      "Sticker",
-      "Ay-Yo"
-    ],
-    "answer": "Favorite (Vampire)",
-    "explanation": "2021년 10월 리패키지 《Favorite》의 타이틀곡은 'Favorite (Vampire)'예요."
-  },
-  {
-    "id": "nct127_n20",
-    "category": "앨범",
-    "text": "'Fact Check (불가사의; 不可思議)'가 타이틀곡인 앨범은 정규 몇 집일까요?",
-    "options": [
-      "정규 3집",
-      "정규 4집",
-      "정규 5집",
-      "정규 6집"
-    ],
-    "answer": "정규 5집",
-    "explanation": "2023년 10월 발매한 《Fact Check》는 정규 5집이에요."
-  },
-  {
-    "id": "nct127_n21",
-    "category": "노래",
-    "text": "2024년 정규 6집 《WALK》의 타이틀곡은?",
-    "options": [
-      "삐그덕 (Walk)",
-      "Fact Check (불가사의; 不可思議)",
-      "질주 (2 Baddies)",
-      "Ay-Yo"
-    ],
-    "answer": "삐그덕 (Walk)",
-    "explanation": "2024년 7월 정규 6집 《WALK》의 타이틀곡은 '삐그덕 (Walk)'이에요."
-  },
-  {
-    "id": "nct127_n22",
-    "category": "활동",
-    "text": "엔시티 127이 2018년 5월 일본 정식 데뷔 때 발매한 미니앨범은?",
-    "options": [
-      "Chain",
-      "Awaken",
-      "LOVEHOLIC",
-      "Limitless"
-    ],
-    "answer": "Chain",
-    "explanation": "2018년 5월 미니앨범 《Chain》으로 일본에 정식 데뷔했어요."
-  },
-  {
-    "id": "nct127_n23",
-    "category": "노래",
-    "text": "엔시티 127의 일본 정규 1집 《Awaken》의 타이틀곡은?",
-    "options": [
-      "Wakey-Wakey",
-      "Chain",
-      "Touch",
-      "Simon Says"
-    ],
-    "answer": "Wakey-Wakey",
-    "explanation": "2019년 일본 정규 1집 《Awaken》의 타이틀곡은 'Wakey-Wakey'예요."
-  },
-  {
     "id": "nct127_n24",
     "category": "활동",
     "text": "엔시티 127이 2018년 처음 출연한 미국 방송 토크쇼는?",
@@ -476,19 +360,6 @@
     ],
     "answer": "NEO CITY – The Origin",
     "explanation": "2019년 시작한 'NEO CITY – The Origin'이 첫 월드투어예요."
-  },
-  {
-    "id": "nct127_m01",
-    "category": "앨범",
-    "text": "'Cherry Bomb'이 타이틀곡인 앨범은 미니 몇 집일까요?",
-    "options": [
-      "미니 3집",
-      "미니 2집",
-      "미니 4집",
-      "미니 1집"
-    ],
-    "answer": "미니 3집",
-    "explanation": "2017년 6월 미니 3집 《NCT #127 CHERRY BOMB》의 타이틀곡이에요."
   },
   {
     "id": "nct127_m02",
@@ -530,123 +401,6 @@
     "explanation": "정규 4집 리패키지 《Ay-Yo》의 타이틀곡은 Ay-Yo예요."
   },
   {
-    "id": "nct127_m05",
-    "category": "앨범",
-    "text": "영어 버전 싱글로도 나온 'Highway to Heaven'이 실린 앨범은?",
-    "options": [
-      "NCT #127 WE ARE SUPERHUMAN",
-      "NCT #127 Neo Zone",
-      "NCT #127 Regular-Irregular",
-      "NCT #127 CHERRY BOMB"
-    ],
-    "answer": "NCT #127 WE ARE SUPERHUMAN",
-    "explanation": "Highway to Heaven은 2019년 《WE ARE SUPERHUMAN》 수록곡이에요."
-  },
-  {
-    "id": "nct127_m06",
-    "category": "활동",
-    "text": "엔시티 127의 두 번째 월드투어 이름은?",
-    "options": [
-      "NEO CITY – THE LINK",
-      "NEO CITY – The Origin",
-      "NEO CITY – THE UNITY",
-      "NEO CITY – THE MOMENTUM"
-    ],
-    "answer": "NEO CITY – THE LINK",
-    "explanation": "2021~2023년 두 번째 투어는 NEO CITY – THE LINK예요."
-  },
-  {
-    "id": "nct127_m07",
-    "category": "활동",
-    "text": "2023년 8월 디즈니+에서 공개된 엔시티 127 다큐멘터리 제목은?",
-    "options": [
-      "NCT 127: The Lost Boys",
-      "NCT 127: Neo Zone",
-      "NCT LIFE",
-      "NCT 127 Teach Me JAPAN!"
-    ],
-    "answer": "NCT 127: The Lost Boys",
-    "explanation": "디즈니+ 다큐 《NCT 127: The Lost Boys》가 2023년 8월 공개됐어요."
-  },
-  {
-    "id": "nct127_m08",
-    "category": "노래",
-    "text": "엔시티 127이 2019년 레이와 함께 'Let's Shut Up & Dance'를 부른 미국 가수는?",
-    "options": [
-      "제이슨 데룰로",
-      "찰리 푸스",
-      "에드 시런",
-      "브루노 마스"
-    ],
-    "answer": "제이슨 데룰로",
-    "explanation": "Let's Shut Up & Dance는 제이슨 데룰로·레이·엔시티 127이 함께한 곡이에요."
-  },
-  {
-    "id": "nct127_m09",
-    "category": "앨범",
-    "text": "엔시티 127이 2021년 2월 발매한 일본 미니앨범은?",
-    "options": [
-      "LOVEHOLIC",
-      "Chain",
-      "Awaken",
-      "Wakey-Wakey"
-    ],
-    "answer": "LOVEHOLIC",
-    "explanation": "2021년 2월 일본 미니앨범 《LOVEHOLIC》을 발매했어요."
-  },
-  {
-    "id": "nct127_m10",
-    "category": "멤버",
-    "text": "태용의 첫 솔로 미니앨범(2023) 이름은?",
-    "options": [
-      "SHALALA",
-      "J",
-      "YOUTH",
-      "TASTE"
-    ],
-    "answer": "SHALALA",
-    "explanation": "태용은 2023년 6월 첫 미니앨범 《SHALALA》로 솔로 데뷔했어요."
-  },
-  {
-    "id": "nct127_m11",
-    "category": "멤버",
-    "text": "도영의 첫 솔로 정규 앨범(2024) 이름은?",
-    "options": [
-      "YOUTH",
-      "SHALALA",
-      "J",
-      "TASTE"
-    ],
-    "answer": "YOUTH",
-    "explanation": "도영은 2024년 4월 첫 정규 《청춘의 포말 (YOUTH)》를 발매했어요."
-  },
-  {
-    "id": "nct127_m12",
-    "category": "멤버",
-    "text": "재현의 첫 솔로 앨범 《J》(2024)의 타이틀곡은?",
-    "options": [
-      "Smoke",
-      "SHALALA",
-      "CRZY",
-      "Talk to You"
-    ],
-    "answer": "Smoke",
-    "explanation": "재현의 첫 앨범 《J》 타이틀곡은 Smoke예요."
-  },
-  {
-    "id": "nct127_m13",
-    "category": "멤버",
-    "text": "해찬의 첫 솔로 정규 앨범 《TASTE》(2025)의 타이틀곡은?",
-    "options": [
-      "CRZY",
-      "Smoke",
-      "SHALALA",
-      "Panic"
-    ],
-    "answer": "CRZY",
-    "explanation": "2025년 9월 발매된 《TASTE》의 타이틀곡은 CRZY예요."
-  },
-  {
     "id": "nct127_m14",
     "category": "멤버",
     "text": "도영의 친형인 배우는?",
@@ -660,19 +414,6 @@
     "explanation": "배우 공명(본명 김동현)이 도영의 친형이에요."
   },
   {
-    "id": "nct127_m15",
-    "category": "멤버",
-    "text": "재현의 본명은?",
-    "options": [
-      "정윤오",
-      "정재현",
-      "이윤오",
-      "김재현"
-    ],
-    "answer": "정윤오",
-    "explanation": "재현의 본명은 정윤오예요."
-  },
-  {
     "id": "nct127_m16",
     "category": "멤버",
     "text": "해찬의 본명은?",
@@ -684,44 +425,5 @@
     ],
     "answer": "이동혁",
     "explanation": "해찬의 본명은 이동혁이에요."
-  },
-  {
-    "id": "nct127_m17",
-    "category": "멤버",
-    "text": "태용이 태어난 해는?",
-    "options": [
-      "1995년",
-      "1994년",
-      "1996년",
-      "1997년"
-    ],
-    "answer": "1995년",
-    "explanation": "태용은 1995년 7월 1일에 태어났어요."
-  },
-  {
-    "id": "nct127_m18",
-    "category": "멤버",
-    "text": "유타의 성(姓)은?",
-    "options": [
-      "나카모토",
-      "야마모토",
-      "다나카",
-      "스즈키"
-    ],
-    "answer": "나카모토",
-    "explanation": "유타의 본명은 나카모토 유타예요."
-  },
-  {
-    "id": "nct127_m19",
-    "category": "멤버",
-    "text": "다음 중 1998년생 멤버는?",
-    "options": [
-      "정우",
-      "도영",
-      "재현",
-      "해찬"
-    ],
-    "answer": "정우",
-    "explanation": "정우는 1998년 2월 19일생이에요 (도영 1996, 재현 1997, 해찬 2000)."
   }
 ]

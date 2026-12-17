@@ -48,18 +48,6 @@
     "answer": "District 9"
   },
   {
-    "id": "straykids_g05",
-    "category": "노래",
-    "text": "다음 중 스트레이 키즈의 노래는?",
-    "options": [
-      "神메뉴",
-      "Future Perfect",
-      "XO (Only If You Say Yes)",
-      "Hello Future"
-    ],
-    "answer": "神메뉴"
-  },
-  {
     "id": "straykids_g06",
     "category": "노래",
     "text": "다음 중 스트레이 키즈의 노래가 아닌 것은?",
@@ -70,18 +58,6 @@
       "영웅 (英雄; Kick It)"
     ],
     "answer": "영웅 (英雄; Kick It)"
-  },
-  {
-    "id": "straykids_g07",
-    "category": "노래",
-    "text": "다음 중 스트레이 키즈의 노래는?",
-    "options": [
-      "소리꾼",
-      "Future Perfect",
-      "오늘만 I LOVE YOU",
-      "아낀다"
-    ],
-    "answer": "소리꾼"
   },
   {
     "id": "straykids_t01",
@@ -190,19 +166,6 @@
     "explanation": "데뷔 당시 9명이었고, 2019년 우진이 탈퇴했다."
   },
   {
-    "id": "straykids_n04",
-    "category": "데뷔",
-    "text": "스트레이 키즈가 정식 데뷔 전인 2017년 11월 공개한 프리데뷔 곡은?",
-    "options": [
-      "Hellevator",
-      "District 9",
-      "부작용",
-      "Grrr 총량의 법칙"
-    ],
-    "answer": "Hellevator",
-    "explanation": "데뷔 전 2017년 11월 'Hellevator'를 먼저 공개했다."
-  },
-  {
     "id": "straykids_n05",
     "category": "기록",
     "text": "스트레이 키즈가 처음으로 음악방송 1위를 차지한 곡은?",
@@ -266,32 +229,6 @@
     ],
     "answer": "방찬",
     "explanation": "방찬은 1997년생으로 맏형이다."
-  },
-  {
-    "id": "straykids_n10",
-    "category": "멤버",
-    "text": "아이엔의 고향은?",
-    "options": [
-      "부산",
-      "인천",
-      "대구",
-      "김포"
-    ],
-    "answer": "부산",
-    "explanation": "아이엔(양정인)은 부산 출신이다."
-  },
-  {
-    "id": "straykids_n11",
-    "category": "멤버",
-    "text": "스트레이 키즈 멤버 중 인천 출신은?",
-    "options": [
-      "한",
-      "승민",
-      "창빈",
-      "리노"
-    ],
-    "answer": "한",
-    "explanation": "한(한지성)은 인천 출신이다."
   },
   {
     "id": "straykids_n12",
@@ -385,45 +322,6 @@
     "explanation": "'락 (樂)'은 2023년 미니앨범 '樂-STAR'의 타이틀곡이다."
   },
   {
-    "id": "straykids_n19",
-    "category": "앨범",
-    "text": "미니앨범 'ATE'(2024)의 타이틀곡은?",
-    "options": [
-      "Chk Chk Boom",
-      "Walkin On Water",
-      "특",
-      "CEREMONY"
-    ],
-    "answer": "Chk Chk Boom",
-    "explanation": "'ATE'의 타이틀곡은 'Chk Chk Boom'이다."
-  },
-  {
-    "id": "straykids_n20",
-    "category": "앨범",
-    "text": "'HOP'(2024)의 타이틀곡은?",
-    "options": [
-      "Walkin On Water",
-      "Chk Chk Boom",
-      "CEREMONY",
-      "락 (樂)"
-    ],
-    "answer": "Walkin On Water",
-    "explanation": "'HOP'의 타이틀곡은 'Walkin On Water'다."
-  },
-  {
-    "id": "straykids_n21",
-    "category": "기록",
-    "text": "스트레이 키즈가 2025 MAMA 어워즈에서 '올해의 앨범' 대상을 받은 앨범은?",
-    "options": [
-      "KARMA",
-      "HOP",
-      "ATE",
-      "★★★★★ (5-STAR)"
-    ],
-    "answer": "KARMA",
-    "explanation": "2025 MAMA에서 정규 4집 'KARMA'로 '올해의 앨범' 대상을 받았다."
-  },
-  {
     "id": "straykids_n22",
     "category": "기록",
     "text": "스트레이 키즈가 미국 빌보드 200 1위를 처음 차지한 앨범은?",
@@ -450,32 +348,6 @@
     "explanation": "'Lose My Breath'(2024)는 찰리 푸스가 참여한 곡이다."
   },
   {
-    "id": "straykids_n24",
-    "category": "활동",
-    "text": "스트레이 키즈가 영화 '데드풀과 울버린' 앨범에 참여한 곡은?",
-    "options": [
-      "Slash",
-      "Lose My Breath",
-      "Come Play",
-      "Chk Chk Boom"
-    ],
-    "answer": "Slash",
-    "explanation": "'데드풀과 울버린' 관련 곡으로 'Slash'를 발표했다."
-  },
-  {
-    "id": "straykids_n25",
-    "category": "활동",
-    "text": "스트레이 키즈가 일본에서 정식 데뷔한 해는?",
-    "options": [
-      "2019년",
-      "2020년",
-      "2021년",
-      "2022년"
-    ],
-    "answer": "2020년",
-    "explanation": "2020년 'SKZ2020'과 싱글 'TOP'으로 일본에 데뷔했다."
-  },
-  {
     "id": "straykids_n26",
     "category": "활동",
     "text": "스트레이 키즈의 자체 예능 이름은?",
@@ -487,32 +359,6 @@
     ],
     "answer": "SKZ CODE",
     "explanation": "스트레이 키즈의 자체 예능은 'SKZ CODE'다."
-  },
-  {
-    "id": "straykids_m01",
-    "category": "앨범",
-    "text": "'My Pace'가 타이틀곡인 스트레이 키즈의 미니앨범(2018)은?",
-    "options": [
-      "I am WHO",
-      "I am YOU",
-      "I am NOT",
-      "Clé 1 : MIROH"
-    ],
-    "answer": "I am WHO",
-    "explanation": "'My Pace'는 2018년 8월 미니앨범 'I am WHO'의 타이틀곡이에요."
-  },
-  {
-    "id": "straykids_m02",
-    "category": "앨범",
-    "text": "'Levanter'가 타이틀곡인 스트레이 키즈의 앨범(2019)은?",
-    "options": [
-      "Clé : LEVANTER",
-      "Clé 1 : MIROH",
-      "Clé 2 : Yellow Wood",
-      "Step Out of Clé"
-    ],
-    "answer": "Clé : LEVANTER",
-    "explanation": "'Levanter'는 2019년 12월 'Clé : LEVANTER'의 타이틀곡이에요."
   },
   {
     "id": "straykids_m03",
@@ -528,71 +374,6 @@
     "explanation": "'神메뉴'는 2020년 6월 정규 1집 'GO生'의 타이틀곡이에요."
   },
   {
-    "id": "straykids_m04",
-    "category": "앨범",
-    "text": "스트레이 키즈가 정식 데뷔 전인 2018년 1월 발표한 프리데뷔 앨범은?",
-    "options": [
-      "Mixtape",
-      "I am NOT",
-      "SKZ2020",
-      "SKZ-REPLAY"
-    ],
-    "answer": "Mixtape",
-    "explanation": "스트레이 키즈는 2018년 1월 프리데뷔 앨범 'Mixtape'를 냈어요."
-  },
-  {
-    "id": "straykids_m05",
-    "category": "노래",
-    "text": "스트레이 키즈가 2021년 11월 발표한 겨울 스페셜 싱글의 타이틀곡은?",
-    "options": [
-      "Christmas EveL",
-      "Double Knot",
-      "부작용",
-      "Back Door"
-    ],
-    "answer": "Christmas EveL",
-    "explanation": "2021년 11월 스페셜 싱글 'Christmas EveL'이 나왔어요."
-  },
-  {
-    "id": "straykids_m06",
-    "category": "활동",
-    "text": "스트레이 키즈의 일본 첫 싱글 'TOP'이 주제가로 쓰인 애니메이션은?",
-    "options": [
-      "신의 탑",
-      "나의 히어로 아카데미아",
-      "귀멸의 칼날",
-      "진격의 거인"
-    ],
-    "answer": "신의 탑",
-    "explanation": "'TOP'은 2020년 애니메이션 '신의 탑'의 오프닝 주제가예요."
-  },
-  {
-    "id": "straykids_m07",
-    "category": "노래",
-    "text": "스트레이 키즈 일본 싱글 'Social Path'(2023)에 피처링한 일본 가수는?",
-    "options": [
-      "LiSA",
-      "YOASOBI",
-      "Ado",
-      "Aimer"
-    ],
-    "answer": "LiSA",
-    "explanation": "'Social Path (feat. LiSA)'는 2023년 일본 싱글이에요."
-  },
-  {
-    "id": "straykids_m08",
-    "category": "앨범",
-    "text": "스트레이 키즈의 첫 일본 정규앨범(2023)은?",
-    "options": [
-      "THE SOUND",
-      "GIANT",
-      "ALL IN",
-      "CIRCUS"
-    ],
-    "answer": "THE SOUND",
-    "explanation": "스트레이 키즈는 2023년 2월 첫 일본 정규앨범 'THE SOUND'를 냈어요."
-  },
-  {
     "id": "straykids_m09",
     "category": "활동",
     "text": "스트레이 키즈가 2021년 우승한 Mnet 보이그룹 경연 프로그램은?",
@@ -604,71 +385,6 @@
     ],
     "answer": "킹덤: 레전더리 워",
     "explanation": "스트레이 키즈는 2021년 6월 '킹덤: 레전더리 워'에서 우승했어요."
-  },
-  {
-    "id": "straykids_m10",
-    "category": "활동",
-    "text": "스트레이 키즈가 2024년 5월 참석한 미국 뉴욕의 패션 행사는?",
-    "options": [
-      "멧 갈라",
-      "그래미 어워드",
-      "코첼라",
-      "슈퍼볼 하프타임 쇼"
-    ],
-    "answer": "멧 갈라",
-    "explanation": "스트레이 키즈는 2024년 5월 멧 갈라에 참석했어요."
-  },
-  {
-    "id": "straykids_m11",
-    "category": "활동",
-    "text": "스트레이 키즈의 첫 월드투어(2019~2020) 이름은?",
-    "options": [
-      "District 9 : Unlock",
-      "MANIAC",
-      "dominATE",
-      "FATE"
-    ],
-    "answer": "District 9 : Unlock",
-    "explanation": "첫 월드투어는 2019년 발표된 'District 9 : Unlock'이에요."
-  },
-  {
-    "id": "straykids_m12",
-    "category": "활동",
-    "text": "스트레이 키즈가 2024년 8월 서울에서 시작한 월드투어 이름은?",
-    "options": [
-      "dominATE",
-      "MANIAC",
-      "District 9 : Unlock",
-      "FATE"
-    ],
-    "answer": "dominATE",
-    "explanation": "'dominATE' 월드투어는 2024년 8월 서울에서 시작했어요."
-  },
-  {
-    "id": "straykids_m13",
-    "category": "앨범",
-    "text": "정규 4집 'KARMA'(2025)의 타이틀곡은?",
-    "options": [
-      "CEREMONY",
-      "특",
-      "소리꾼",
-      "MANIAC"
-    ],
-    "answer": "CEREMONY",
-    "explanation": "'KARMA'의 타이틀곡은 'CEREMONY'예요."
-  },
-  {
-    "id": "straykids_m14",
-    "category": "노래",
-    "text": "'SKZ IT TAPE DO IT'(2025)의 더블 타이틀곡 중 하나는?",
-    "options": [
-      "신선놀음",
-      "소리꾼",
-      "락 (樂)",
-      "神메뉴"
-    ],
-    "answer": "신선놀음",
-    "explanation": "2025년 11월 'DO IT'은 'Do It'과 '신선놀음' 더블 타이틀곡으로 나왔어요."
   },
   {
     "id": "straykids_m15",
@@ -695,19 +411,6 @@
     ],
     "answer": "리노",
     "explanation": "리노는 데뷔 전 방탄소년단 공연에서 백업 댄서로 활동했어요."
-  },
-  {
-    "id": "straykids_m17",
-    "category": "멤버",
-    "text": "리노의 고향은?",
-    "options": [
-      "김포",
-      "인천",
-      "부산",
-      "용인"
-    ],
-    "answer": "김포",
-    "explanation": "리노는 경기도 김포에서 태어났어요."
   },
   {
     "id": "straykids_m18",

@@ -230,19 +230,6 @@
     "explanation": "하람은 데뷔를 앞두고 활동명을 '라미'로 바꿨어요."
   },
   {
-    "id": "babymonster_n08",
-    "category": "데뷔",
-    "text": "베이비몬스터가 'BATTER UP'으로 데뷔한 날짜는?",
-    "options": [
-      "2023년 11월 27일",
-      "2023년 5월 14일",
-      "2024년 4월 1일",
-      "2024년 2월 1일"
-    ],
-    "answer": "2023년 11월 27일",
-    "explanation": "BATTER UP은 2023년 11월 27일에 공개됐어요."
-  },
-  {
     "id": "babymonster_n09",
     "category": "데뷔",
     "text": "베이비몬스터가 데뷔 전인 2023년 5월 공개한 프로모션 싱글은?",
@@ -321,19 +308,6 @@
     "explanation": "정규 1집은 'CLIK CLAK'과 'DRIP' 두 곡을 앞세웠어요."
   },
   {
-    "id": "babymonster_n15",
-    "category": "노래",
-    "text": "베이비몬스터 'Really Like You' 작사에 참여한 YG 선배 그룹 위너의 멤버는?",
-    "options": [
-      "송민호",
-      "강승윤",
-      "이승훈",
-      "김진우"
-    ],
-    "answer": "송민호",
-    "explanation": "정규 1집 수록곡 Really Like You는 위너 송민호(MINO)가 함께 썼어요."
-  },
-  {
     "id": "babymonster_n16",
     "category": "기록",
     "text": "베이비몬스터에게 첫 음악방송 1위를 안겨 준 곡은?",
@@ -360,19 +334,6 @@
     "explanation": "2024년 5월 2일 Mnet 엠카운트다운에서 첫 1위를 했어요."
   },
   {
-    "id": "babymonster_n18",
-    "category": "기록",
-    "text": "2025년 10월 엠카운트다운에서 베이비몬스터에게 첫 '생방송' 1위를 안긴 곡은?",
-    "options": [
-      "WE GO UP",
-      "HOT SAUCE",
-      "DRIP",
-      "SHEESH"
-    ],
-    "answer": "WE GO UP",
-    "explanation": "미니 2집 타이틀곡 WE GO UP으로 2025년 10월 16일 생방송 무대에서 1위를 했어요."
-  },
-  {
     "id": "babymonster_n19",
     "category": "노래",
     "text": "2025년 7월 발매된 베이비몬스터의 디지털 싱글은?",
@@ -384,19 +345,6 @@
     ],
     "answer": "HOT SAUCE",
     "explanation": "HOT SAUCE는 2025년 7월 1일 발매됐어요."
-  },
-  {
-    "id": "babymonster_n20",
-    "category": "앨범",
-    "text": "2026년 5월 발매된 베이비몬스터 미니 3집의 이름은?",
-    "options": [
-      "춤 (CHOOM)",
-      "WE GO UP",
-      "DRIP",
-      "BABYMONS7ER"
-    ],
-    "answer": "춤 (CHOOM)",
-    "explanation": "미니 3집 '춤 (CHOOM)'은 2026년 5월 4일 발매됐어요."
   },
   {
     "id": "babymonster_n21",
@@ -412,19 +360,6 @@
     "explanation": "첫 월드투어 'HELLO MONSTERS'는 2025년 1월 서울 KSPO DOME에서 시작했어요."
   },
   {
-    "id": "babymonster_n22",
-    "category": "기록",
-    "text": "'BATTER UP' 뮤직비디오가 공개 24시간 만에 세운 조회수 기록은 약 몇 회일까요?",
-    "options": [
-      "약 2,259만 회",
-      "약 559만 회",
-      "약 1,000만 회",
-      "약 5,000만 회"
-    ],
-    "answer": "약 2,259만 회",
-    "explanation": "BATTER UP MV는 24시간 만에 약 2,259만 회로 K팝 데뷔 MV 최고 기록을 세웠어요."
-  },
-  {
     "id": "babymonster_n23",
     "category": "활동",
     "text": "2025년 공개된 베이비몬스터의 첫 일상 리얼리티 프로그램은?",
@@ -436,32 +371,6 @@
     ],
     "answer": "BAEMON HOUSE",
     "explanation": "'BAEMON HOUSE(베몬하우스)'는 2025년 9월 공개된 첫 숙소 리얼리티예요."
-  },
-  {
-    "id": "babymonster_n24",
-    "category": "노래",
-    "text": "베이비몬스터의 'FOREVER'가 발매된 해는?",
-    "options": [
-      "2024년",
-      "2023년",
-      "2025년",
-      "2026년"
-    ],
-    "answer": "2024년",
-    "explanation": "FOREVER는 2024년 7월 1일 발매된 디지털 싱글이에요."
-  },
-  {
-    "id": "babymonster_n25",
-    "category": "멤버",
-    "text": "베이비몬스터 파리타가 태어난 해는?",
-    "options": [
-      "2005년",
-      "2002년",
-      "2007년",
-      "2009년"
-    ],
-    "answer": "2005년",
-    "explanation": "파리타는 2005년 8월 26일생이에요."
   },
   {
     "id": "babymonster_m01",
@@ -490,32 +399,6 @@
     "explanation": "로라는 키즈 그룹 유쏘걸 출신이에요."
   },
   {
-    "id": "babymonster_m03",
-    "category": "노래",
-    "text": "데뷔곡 'BATTER UP'의 작사·작곡에 참여한 멤버는?",
-    "options": [
-      "아사",
-      "루카",
-      "파리타",
-      "치키타"
-    ],
-    "answer": "아사",
-    "explanation": "아사가 'BATTER UP' 작사·작곡에 이름을 올렸어요."
-  },
-  {
-    "id": "babymonster_m04",
-    "category": "노래",
-    "text": "'BATTER UP' 프로듀서진에 참여한 트레저 멤버는?",
-    "options": [
-      "최현석",
-      "요시",
-      "하루토",
-      "지훈"
-    ],
-    "answer": "최현석",
-    "explanation": "악뮤 이찬혁과 트레저 최현석이 'BATTER UP' 프로듀서진에 참여했어요."
-  },
-  {
     "id": "babymonster_m05",
     "category": "앨범",
     "text": "정규 1집 타이틀곡 'DRIP' 작곡에 참여한 YG 선배는?",
@@ -529,97 +412,6 @@
     "explanation": "지드래곤이 'DRIP' 작곡에 참여했어요."
   },
   {
-    "id": "babymonster_m06",
-    "category": "앨범",
-    "text": "정규 1집 'DRIP'에서 루카와 아사 두 멤버가 부른 곡은?",
-    "options": [
-      "Woke Up In Tokyo",
-      "Love, Maybe",
-      "BILLIONAIRE",
-      "Love In My Heart"
-    ],
-    "answer": "Woke Up In Tokyo",
-    "explanation": "'Woke Up In Tokyo'는 루카·아사의 유닛곡이에요."
-  },
-  {
-    "id": "babymonster_m07",
-    "category": "앨범",
-    "text": "다음 중 정규 1집 'DRIP'에 수록되지 않은 곡은?",
-    "options": [
-      "SHEESH",
-      "BILLIONAIRE",
-      "Love, Maybe",
-      "Love In My Heart"
-    ],
-    "answer": "SHEESH",
-    "explanation": "'SHEESH'는 미니 1집 'BABYMONS7ER' 타이틀곡이에요."
-  },
-  {
-    "id": "babymonster_m08",
-    "category": "앨범",
-    "text": "다음 중 미니 2집 'WE GO UP'에 수록된 곡은?",
-    "options": [
-      "SUPA DUPA LUV",
-      "BILLIONAIRE",
-      "LIKE THAT",
-      "Love In My Heart"
-    ],
-    "answer": "SUPA DUPA LUV",
-    "explanation": "'WE GO UP'에는 WE GO UP, PSYCHO, SUPA DUPA LUV, WILD가 실렸어요."
-  },
-  {
-    "id": "babymonster_m09",
-    "category": "활동",
-    "text": "첫 월드투어 'HELLO MONSTERS'의 서울 공연이 열린 곳은?",
-    "options": [
-      "KSPO DOME",
-      "고척스카이돔",
-      "올림픽홀",
-      "인스파이어 아레나"
-    ],
-    "answer": "KSPO DOME",
-    "explanation": "2025년 1월 25~26일 KSPO DOME에서 투어가 시작됐어요."
-  },
-  {
-    "id": "babymonster_m10",
-    "category": "활동",
-    "text": "베이비몬스터가 2025~2026년 연 팬콘서트 투어의 이름은?",
-    "options": [
-      "LOVE MONSTERS",
-      "HELLO MONSTERS",
-      "BAEMON PARTY",
-      "MONSTIEZ DAY"
-    ],
-    "answer": "LOVE MONSTERS",
-    "explanation": "팬콘서트 투어 이름은 'LOVE MONSTERS'예요."
-  },
-  {
-    "id": "babymonster_m11",
-    "category": "노래",
-    "text": "2026년 6월 8일 발매된 베이비몬스터의 서머 디지털 싱글은?",
-    "options": [
-      "SUGAR HONEY ICE TEA",
-      "HOT SAUCE",
-      "DESERVE",
-      "FOREVER"
-    ],
-    "answer": "SUGAR HONEY ICE TEA",
-    "explanation": "'SUGAR HONEY ICE TEA'는 2026년 6월 8일 나왔어요."
-  },
-  {
-    "id": "babymonster_m12",
-    "category": "노래",
-    "text": "2026년 10월 발매된 베이비몬스터의 팝 발라드 디지털 싱글은?",
-    "options": [
-      "DESERVE",
-      "SUGAR HONEY ICE TEA",
-      "Stuck In The Middle",
-      "HOT SAUCE"
-    ],
-    "answer": "DESERVE",
-    "explanation": "'DESERVE'는 2026년 10월 23일 발매된 팝 발라드예요."
-  },
-  {
     "id": "babymonster_m14",
     "category": "기록",
     "text": "베이비몬스터가 2024년 1월 열린 써클차트 뮤직 어워즈 2023에서 받은 상은?",
@@ -631,83 +423,5 @@
     ],
     "answer": "올해의 신인상",
     "explanation": "써클차트 뮤직 어워즈 2023에서 올해의 신인상을 받았어요."
-  },
-  {
-    "id": "babymonster_m15",
-    "category": "활동",
-    "text": "베이비몬스터가 2026년 9월 데뷔 후 처음으로 공연한 일본 돔은?",
-    "options": [
-      "교세라 돔 오사카",
-      "도쿄 돔",
-      "반테린 돔 나고야",
-      "미즈호 페이페이 돔 후쿠오카"
-    ],
-    "answer": "교세라 돔 오사카",
-    "explanation": "2026년 9월 22~23일 교세라 돔 오사카에서 첫 돔 공연을 열었어요."
-  },
-  {
-    "id": "babymonster_m16",
-    "category": "멤버",
-    "text": "베이비몬스터 맏언니 루카가 태어난 해는?",
-    "options": [
-      "2001년",
-      "2002년",
-      "2003년",
-      "2004년"
-    ],
-    "answer": "2002년",
-    "explanation": "루카는 2002년 3월 20일생이에요."
-  },
-  {
-    "id": "babymonster_m17",
-    "category": "멤버",
-    "text": "베이비몬스터 막내 치키타가 태어난 해는?",
-    "options": [
-      "2007년",
-      "2008년",
-      "2009년",
-      "2010년"
-    ],
-    "answer": "2009년",
-    "explanation": "치키타는 2009년 2월 17일생이에요."
-  },
-  {
-    "id": "babymonster_m18",
-    "category": "데뷔",
-    "text": "2022년 12월 30일 YG가 베이비몬스터를 처음 예고한 포스터의 문구는?",
-    "options": [
-      "YG NEXT MOVEMENT",
-      "YG NEW GENERATION",
-      "WHO'S NEXT?",
-      "YG TREASURE BOX"
-    ],
-    "answer": "YG NEXT MOVEMENT",
-    "explanation": "일곱 실루엣이 담긴 'YG NEXT MOVEMENT' 포스터로 처음 예고됐어요."
-  },
-  {
-    "id": "babymonster_m19",
-    "category": "활동",
-    "text": "베이비몬스터가 2024년 8월 처음 출연한 해외 음악 페스티벌은?",
-    "options": [
-      "서머소닉",
-      "후지 록 페스티벌",
-      "록 인 재팬",
-      "롤라팔루자"
-    ],
-    "answer": "서머소닉",
-    "explanation": "2024년 8월 18일 일본 '서머소닉 2024'에 출연했어요."
-  },
-  {
-    "id": "babymonster_m20",
-    "category": "노래",
-    "text": "2025년 5월 공개된 베이비몬스터의 일본 첫 오리지널 곡은?",
-    "options": [
-      "Ghost",
-      "Monster",
-      "Tokyo Night",
-      "Sakura"
-    ],
-    "answer": "Ghost",
-    "explanation": "'Ghost'는 일본 실사 영화 '見える子ちゃん'의 주제가예요."
   }
 ]

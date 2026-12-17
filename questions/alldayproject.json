@@ -1,18 +1,5 @@
 [
   {
-    "id": "alldayproject_q01",
-    "category": "데뷔",
-    "text": "올데이 프로젝트가 정식 데뷔한 날짜는?",
-    "options": [
-      "2025년 6월 23일",
-      "2025년 6월 9일",
-      "2025년 7월 3일",
-      "2025년 5월 23일"
-    ],
-    "answer": "2025년 6월 23일",
-    "explanation": "2025년 6월 23일 데뷔 싱글 'FAMOUS'를 발매하며 정식 데뷔했다."
-  },
-  {
     "id": "alldayproject_q02",
     "category": "데뷔",
     "text": "올데이 프로젝트의 데뷔 음반 제목은?",
@@ -50,19 +37,6 @@
     ],
     "answer": "WICKED",
     "explanation": "데뷔 싱글 'FAMOUS'는 'FAMOUS'와 'WICKED' 더블 타이틀로 구성됐다."
-  },
-  {
-    "id": "alldayproject_q05",
-    "category": "노래",
-    "text": "데뷔곡 'WICKED'의 바탕이 된 장르는?",
-    "options": [
-      "브라질리언 펑크",
-      "레게톤",
-      "보사노바",
-      "컨트리"
-    ],
-    "answer": "브라질리언 펑크",
-    "explanation": "'WICKED'는 브라질리언 펑크를 바탕으로 한 팝/댄스 곡으로 소개됐다."
   },
   {
     "id": "alldayproject_q06",
@@ -182,19 +156,6 @@
     "explanation": "데뷔곡 'FAMOUS'로 엠카운트다운 1위를 차지했다."
   },
   {
-    "id": "alldayproject_q16",
-    "category": "기록",
-    "text": "올데이 프로젝트가 엠카운트다운 첫 1위 때 경쟁해 이긴 그룹은?",
-    "options": [
-      "에스파",
-      "아이브",
-      "뉴진스",
-      "르세라핌"
-    ],
-    "answer": "에스파",
-    "explanation": "2025년 7월 3일 엠카운트다운에서 에스파를 꺾고 1위를 했다."
-  },
-  {
     "id": "alldayproject_q19",
     "category": "멤버",
     "text": "올데이 프로젝트의 막내는?",
@@ -260,19 +221,6 @@
     "explanation": "우찬(조우찬)은 2017년 '쇼미더머니6'에 초등학생으로 참가해 최연소 본선 진출자가 됐다."
   },
   {
-    "id": "alldayproject_q24",
-    "category": "멤버",
-    "text": "우찬이 데뷔 전 '트레이니 A'로 연습했던 회사는?",
-    "options": [
-      "빅히트 뮤직",
-      "SM엔터테인먼트",
-      "JYP엔터테인먼트",
-      "스타쉽엔터테인먼트"
-    ],
-    "answer": "빅히트 뮤직",
-    "explanation": "우찬은 빅히트 뮤직의 연습생 팀 '트레이니 A' 멤버였다."
-  },
-  {
     "id": "alldayproject_q25",
     "category": "멤버",
     "text": "미국 캘리포니아 출신의 한국계 미국인 멤버는?",
@@ -299,19 +247,6 @@
     "explanation": "베일리는 데뷔 전 K팝 안무가로 활동했다."
   },
   {
-    "id": "alldayproject_q27",
-    "category": "멤버",
-    "text": "베일리가 데뷔 전 안무를 만든 레드벨벳의 곡은?",
-    "options": [
-      "Psycho",
-      "빨간 맛",
-      "Feel My Rhythm",
-      "Russian Roulette"
-    ],
-    "answer": "Psycho",
-    "explanation": "베일리는 레드벨벳 'Psycho' 안무 제작에 참여했다."
-  },
-  {
     "id": "alldayproject_q28",
     "category": "멤버",
     "text": "베일리가 데뷔 전 안무 제작에 참여한 에스파의 곡은?",
@@ -325,32 +260,6 @@
     "explanation": "베일리는 에스파 'Savage' 안무 제작에 참여했다."
   },
   {
-    "id": "alldayproject_q29",
-    "category": "멤버",
-    "text": "베일리가 어린 시절 댄스팀으로 출연한 미국 오디션 프로그램은?",
-    "options": [
-      "America's Got Talent",
-      "American Idol",
-      "The Voice",
-      "X Factor"
-    ],
-    "answer": "America's Got Talent",
-    "explanation": "베일리는 어린 시절 댄스팀 Buns & Roses로 'America's Got Talent' 시즌 9에 출연했다."
-  },
-  {
-    "id": "alldayproject_q30",
-    "category": "멤버",
-    "text": "베일리가 안무에 참여한 리그 오브 레전드 가상 그룹 K/DA의 데뷔곡은?",
-    "options": [
-      "POP/STARS",
-      "MORE",
-      "DRUM GO DUM",
-      "VILLAIN"
-    ],
-    "answer": "POP/STARS",
-    "explanation": "베일리는 2018년 K/DA 'POP/STARS' 안무를 만든 댄서 중 한 명이다."
-  },
-  {
     "id": "alldayproject_q32",
     "category": "멤버",
     "text": "데뷔 전 현대무용가이자 모델로 활동한 남자 멤버는?",
@@ -362,32 +271,6 @@
     ],
     "answer": "타잔",
     "explanation": "타잔은 현대무용을 전공한 무용수이자 모델 출신이다."
-  },
-  {
-    "id": "alldayproject_q33",
-    "category": "멤버",
-    "text": "타잔이 데뷔 전 출연한 뉴진스의 뮤직비디오는?",
-    "options": [
-      "Supernatural",
-      "Ditto",
-      "Hype Boy",
-      "OMG"
-    ],
-    "answer": "Supernatural",
-    "explanation": "타잔은 뉴진스 'Supernatural' 뮤직비디오에 출연해 화제가 됐다."
-  },
-  {
-    "id": "alldayproject_q34",
-    "category": "멤버",
-    "text": "타잔이 데뷔 전 뮤직비디오에 출연한 (여자)아이들의 곡은?",
-    "options": [
-      "I DO",
-      "퀸카",
-      "TOMBOY",
-      "Nxde"
-    ],
-    "answer": "I DO",
-    "explanation": "타잔은 (여자)아이들 'I DO' 뮤직비디오에도 출연했다."
   },
   {
     "id": "alldayproject_q36",
@@ -468,19 +351,6 @@
     "explanation": "첫 EP는 그룹 이름을 딴 'ALLDAY PROJECT'다."
   },
   {
-    "id": "alldayproject_q43",
-    "category": "앨범",
-    "text": "첫 미니앨범 'ALLDAY PROJECT'가 발매된 시기는?",
-    "options": [
-      "2025년 12월",
-      "2025년 9월",
-      "2026년 3월",
-      "2025년 8월"
-    ],
-    "answer": "2025년 12월",
-    "explanation": "첫 EP는 2025년 12월 8일 발매됐다."
-  },
-  {
     "id": "alldayproject_q44",
     "category": "노래",
     "text": "첫 미니앨범에서 'ONE MORE TIME'과 함께 타이틀곡이었던 곡은?",
@@ -492,123 +362,6 @@
     ],
     "answer": "LOOK AT ME",
     "explanation": "첫 EP는 'ONE MORE TIME'과 'LOOK AT ME' 더블 타이틀이다."
-  },
-  {
-    "id": "alldayproject_q45",
-    "category": "앨범",
-    "text": "첫 미니앨범 'ALLDAY PROJECT'의 수록곡 수는?",
-    "options": [
-      "6곡",
-      "4곡",
-      "5곡",
-      "8곡"
-    ],
-    "answer": "6곡",
-    "explanation": "ONE MORE TIME, LOOK AT ME, YOU AND I, WHERE YOU AT, HOT, MEDUSA 6곡이 실렸다."
-  },
-  {
-    "id": "alldayproject_q46",
-    "category": "활동",
-    "text": "첫 미니앨범의 유닛곡 'WHERE YOU AT'을 부른 두 멤버는?",
-    "options": [
-      "애니·우찬",
-      "타잔·베일리",
-      "영서·애니",
-      "우찬·타잔"
-    ],
-    "answer": "애니·우찬",
-    "explanation": "'WHERE YOU AT'은 애니와 우찬의 유닛곡이다."
-  },
-  {
-    "id": "alldayproject_q47",
-    "category": "활동",
-    "text": "첫 미니앨범의 유닛곡 'HOT'을 부른 두 멤버는?",
-    "options": [
-      "타잔·베일리",
-      "애니·우찬",
-      "영서·베일리",
-      "우찬·영서"
-    ],
-    "answer": "타잔·베일리",
-    "explanation": "'HOT'은 타잔과 베일리의 유닛곡이다."
-  },
-  {
-    "id": "alldayproject_q48",
-    "category": "활동",
-    "text": "첫 미니앨범에 실린 타잔의 솔로곡은?",
-    "options": [
-      "MEDUSA",
-      "HOT",
-      "YOU AND I",
-      "UP ALL NIGHT"
-    ],
-    "answer": "MEDUSA",
-    "explanation": "'MEDUSA'는 첫 EP에 실린 타잔의 솔로곡이다."
-  },
-  {
-    "id": "alldayproject_q50",
-    "category": "활동",
-    "text": "올데이 프로젝트가 2026년 3월 협업 곡 'I DON'T BARGAIN'을 낸 게임은?",
-    "options": [
-      "배틀그라운드",
-      "리그 오브 레전드",
-      "메이플스토리",
-      "오버워치"
-    ],
-    "answer": "배틀그라운드",
-    "explanation": "크래프톤 '배틀그라운드' 9주년 기념 협업 곡이다."
-  },
-  {
-    "id": "alldayproject_q51",
-    "category": "활동",
-    "text": "배틀그라운드 9주년 기념으로 발표한 협업 곡의 제목은?",
-    "options": [
-      "I DON'T BARGAIN",
-      "NO LIMIT",
-      "TALK",
-      "ONE MORE TIME"
-    ],
-    "answer": "I DON'T BARGAIN",
-    "explanation": "2026년 3월 10일 배틀그라운드 협업 곡 'I DON'T BARGAIN'과 뮤직비디오를 공개했다."
-  },
-  {
-    "id": "alldayproject_q52",
-    "category": "앨범",
-    "text": "올데이 프로젝트가 2026년 9월 발매한 두 번째 미니앨범 제목은?",
-    "options": [
-      "CRASH",
-      "TALK",
-      "DAY ONE",
-      "WICKED"
-    ],
-    "answer": "CRASH",
-    "explanation": "2026년 9월 28일 두 번째 EP 'CRASH'를 발매했다."
-  },
-  {
-    "id": "alldayproject_q53",
-    "category": "앨범",
-    "text": "두 번째 미니앨범 'CRASH'의 수록곡 수는?",
-    "options": [
-      "5곡",
-      "6곡",
-      "4곡",
-      "8곡"
-    ],
-    "answer": "5곡",
-    "explanation": "TALK, CRASH, DO IT LIKE THIS, NO LIMIT, UP ALL NIGHT 5곡이 실렸다."
-  },
-  {
-    "id": "alldayproject_q54",
-    "category": "앨범",
-    "text": "두 번째 미니앨범 'CRASH'의 수록곡이 아닌 것은?",
-    "options": [
-      "YOU AND I",
-      "TALK",
-      "NO LIMIT",
-      "UP ALL NIGHT"
-    ],
-    "answer": "YOU AND I",
-    "explanation": "'YOU AND I'는 첫 EP 수록곡이다."
   },
   {
     "id": "alldayproject_q55",
@@ -635,45 +388,6 @@
     ],
     "answer": "브레이크스루 아티스트",
     "explanation": "2025년 11월 29일 홍콩 카이탁 스타디움에서 열린 MAMA에서 '브레이크스루 아티스트'를 받았다."
-  },
-  {
-    "id": "alldayproject_q57",
-    "category": "수상",
-    "text": "올데이 프로젝트가 데뷔 5개월 만에 신인상과 대상(그랜드 아너스 초이스)을 함께 받은 시상식은?",
-    "options": [
-      "2025 KGMA",
-      "2025 MAMA",
-      "2025 AAA",
-      "2025 MMA"
-    ],
-    "answer": "2025 KGMA",
-    "explanation": "2025년 11월 '코리아 그랜드 뮤직 어워즈'에서 IS 라이징 스타와 그랜드 아너스 초이스를 받았다."
-  },
-  {
-    "id": "alldayproject_q58",
-    "category": "수상",
-    "text": "올데이 프로젝트가 신인상과 디지털 음원 부문 본상을 함께 받은 제40회 골든디스크어워즈가 열린 곳은?",
-    "options": [
-      "타이베이돔",
-      "고척스카이돔",
-      "도쿄돔",
-      "카이탁 스타디움"
-    ],
-    "answer": "타이베이돔",
-    "explanation": "2026년 1월 대만 타이베이돔에서 열린 제40회 골든디스크어워즈에서 신인상과 디지털 본상을 받았다."
-  },
-  {
-    "id": "alldayproject_q61",
-    "category": "활동",
-    "text": "올데이 프로젝트가 2025년 7월 출연해 숙소 생활을 처음 공개한 MBC 예능은?",
-    "options": [
-      "전지적 참견 시점",
-      "나 혼자 산다",
-      "놀면 뭐하니?",
-      "라디오스타"
-    ],
-    "answer": "전지적 참견 시점",
-    "explanation": "2025년 7월 26일 MBC '전지적 참견 시점'에서 완전체 숙소 생활을 공개했다."
   },
   {
     "id": "alldayproject_a01",

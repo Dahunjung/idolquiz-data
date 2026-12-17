@@ -190,19 +190,6 @@
     "explanation": "태산의 본명은 한동민이에요."
   },
   {
-    "id": "boynextdoor_n04",
-    "category": "멤버",
-    "text": "보이넥스트도어 이한의 본명은?",
-    "options": [
-      "김동현",
-      "한동민",
-      "김운학",
-      "이상혁"
-    ],
-    "answer": "김동현",
-    "explanation": "이한의 본명은 김동현이에요."
-  },
-  {
     "id": "boynextdoor_n05",
     "category": "멤버",
     "text": "보이넥스트도어 리우의 본명은?",
@@ -214,19 +201,6 @@
     ],
     "answer": "이상혁",
     "explanation": "리우의 본명은 이상혁이에요."
-  },
-  {
-    "id": "boynextdoor_n06",
-    "category": "데뷔",
-    "text": "보이넥스트도어의 데뷔 날짜는?",
-    "options": [
-      "2023년 5월 30일",
-      "2023년 7월 10일",
-      "2023년 9월 4일",
-      "2023년 3월 27일"
-    ],
-    "answer": "2023년 5월 30일",
-    "explanation": "보이넥스트도어는 2023년 5월 30일 싱글 《WHO!》로 데뷔했어요."
   },
   {
     "id": "boynextdoor_n07",
@@ -320,32 +294,6 @@
     "explanation": "2025년 10월 20일 발매된 《The Action》의 타이틀곡은 'Hollywood Action'이에요."
   },
   {
-    "id": "boynextdoor_n14",
-    "category": "앨범",
-    "text": "보이넥스트도어의 첫 정규 앨범(2026년 6월) 이름은?",
-    "options": [
-      "HOME",
-      "No Genre",
-      "The Action",
-      "WHO!"
-    ],
-    "answer": "HOME",
-    "explanation": "2026년 6월 8일 첫 정규 앨범 《HOME》을 발매했어요."
-  },
-  {
-    "id": "boynextdoor_n15",
-    "category": "노래",
-    "text": "보이넥스트도어 정규 1집 《HOME》의 타이틀곡은?",
-    "options": [
-      "VIRAL",
-      "Hollywood Action",
-      "I Feel Good",
-      "Nice Guy"
-    ],
-    "answer": "VIRAL",
-    "explanation": "정규 1집 《HOME》의 타이틀곡은 'VIRAL'이에요."
-  },
-  {
     "id": "boynextdoor_n16",
     "category": "기록",
     "text": "보이넥스트도어가 데뷔 후 처음 음악방송 1위를 한 프로그램은?",
@@ -383,58 +331,6 @@
     ],
     "answer": "No Genre",
     "explanation": "《No Genre》는 한터차트 기준 첫 주 약 116만 장으로 첫 초동 밀리언셀러가 됐어요."
-  },
-  {
-    "id": "boynextdoor_n19",
-    "category": "활동",
-    "text": "보이넥스트도어의 일본 데뷔 싱글 제목은?",
-    "options": [
-      "AND,",
-      "BOYLIFE",
-      "Boom Boom Boom",
-      "SAY CHEESE"
-    ],
-    "answer": "AND,",
-    "explanation": "2024년 7월 10일 일본 싱글 《AND,》로 일본에 데뷔했어요."
-  },
-  {
-    "id": "boynextdoor_n20",
-    "category": "노래",
-    "text": "보이넥스트도어가 부른 네이버 웹툰 '가비지타임' OST는?",
-    "options": [
-      "Fadeaway",
-      "Lucky Charm",
-      "Serenade",
-      "Crying"
-    ],
-    "answer": "Fadeaway",
-    "explanation": "2023년 11월 공개된 'Fadeaway'는 웹툰 가비지타임 완결 기념 OST예요."
-  },
-  {
-    "id": "boynextdoor_n21",
-    "category": "노래",
-    "text": "보이넥스트도어가 부른 JTBC 드라마 '낮과 밤이 다른 그녀' OST는?",
-    "options": [
-      "Lucky Charm",
-      "Fadeaway",
-      "Nice Guy",
-      "오늘만 I LOVE YOU"
-    ],
-    "answer": "Lucky Charm",
-    "explanation": "'Lucky Charm'은 2024년 6월 공개된 '낮과 밤이 다른 그녀' OST예요."
-  },
-  {
-    "id": "boynextdoor_n22",
-    "category": "노래",
-    "text": "보이넥스트도어가 2025년 1월 발매한 디지털 싱글은?",
-    "options": [
-      "오늘만 I LOVE YOU",
-      "부모님 관람불가",
-      "Hollywood Action",
-      "VIRAL"
-    ],
-    "answer": "오늘만 I LOVE YOU",
-    "explanation": "'오늘만 I LOVE YOU'는 2025년 1월 6일 발매된 디지털 싱글이에요."
   },
   {
     "id": "boynextdoor_n23",
@@ -476,162 +372,6 @@
     "explanation": "명재현은 2024~2025년 엠카운트다운 MC로 활동했어요."
   },
   {
-    "id": "boynextdoor_m01",
-    "category": "노래",
-    "text": "보이넥스트도어 데뷔 싱글 《WHO!》의 곡 중 가장 먼저(2023년 5월 23일) 공개된 곡은?",
-    "options": [
-      "돌아버리겠다",
-      "One and Only",
-      "Serenade",
-      "뭣 같아"
-    ],
-    "answer": "돌아버리겠다",
-    "explanation": "'돌아버리겠다(But I Like You)'가 5월 23일, 'One and Only'가 5월 26일에 먼저 공개됐어요."
-  },
-  {
-    "id": "boynextdoor_m02",
-    "category": "앨범",
-    "text": "보이넥스트도어 데뷔 싱글 《WHO!》에 실린 곡은 모두 타이틀곡이었어요. 몇 곡일까요?",
-    "options": [
-      "2곡",
-      "3곡",
-      "4곡",
-      "5곡"
-    ],
-    "answer": "3곡",
-    "explanation": "《WHO!》는 '돌아버리겠다', 'One and Only', 'Serenade' 세 곡 모두 타이틀곡인 트리플 타이틀 앨범이에요."
-  },
-  {
-    "id": "boynextdoor_m03",
-    "category": "멤버",
-    "text": "보이넥스트도어 데뷔곡 '돌아버리겠다'의 작사·작곡에 참여한 멤버 세 명은?",
-    "options": [
-      "명재현·태산·운학",
-      "성호·리우·이한",
-      "명재현·리우·이한",
-      "태산·성호·운학"
-    ],
-    "answer": "명재현·태산·운학",
-    "explanation": "'돌아버리겠다'에는 명재현, 태산, 운학이 작사·작곡으로 참여했어요."
-  },
-  {
-    "id": "boynextdoor_m04",
-    "category": "기록",
-    "text": "보이넥스트도어가 '뭣 같아'로 더 쇼 1위를 한 다음 날(2023년 9월) 또 1위를 한 음악방송은?",
-    "options": [
-      "쇼 챔피언",
-      "엠카운트다운",
-      "뮤직뱅크",
-      "인기가요"
-    ],
-    "answer": "쇼 챔피언",
-    "explanation": "더 쇼 1위 다음 날 MBC M '쇼! 챔피언'에서도 '뭣 같아'로 1위를 차지했어요."
-  },
-  {
-    "id": "boynextdoor_m05",
-    "category": "노래",
-    "text": "보이넥스트도어가 2025년 3월 네이버 웹툰 '소녀의 세계' OST로 다시 부른 곡은?",
-    "options": [
-      "이렇게 좋아해 본 적이 없어요",
-      "Fadeaway",
-      "Lucky Charm",
-      "오늘만 I LOVE YOU"
-    ],
-    "answer": "이렇게 좋아해 본 적이 없어요",
-    "explanation": "'이렇게 좋아해 본 적이 없어요'는 2025년 3월 14일 발매된 '소녀의 세계' OST예요."
-  },
-  {
-    "id": "boynextdoor_m06",
-    "category": "노래",
-    "text": "보이넥스트도어가 리메이크한 '이렇게 좋아해 본 적이 없어요'(2021년 원곡)를 처음 부른 가수는?",
-    "options": [
-      "치즈(CHEEZE)",
-      "볼빨간사춘기",
-      "10cm",
-      "백예린"
-    ],
-    "answer": "치즈(CHEEZE)",
-    "explanation": "원곡은 2021년 치즈(CHEEZE)가 부른 '소녀의 세계' 컬래버 OST예요."
-  },
-  {
-    "id": "boynextdoor_m07",
-    "category": "활동",
-    "text": "보이넥스트도어가 2025년 11월 '톰과 제리' 85주년을 기념해 발표한 협업곡은?",
-    "options": [
-      "SAY CHEESE!",
-      "Count to Love",
-      "Good Day",
-      "Boom Boom Boom"
-    ],
-    "answer": "SAY CHEESE!",
-    "explanation": "'SAY CHEESE!'는 '톰과 제리' 85주년을 기념해 2025년 11월 일본에서 공개된 디지털 싱글이에요."
-  },
-  {
-    "id": "boynextdoor_m08",
-    "category": "활동",
-    "text": "보이넥스트도어의 데뷔 첫 단독 콘서트(2024년 12월)가 열린 곳은?",
-    "options": [
-      "인스파이어 아레나",
-      "KSPO DOME",
-      "고척스카이돔",
-      "블루스퀘어"
-    ],
-    "answer": "인스파이어 아레나",
-    "explanation": "첫 투어 서울권 공연은 2024년 12월 14~15일 인천 인스파이어 아레나에서 열렸어요."
-  },
-  {
-    "id": "boynextdoor_m09",
-    "category": "활동",
-    "text": "보이넥스트도어가 데뷔 1주년 무렵인 2024년 6월 올림픽홀에서 연 첫 팬미팅 이름은?",
-    "options": [
-      "ONEDOORful Day",
-      "KNOCK ON",
-      "BOYNEXTDOOR TONIGHT",
-      "Fun Next Door"
-    ],
-    "answer": "ONEDOORful Day",
-    "explanation": "첫 팬미팅 'ONEDOORful Day'는 2024년 6월 1~2일 올림픽공원 올림픽홀에서 열렸어요."
-  },
-  {
-    "id": "boynextdoor_m10",
-    "category": "데뷔",
-    "text": "보이넥스트도어가 데뷔 당일(2023년 5월 30일) 선보인 데뷔 쇼의 이름은?",
-    "options": [
-      "BOYNEXTDOOR TONIGHT",
-      "BOYNEXTDOOR SHOWCON",
-      "KNOCK ON",
-      "ONEDOOR DAY"
-    ],
-    "answer": "BOYNEXTDOOR TONIGHT",
-    "explanation": "데뷔 쇼 'BOYNEXTDOOR TONIGHT'은 2023년 5월 30일 공개됐어요."
-  },
-  {
-    "id": "boynextdoor_m11",
-    "category": "노래",
-    "text": "보이넥스트도어가 정규 1집 《HOME》 발매 전인 2026년 5월에 먼저 공개한 곡은?",
-    "options": [
-      "똑똑똑",
-      "VIRAL",
-      "ANIMAL",
-      "CLICHE"
-    ],
-    "answer": "똑똑똑",
-    "explanation": "'똑똑똑'은 2026년 5월 11일 공개된 정규 1집 《HOME》의 선공개 곡이에요."
-  },
-  {
-    "id": "boynextdoor_m12",
-    "category": "앨범",
-    "text": "보이넥스트도어 정규 1집 리패키지 《HOME: DELUXE》(2026년 9월)의 타이틀곡은?",
-    "options": [
-      "ANIMAL",
-      "VIRAL",
-      "400 Years",
-      "Boom Boom Boom"
-    ],
-    "answer": "ANIMAL",
-    "explanation": "《HOME: DELUXE》는 2026년 9월 28일 타이틀곡 'ANIMAL'과 함께 발매됐어요."
-  },
-  {
     "id": "boynextdoor_m13",
     "category": "기록",
     "text": "보이넥스트도어가 2024 MAMA AWARDS에서 받은 상은?",
@@ -643,19 +383,6 @@
     ],
     "answer": "페이보릿 댄스 퍼포먼스",
     "explanation": "2024 MAMA AWARDS에서 '페이보릿 댄스 퍼포먼스' 부문 상을 받았어요."
-  },
-  {
-    "id": "boynextdoor_m14",
-    "category": "기록",
-    "text": "보이넥스트도어가 2025 KGMA(코리아 그랜드 뮤직 어워즈)에서 받은 생애 첫 대상의 이름은?",
-    "options": [
-      "그랜드 퍼포머",
-      "그랜드 아티스트",
-      "그랜드 송",
-      "그랜드 앨범"
-    ],
-    "answer": "그랜드 퍼포머",
-    "explanation": "2025년 11월 KGMA에서 '2025 그랜드 퍼포머'를 받아 첫 대상을 차지했어요."
   },
   {
     "id": "boynextdoor_m15",
@@ -671,19 +398,6 @@
     "explanation": "운학은 2023년 7월 연준·박지후와 함께 SBS '인기가요' MC로 발탁됐어요."
   },
   {
-    "id": "boynextdoor_m16",
-    "category": "멤버",
-    "text": "보이넥스트도어 태산이 태어난 해는?",
-    "options": [
-      "2003년",
-      "2004년",
-      "2005년",
-      "2006년"
-    ],
-    "answer": "2004년",
-    "explanation": "태산은 2004년생이에요."
-  },
-  {
     "id": "boynextdoor_m17",
     "category": "멤버",
     "text": "다음 중 2003년생이 아닌 보이넥스트도어 멤버는?",
@@ -695,19 +409,6 @@
     ],
     "answer": "이한",
     "explanation": "성호·리우·명재현은 2003년생, 이한은 2004년생이에요."
-  },
-  {
-    "id": "boynextdoor_m18",
-    "category": "앨범",
-    "text": "보이넥스트도어 일본 두 번째 싱글 《BOYLIFE》(2025년 8월)의 리드곡은?",
-    "options": [
-      "Count to Love",
-      "Good Day",
-      "SAY CHEESE!",
-      "AND,"
-    ],
-    "answer": "Count to Love",
-    "explanation": "《BOYLIFE》의 리드곡 'Count to Love'는 오리콘 데일리 싱글 1위에 올랐어요."
   },
   {
     "id": "boynextdoor_m19",

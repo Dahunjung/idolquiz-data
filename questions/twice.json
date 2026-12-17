@@ -72,18 +72,6 @@
     "answer": "Supernova"
   },
   {
-    "id": "twice_g07",
-    "category": "노래",
-    "text": "다음 중 트와이스의 노래는?",
-    "options": [
-      "TT",
-      "Feel My Rhythm",
-      "LOVE ATTACK",
-      "뚜두뚜두 (DDU-DU DDU-DU)"
-    ],
-    "answer": "TT"
-  },
-  {
     "id": "twice_t01",
     "category": "데뷔",
     "text": "트와이스를 탄생시킨 서바이벌 프로그램은?",
@@ -240,19 +228,6 @@
     "explanation": "모모는 교토, 사나는 오사카 출신이에요."
   },
   {
-    "id": "twice_n06",
-    "category": "활동",
-    "text": "트와이스 멤버 중 가장 먼저 솔로 데뷔한 사람은?",
-    "options": [
-      "나연",
-      "지효",
-      "쯔위",
-      "채영"
-    ],
-    "answer": "나연",
-    "explanation": "나연은 2022년 6월 미니앨범 'IM NAYEON'으로 멤버 중 처음 솔로 데뷔했어요."
-  },
-  {
     "id": "twice_n07",
     "category": "노래",
     "text": "나연의 솔로 데뷔곡은?",
@@ -266,19 +241,6 @@
     "explanation": "나연은 2022년 6월 24일 'POP!'으로 솔로 데뷔했어요."
   },
   {
-    "id": "twice_n08",
-    "category": "노래",
-    "text": "지효의 솔로 데뷔곡은?",
-    "options": [
-      "Killin' Me Good",
-      "POP!",
-      "SET ME FREE",
-      "Talk that Talk"
-    ],
-    "answer": "Killin' Me Good",
-    "explanation": "지효는 2023년 8월 미니앨범 'ZONE'의 타이틀곡 'Killin' Me Good'으로 솔로 데뷔했어요."
-  },
-  {
     "id": "twice_n09",
     "category": "기록",
     "text": "트와이스가 처음으로 음악방송 1위를 차지한 곡은?",
@@ -290,19 +252,6 @@
     ],
     "answer": "CHEER UP",
     "explanation": "2016년 5월 5일 엠카운트다운에서 'CHEER UP'으로 첫 1위를 했어요."
-  },
-  {
-    "id": "twice_n10",
-    "category": "데뷔",
-    "text": "트와이스의 데뷔 날짜는?",
-    "options": [
-      "2015년 10월 20일",
-      "2015년 8월 8일",
-      "2016년 4월 25일",
-      "2015년 5월 5일"
-    ],
-    "answer": "2015년 10월 20일",
-    "explanation": "트와이스는 2015년 10월 20일 미니앨범 'THE STORY BEGINS'로 데뷔했어요."
   },
   {
     "id": "twice_n11",
@@ -357,19 +306,6 @@
     "explanation": "2020년 'Eyes wide open'의 타이틀곡은 'I CAN'T STOP ME'예요."
   },
   {
-    "id": "twice_n15",
-    "category": "앨범",
-    "text": "정규 3집 'Formula of Love: O+T=<3'(2021)의 타이틀곡은?",
-    "options": [
-      "SCIENTIST",
-      "Alcohol-Free",
-      "Talk that Talk",
-      "I CAN'T STOP ME"
-    ],
-    "answer": "SCIENTIST",
-    "explanation": "2021년 'Formula of Love'의 타이틀곡은 'SCIENTIST'예요."
-  },
-  {
     "id": "twice_n16",
     "category": "노래",
     "text": "트와이스가 2021년에 발표한 첫 영어 싱글은?",
@@ -396,110 +332,6 @@
     "explanation": "2017년 6월 28일 일본 베스트 앨범 '#TWICE'로 일본에 데뷔했어요."
   },
   {
-    "id": "twice_n18",
-    "category": "노래",
-    "text": "트와이스의 일본 첫 싱글은?",
-    "options": [
-      "One More Time",
-      "Candy Pop",
-      "Wake Me Up",
-      "BDZ"
-    ],
-    "answer": "One More Time",
-    "explanation": "2017년 10월 18일 일본 첫 싱글 'One More Time'을 발매했어요."
-  },
-  {
-    "id": "twice_n19",
-    "category": "그룹",
-    "text": "트와이스의 공식 컬러 두 가지는?",
-    "options": [
-      "애프리콧 & 네온 마젠타",
-      "핑크 & 블랙",
-      "퍼플 & 실버",
-      "민트 & 코랄"
-    ],
-    "answer": "애프리콧 & 네온 마젠타",
-    "explanation": "JYP는 애프리콧(PANTONE 712C)과 네온 마젠타(PANTONE 812C)를 공식 컬러로 발표했어요."
-  },
-  {
-    "id": "twice_n20",
-    "category": "그룹",
-    "text": "트와이스 공식 응원봉의 이름은?",
-    "options": [
-      "캔디봉",
-      "뿅망치봉",
-      "아이해봉",
-      "원스봉"
-    ],
-    "answer": "캔디봉",
-    "explanation": "트와이스 공식 응원봉은 '캔디봉(CANDYBONG)'이에요."
-  },
-  {
-    "id": "twice_n21",
-    "category": "활동",
-    "text": "유닛 MISAMO가 2023년 일본에서 발표한 데뷔 미니앨범은?",
-    "options": [
-      "Masterpiece",
-      "HAUTE COUTURE",
-      "Do Not Touch",
-      "Marshmallow"
-    ],
-    "answer": "Masterpiece",
-    "explanation": "MISAMO는 2023년 7월 26일 미니앨범 'Masterpiece'로 일본에서 데뷔했어요 (타이틀곡 'Do Not Touch')."
-  },
-  {
-    "id": "twice_n22",
-    "category": "앨범",
-    "text": "미니앨범 'BETWEEN 1&2'(2022)의 타이틀곡은?",
-    "options": [
-      "Talk that Talk",
-      "SET ME FREE",
-      "ONE SPARK",
-      "SCIENTIST"
-    ],
-    "answer": "Talk that Talk",
-    "explanation": "2022년 'BETWEEN 1&2'의 타이틀곡은 'Talk that Talk'예요."
-  },
-  {
-    "id": "twice_n23",
-    "category": "앨범",
-    "text": "미니앨범 'READY TO BE'(2023)의 타이틀곡은?",
-    "options": [
-      "SET ME FREE",
-      "Talk that Talk",
-      "ONE SPARK",
-      "Strategy"
-    ],
-    "answer": "SET ME FREE",
-    "explanation": "2023년 'READY TO BE'의 타이틀곡은 'SET ME FREE'예요."
-  },
-  {
-    "id": "twice_n24",
-    "category": "기록",
-    "text": "트와이스가 2025년 K팝 걸그룹 최초로 헤드라이너를 맡은 미국 음악 페스티벌은?",
-    "options": [
-      "롤라팔루자",
-      "코첼라",
-      "거버너스 볼",
-      "글래스턴베리"
-    ],
-    "answer": "롤라팔루자",
-    "explanation": "2025년 8월 2일 롤라팔루자 시카고에서 K팝 걸그룹 최초로 헤드라이너를 맡았어요."
-  },
-  {
-    "id": "twice_n25",
-    "category": "활동",
-    "text": "영화 '케이팝 데몬 헌터스'의 엔딩 크레디트 버전 'TAKEDOWN'을 부른 트와이스 멤버는?",
-    "options": [
-      "정연·지효·채영",
-      "나연·사나·다현",
-      "모모·미나·쯔위",
-      "지효·나연·사나"
-    ],
-    "answer": "정연·지효·채영",
-    "explanation": "정연, 지효, 채영이 'TAKEDOWN' 엔딩 크레디트 버전을 불렀어요."
-  },
-  {
     "id": "twice_m01",
     "category": "데뷔",
     "text": "SIXTEEN이 끝난 뒤 박진영이 직접 트와이스에 추가로 합류시킨 멤버는?",
@@ -511,19 +343,6 @@
     ],
     "answer": "모모",
     "explanation": "모모는 SIXTEEN에서 탈락했지만 박진영이 직접 합류시켰어요."
-  },
-  {
-    "id": "twice_m02",
-    "category": "활동",
-    "text": "트와이스의 첫 단독 콘서트 투어 이름은?",
-    "options": [
-      "TWICELAND",
-      "TWICELIGHTS",
-      "READY TO BE",
-      "III"
-    ],
-    "answer": "TWICELAND",
-    "explanation": "트와이스의 첫 투어는 2017년 2월 서울에서 시작한 'TWICELAND'예요."
   },
   {
     "id": "twice_m03",
@@ -552,58 +371,6 @@
     "explanation": "'Merry & Happy'의 타이틀곡은 'Heart Shaker'예요."
   },
   {
-    "id": "twice_m05",
-    "category": "노래",
-    "text": "미니앨범 'Taste of Love'(2021)의 타이틀곡은?",
-    "options": [
-      "Alcohol-Free",
-      "The Feels",
-      "SCIENTIST",
-      "MORE & MORE"
-    ],
-    "answer": "Alcohol-Free",
-    "explanation": "'Taste of Love'의 타이틀곡은 'Alcohol-Free'예요."
-  },
-  {
-    "id": "twice_m06",
-    "category": "노래",
-    "text": "미니앨범 'With YOU-th'(2024)의 타이틀곡은?",
-    "options": [
-      "ONE SPARK",
-      "SET ME FREE",
-      "Strategy",
-      "Talk that Talk"
-    ],
-    "answer": "ONE SPARK",
-    "explanation": "'With YOU-th'의 타이틀곡은 'ONE SPARK'예요."
-  },
-  {
-    "id": "twice_m07",
-    "category": "노래",
-    "text": "트와이스의 'Strategy'(2024)에 피처링한 미국 래퍼는?",
-    "options": [
-      "메건 디 스탤리언",
-      "니키 미나즈",
-      "카디 비",
-      "도자 캣"
-    ],
-    "answer": "메건 디 스탤리언",
-    "explanation": "'Strategy'에는 메건 디 스탤리언이 피처링했어요."
-  },
-  {
-    "id": "twice_m08",
-    "category": "앨범",
-    "text": "트와이스의 첫 일본 정규 앨범 이름은?",
-    "options": [
-      "BDZ",
-      "&TWICE",
-      "Perfect World",
-      "Celebrate"
-    ],
-    "answer": "BDZ",
-    "explanation": "트와이스의 첫 일본 정규 앨범은 2018년 9월에 나온 'BDZ'예요."
-  },
-  {
     "id": "twice_m09",
     "category": "기록",
     "text": "2016년 멜론뮤직어워드와 MAMA에서 '올해의 노래'를 받은 트와이스의 곡은?",
@@ -630,19 +397,6 @@
     "explanation": "트와이스의 첫 월드투어는 2019년 'TWICELIGHTS'예요."
   },
   {
-    "id": "twice_m11",
-    "category": "활동",
-    "text": "2020년 유튜브 오리지널로 공개된 트와이스 다큐멘터리 시리즈는?",
-    "options": [
-      "TWICE: Seize the Light",
-      "TWICE TV",
-      "Light Up the Sky",
-      "Burn the Stage"
-    ],
-    "answer": "TWICE: Seize the Light",
-    "explanation": "2020년 유튜브 오리지널 다큐 'TWICE: Seize the Light'가 공개됐어요."
-  },
-  {
     "id": "twice_m12",
     "category": "멤버",
     "text": "일본 오사카 출신 트와이스 멤버는?",
@@ -667,57 +421,5 @@
     ],
     "answer": "정연",
     "explanation": "배우 공승연은 정연의 친언니예요."
-  },
-  {
-    "id": "twice_m14",
-    "category": "노래",
-    "text": "채영의 솔로 데뷔 앨범 'LIL FANTASY vol.1'(2025)의 타이틀곡은?",
-    "options": [
-      "SHOOT (Firecracker)",
-      "Run Away",
-      "ABCD",
-      "Killin' Me Good"
-    ],
-    "answer": "SHOOT (Firecracker)",
-    "explanation": "'LIL FANTASY vol.1'의 타이틀곡은 'SHOOT (Firecracker)'예요."
-  },
-  {
-    "id": "twice_m15",
-    "category": "앨범",
-    "text": "쯔위가 2024년에 발표한 솔로 데뷔 미니앨범 이름은?",
-    "options": [
-      "abouTZU",
-      "ZONE",
-      "NA",
-      "IM NAYEON"
-    ],
-    "answer": "abouTZU",
-    "explanation": "쯔위는 2024년 9월 미니앨범 'abouTZU'로 솔로 데뷔했어요."
-  },
-  {
-    "id": "twice_m16",
-    "category": "앨범",
-    "text": "지효의 솔로 데뷔곡 'Killin' Me Good'이 실린 첫 미니앨범 이름은?",
-    "options": [
-      "ZONE",
-      "abouTZU",
-      "IM NAYEON",
-      "LIL FANTASY vol.1"
-    ],
-    "answer": "ZONE",
-    "explanation": "지효는 2023년 8월 미니앨범 'ZONE'으로 솔로 데뷔했어요."
-  },
-  {
-    "id": "twice_m17",
-    "category": "활동",
-    "text": "다현이 여주인공을 맡은 2025년 영화(대만 영화 리메이크)는?",
-    "options": [
-      "그 시절, 우리가 좋아했던 소녀",
-      "너의 결혼식",
-      "말할 수 없는 비밀",
-      "20세기 소녀"
-    ],
-    "answer": "그 시절, 우리가 좋아했던 소녀",
-    "explanation": "다현은 2025년 2월 개봉한 '그 시절, 우리가 좋아했던 소녀'에서 여주인공을 맡았어요."
   }
 ]

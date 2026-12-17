@@ -125,19 +125,6 @@
     "explanation": "투어스의 리더는 신유예요."
   },
   {
-    "id": "tws_n02",
-    "category": "멤버",
-    "text": "투어스 신유의 본명은?",
-    "options": [
-      "신정환",
-      "김도훈",
-      "최영재",
-      "한지훈"
-    ],
-    "answer": "신정환",
-    "explanation": "신유의 본명은 신정환이에요."
-  },
-  {
     "id": "tws_n03",
     "category": "멤버",
     "text": "투어스의 막내(2007년생)는?",
@@ -177,32 +164,6 @@
     "explanation": "신유는 2003년 11월 7일생으로 멤버 중 가장 나이가 많아요."
   },
   {
-    "id": "tws_n06",
-    "category": "멤버",
-    "text": "투어스 도훈이 태어난 해는?",
-    "options": [
-      "2005년",
-      "2003년",
-      "2006년",
-      "2007년"
-    ],
-    "answer": "2005년",
-    "explanation": "도훈은 2005년 1월 30일생이에요."
-  },
-  {
-    "id": "tws_n07",
-    "category": "데뷔",
-    "text": "투어스의 데뷔 날짜는?",
-    "options": [
-      "2024년 1월 22일",
-      "2024년 3월 25일",
-      "2023년 11월 7일",
-      "2024년 6월 24일"
-    ],
-    "answer": "2024년 1월 22일",
-    "explanation": "투어스는 2024년 1월 22일 첫 미니앨범으로 데뷔했어요."
-  },
-  {
     "id": "tws_n08",
     "category": "앨범",
     "text": "투어스의 데뷔 미니앨범 이름은?",
@@ -240,19 +201,6 @@
     ],
     "answer": "쇼 챔피언",
     "explanation": "2024년 2월 14일 MBC M '쇼 챔피언'에서 '첫 만남은 계획대로 되지 않아'로 첫 1위를 했어요."
-  },
-  {
-    "id": "tws_n11",
-    "category": "기록",
-    "text": "투어스는 데뷔 며칠 만에 첫 음악방송 1위를 했을까요?",
-    "options": [
-      "23일",
-      "9일",
-      "50일",
-      "100일"
-    ],
-    "answer": "23일",
-    "explanation": "투어스는 데뷔 23일 만인 2024년 2월 14일 첫 1위를 했어요."
   },
   {
     "id": "tws_n12",
@@ -346,19 +294,6 @@
     "explanation": "'OVERDRIVE' 안무를 활용한 '앙탈 챌린지'가 크게 유행했어요."
   },
   {
-    "id": "tws_n19",
-    "category": "앨범",
-    "text": "투어스 미니앨범 《NO TRAGEDY》(2026)의 타이틀곡은?",
-    "options": [
-      "널 따라가 (You, You)",
-      "OVERDRIVE",
-      "다시 만난 오늘",
-      "마지막 축제"
-    ],
-    "answer": "널 따라가 (You, You)",
-    "explanation": "2026년 4월 27일 발매된 《NO TRAGEDY》의 타이틀곡은 '널 따라가 (You, You)'예요."
-  },
-  {
     "id": "tws_n20",
     "category": "활동",
     "text": "투어스의 일본 데뷔 싱글 제목은?",
@@ -424,19 +359,6 @@
     "explanation": "도훈은 2025년 3월부터 2026년 8월까지 음악중심 MC로 활동했어요."
   },
   {
-    "id": "tws_n25",
-    "category": "활동",
-    "text": "2025년 가을 SBS '인기가요' 새 MC로 발탁된 투어스 멤버는?",
-    "options": [
-      "신유",
-      "도훈",
-      "영재",
-      "지훈"
-    ],
-    "answer": "신유",
-    "explanation": "신유는 2025년 9월 IVE 이서, &TEAM 의주와 함께 인기가요 새 MC로 발탁됐어요."
-  },
-  {
     "id": "tws_n26",
     "category": "그룹",
     "text": "투어스가 자신들의 음악 장르를 부르는 이름은?",
@@ -463,97 +385,6 @@
     "explanation": "《TRY WITH US》는 2025년 4월 21일 타이틀곡 '마음 따라 뛰는 건 멋지지 않아?'와 함께 발매됐어요."
   },
   {
-    "id": "tws_m02",
-    "category": "노래",
-    "text": "투어스 타이틀곡 '첫 만남은 계획대로 되지 않아', '내가 S면 넌 나의 N이 되어줘', '마음 따라 뛰는 건 멋지지 않아?'의 제목은 띄어쓰기를 빼면 모두 몇 글자일까요?",
-    "options": [
-      "10글자",
-      "11글자",
-      "12글자",
-      "13글자"
-    ],
-    "answer": "12글자",
-    "explanation": "세 곡 모두 제목이 12글자라 '12글자 제목'이 투어스의 상징처럼 화제가 됐어요."
-  },
-  {
-    "id": "tws_m03",
-    "category": "노래",
-    "text": "투어스가 미니 4집 《play hard》 발매 전에 먼저 공개한 곡은?",
-    "options": [
-      "Head Shoulders Knees Toes",
-      "OVERDRIVE",
-      "Caffeine Rush",
-      "HOT BLUE SHOES"
-    ],
-    "answer": "Head Shoulders Knees Toes",
-    "explanation": "'Head Shoulders Knees Toes'는 2025년 10월 발매된 《play hard》의 선공개 곡이에요."
-  },
-  {
-    "id": "tws_m04",
-    "category": "노래",
-    "text": "투어스 'OVERDRIVE'의 제목은 원래 무엇에서 나오는 소리를 뜻하는 말일까요?",
-    "options": [
-      "전기 기타 앰프",
-      "자동차 엔진",
-      "드럼 머신",
-      "확성기"
-    ],
-    "answer": "전기 기타 앰프",
-    "explanation": "'OVERDRIVE'는 전기 기타 앰프 볼륨을 높였을 때 나오는 뒤틀린 톤을 뜻해요."
-  },
-  {
-    "id": "tws_m05",
-    "category": "앨범",
-    "text": "다음 중 투어스 데뷔 앨범 《Sparkling Blue》의 수록곡이 아닌 것은?",
-    "options": [
-      "unplugged boy",
-      "BFF",
-      "first hooky",
-      "hey! hey!"
-    ],
-    "answer": "hey! hey!",
-    "explanation": "'hey! hey!'는 2024년 6월 《SUMMER BEAT!》의 선공개 곡이에요."
-  },
-  {
-    "id": "tws_m06",
-    "category": "앨범",
-    "text": "투어스 데뷔 앨범 《Sparkling Blue》에는 몇 곡이 실렸을까요?",
-    "options": [
-      "4곡",
-      "5곡",
-      "6곡",
-      "7곡"
-    ],
-    "answer": "5곡",
-    "explanation": "《Sparkling Blue》에는 '첫 만남은 계획대로 되지 않아'를 포함해 5곡이 실렸어요."
-  },
-  {
-    "id": "tws_m07",
-    "category": "앨범",
-    "text": "다음 중 투어스 싱글 1집 《Last Bell》의 수록곡이 아닌 것은?",
-    "options": [
-      "마지막 축제",
-      "너의 이름 (Highlight)",
-      "점 대신 쉼표를 그려 (Comma,)",
-      "Caffeine Rush"
-    ],
-    "answer": "Caffeine Rush",
-    "explanation": "'Caffeine Rush'는 《play hard》 수록곡이고, 《Last Bell》은 '마지막 축제' 등 3곡으로 이루어졌어요."
-  },
-  {
-    "id": "tws_m08",
-    "category": "앨범",
-    "text": "다음 중 투어스 미니 4집 《play hard》의 수록곡이 아닌 것은?",
-    "options": [
-      "HOT BLUE SHOES",
-      "overthinking",
-      "내일이 되어 줄게",
-      "BFF"
-    ],
-    "answer": "BFF",
-    "explanation": "'BFF'는 데뷔 앨범 《Sparkling Blue》 수록곡이에요."
-  },
-  {
     "id": "tws_m09",
     "category": "활동",
     "text": "투어스의 첫 팬미팅(2025년 2월) 이름은?",
@@ -567,58 +398,6 @@
     "explanation": "첫 팬미팅 '42:CLUB'은 2025년 2월 14~16일 서울에서 열렸어요."
   },
   {
-    "id": "tws_m10",
-    "category": "활동",
-    "text": "투어스 첫 팬미팅 '42:CLUB' 서울 공연(2025년 2월)이 열린 곳은?",
-    "options": [
-      "올림픽공원 핸드볼경기장",
-      "KSPO DOME",
-      "잠실실내체육관",
-      "고척스카이돔"
-    ],
-    "answer": "올림픽공원 핸드볼경기장",
-    "explanation": "'42:CLUB IN SEOUL'은 2025년 2월 14~16일 올림픽공원 핸드볼경기장에서 열렸어요."
-  },
-  {
-    "id": "tws_m11",
-    "category": "활동",
-    "text": "투어스가 2024년 11월 브랜드 앰버서더로 발탁된 명품 브랜드는?",
-    "options": [
-      "셀린느",
-      "샤넬",
-      "디올",
-      "루이비통"
-    ],
-    "answer": "셀린느",
-    "explanation": "투어스는 2024년 11월 22일 셀린느 브랜드 앰버서더 발탁 소식을 알렸어요."
-  },
-  {
-    "id": "tws_m12",
-    "category": "노래",
-    "text": "투어스가 부른 JTBC 드라마 '굿보이' OST는?",
-    "options": [
-      "Brand New Day",
-      "hey! hey!",
-      "Uptown Girl",
-      "WE UP"
-    ],
-    "answer": "Brand New Day",
-    "explanation": "'Brand New Day'는 2025년 6월 공개된 '굿보이' OST Part.4예요."
-  },
-  {
-    "id": "tws_m13",
-    "category": "노래",
-    "text": "투어스가 2024년 6월 'THE 시즌즈: 지코의 아티스트'를 통해 공개한 리메이크곡 'Uptown Girl'의 원곡 가수는?",
-    "options": [
-      "빌리 조엘",
-      "엘튼 존",
-      "마이클 잭슨",
-      "퀸"
-    ],
-    "answer": "빌리 조엘",
-    "explanation": "'Uptown Girl'은 1983년 빌리 조엘의 곡으로, 투어스가 2024년 6월 새롭게 편곡해 불렀어요."
-  },
-  {
     "id": "tws_m14",
     "category": "기록",
     "text": "투어스가 2024 MAMA AWARDS에서 '첫 만남은 계획대로 되지 않아'로 받은 상은?",
@@ -630,44 +409,5 @@
     ],
     "answer": "베스트 댄스 퍼포먼스 남자 그룹",
     "explanation": "2024 MAMA에서 신인상과 함께 '첫 만남은 계획대로 되지 않아'로 베스트 댄스 퍼포먼스(남자 그룹)를 받았어요."
-  },
-  {
-    "id": "tws_m15",
-    "category": "기록",
-    "text": "투어스가 2026년 1월 제40회 골든디스크 어워즈에서 받은 상은?",
-    "options": [
-      "베스트 퍼포먼스",
-      "신인상",
-      "디지털 음원 대상",
-      "음반 대상"
-    ],
-    "answer": "베스트 퍼포먼스",
-    "explanation": "제40회 골든디스크 어워즈에서 이즈나와 함께 베스트 퍼포먼스상을 받았어요."
-  },
-  {
-    "id": "tws_m16",
-    "category": "앨범",
-    "text": "투어스 싱글 2집 《TO US》(2026년 11월)의 타이틀곡은?",
-    "options": [
-      "내 이름을 불러줘",
-      "WE UP",
-      "heavy",
-      "마지막 축제"
-    ],
-    "answer": "내 이름을 불러줘",
-    "explanation": "《TO US》는 2026년 11월 2일 타이틀곡 '내 이름을 불러줘'와 함께 발매됐어요."
-  },
-  {
-    "id": "tws_m17",
-    "category": "앨범",
-    "text": "투어스가 2026년 8월 발매한 일본 두 번째 싱글은?",
-    "options": [
-      "SODA SODA",
-      "はじめまして",
-      "Palm Tree",
-      "Brand New Day"
-    ],
-    "answer": "SODA SODA",
-    "explanation": "일본 2nd 싱글 《SODA SODA》는 2026년 8월 4일 발매됐어요."
   }
 ]

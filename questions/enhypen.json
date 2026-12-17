@@ -164,19 +164,6 @@
     "explanation": "2020년 11월 30일 'BORDER : DAY ONE'(타이틀곡 Given-Taken)으로 데뷔했다."
   },
   {
-    "id": "enhypen_n02",
-    "category": "데뷔",
-    "text": "엔하이픈이 데뷔한 달은? (2020년)",
-    "options": [
-      "9월",
-      "10월",
-      "11월",
-      "12월"
-    ],
-    "answer": "11월",
-    "explanation": "엔하이픈은 2020년 11월 30일 데뷔했다."
-  },
-  {
     "id": "enhypen_n03",
     "category": "데뷔",
     "text": "엔하이픈을 결성한 서바이벌 'I-LAND'를 방송한 채널은?",
@@ -229,19 +216,6 @@
     "explanation": "'Drunk-Dazed'는 2021년 'BORDER : CARNIVAL'의 타이틀곡이다."
   },
   {
-    "id": "enhypen_n07",
-    "category": "앨범",
-    "text": "엔하이픈의 첫 정규앨범은?",
-    "options": [
-      "DIMENSION : DILEMMA",
-      "ROMANCE : UNTOLD",
-      "BORDER : CARNIVAL",
-      "DARK BLOOD"
-    ],
-    "answer": "DIMENSION : DILEMMA",
-    "explanation": "첫 정규앨범은 2021년 10월 'DIMENSION : DILEMMA'다."
-  },
-  {
     "id": "enhypen_n08",
     "category": "앨범",
     "text": "정규 1집 'DIMENSION : DILEMMA'의 타이틀곡은?",
@@ -253,19 +227,6 @@
     ],
     "answer": "Tamed-Dashed",
     "explanation": "'DIMENSION : DILEMMA'의 타이틀곡은 'Tamed-Dashed'다."
-  },
-  {
-    "id": "enhypen_n09",
-    "category": "앨범",
-    "text": "리패키지 'DIMENSION : ANSWER'의 타이틀곡은?",
-    "options": [
-      "Blessed-Cursed",
-      "Tamed-Dashed",
-      "Future Perfect (Pass the MIC)",
-      "Bite Me"
-    ],
-    "answer": "Blessed-Cursed",
-    "explanation": "'DIMENSION : ANSWER'(2022)의 타이틀곡은 'Blessed-Cursed'다."
   },
   {
     "id": "enhypen_n10",
@@ -320,32 +281,6 @@
     "explanation": "'ROMANCE : UNTOLD'의 타이틀곡은 'XO (Only If You Say Yes)'다."
   },
   {
-    "id": "enhypen_n14",
-    "category": "앨범",
-    "text": "'Bad Desire (With or Without You)'가 타이틀곡인 엔하이픈의 앨범은?",
-    "options": [
-      "DESIRE : UNLEASH",
-      "ROMANCE : UNTOLD",
-      "ORANGE BLOOD",
-      "THE SIN : BLISS"
-    ],
-    "answer": "DESIRE : UNLEASH",
-    "explanation": "'Bad Desire (With or Without You)'는 2025년 'DESIRE : UNLEASH'의 타이틀곡이다."
-  },
-  {
-    "id": "enhypen_n15",
-    "category": "앨범",
-    "text": "2026년 8월 발매된 'THE SIN : BLISS'의 타이틀곡은?",
-    "options": [
-      "Bloody Paradise",
-      "Bad Desire (With or Without You)",
-      "XO (Only If You Say Yes)",
-      "Sweet Venom"
-    ],
-    "answer": "Bloody Paradise",
-    "explanation": "8번째 미니앨범 'THE SIN : BLISS'의 타이틀곡은 'Bloody Paradise'다."
-  },
-  {
     "id": "enhypen_n16",
     "category": "멤버",
     "text": "일본 오카야마 출신인 엔하이픈 멤버는?",
@@ -357,19 +292,6 @@
     ],
     "answer": "니키",
     "explanation": "니키는 일본 오카야마 출신이다."
-  },
-  {
-    "id": "enhypen_n17",
-    "category": "멤버",
-    "text": "엔하이픈 멤버 중 2005년생 막내는?",
-    "options": [
-      "니키",
-      "정원",
-      "선우",
-      "성훈"
-    ],
-    "answer": "니키",
-    "explanation": "니키는 2005년생으로 막내다."
   },
   {
     "id": "enhypen_n18",
@@ -411,19 +333,6 @@
     "explanation": "성훈은 피겨스케이팅 선수 출신이다."
   },
   {
-    "id": "enhypen_n21",
-    "category": "멤버",
-    "text": "엔하이픈 멤버 중 2004년생은?",
-    "options": [
-      "정원",
-      "니키",
-      "선우",
-      "제이"
-    ],
-    "answer": "정원",
-    "explanation": "리더 정원은 2004년생이다."
-  },
-  {
     "id": "enhypen_n22",
     "category": "활동",
     "text": "엔하이픈과 함께 만든 웹툰의 제목은?",
@@ -435,19 +344,6 @@
     ],
     "answer": "다크 문: 달의 제단",
     "explanation": "하이브 웹툰 '다크 문: 달의 제단'은 엔하이픈을 모티브로 했다."
-  },
-  {
-    "id": "enhypen_n23",
-    "category": "활동",
-    "text": "엔하이픈이 미국 코첼라 페스티벌 무대에 선 해는?",
-    "options": [
-      "2023년",
-      "2024년",
-      "2025년",
-      "2026년"
-    ],
-    "answer": "2025년",
-    "explanation": "엔하이픈은 2025년 코첼라 무대에 올랐다."
   },
   {
     "id": "enhypen_n24",
@@ -463,19 +359,6 @@
     "explanation": "2021년 시작한 자체 예능은 'EN-O'CLOCK(엔어클락)'이다."
   },
   {
-    "id": "enhypen_n25",
-    "category": "활동",
-    "text": "엔하이픈의 일본 데뷔 싱글(2021)은?",
-    "options": [
-      "BORDER : 儚い",
-      "定め",
-      "DIMENSION : 閃光",
-      "結 -YOU-"
-    ],
-    "answer": "BORDER : 儚い",
-    "explanation": "2021년 7월 싱글 'BORDER : 儚い'로 일본에 데뷔했다."
-  },
-  {
     "id": "enhypen_n26",
     "category": "그룹",
     "text": "엔하이픈의 그룹 이름은 어떤 기호에서 따왔을까요?",
@@ -487,32 +370,6 @@
     ],
     "answer": "하이픈(-)",
     "explanation": "그룹 이름은 연결·발견·성장을 뜻하는 하이픈(-) 기호에서 따왔다."
-  },
-  {
-    "id": "enhypen_m01",
-    "category": "앨범",
-    "text": "'Polaroid Love'가 수록된 엔하이픈의 앨범은?",
-    "options": [
-      "DIMENSION : ANSWER",
-      "DIMENSION : DILEMMA",
-      "MANIFESTO : DAY 1",
-      "BORDER : CARNIVAL"
-    ],
-    "answer": "DIMENSION : ANSWER",
-    "explanation": "'Polaroid Love'는 2022년 1월 리패키지 'DIMENSION : ANSWER'에 실렸어요."
-  },
-  {
-    "id": "enhypen_m02",
-    "category": "앨범",
-    "text": "'Fever'가 수록된 엔하이픈의 앨범은?",
-    "options": [
-      "BORDER : CARNIVAL",
-      "BORDER : DAY ONE",
-      "DIMENSION : DILEMMA",
-      "DARK BLOOD"
-    ],
-    "answer": "BORDER : CARNIVAL",
-    "explanation": "'Fever'는 2021년 4월 미니앨범 'BORDER : CARNIVAL' 수록곡이에요."
   },
   {
     "id": "enhypen_m03",
@@ -528,32 +385,6 @@
     "explanation": "정원은 I-LAND 파이널에서 1위를 차지했어요."
   },
   {
-    "id": "enhypen_m04",
-    "category": "데뷔",
-    "text": "I-LAND에서 프로듀서 선택으로 엔하이픈에 합류한 멤버는?",
-    "options": [
-      "선우",
-      "니키",
-      "제이크",
-      "성훈"
-    ],
-    "answer": "선우",
-    "explanation": "여섯 명은 글로벌 투표로, 선우는 프로듀서 선택으로 뽑혔어요."
-  },
-  {
-    "id": "enhypen_m05",
-    "category": "앨범",
-    "text": "엔하이픈의 첫 일본 정규앨범(2022)은?",
-    "options": [
-      "定め (SADAME)",
-      "結 -YOU-",
-      "宵 -YOI-",
-      "DIMENSION : 閃光"
-    ],
-    "answer": "定め (SADAME)",
-    "explanation": "엔하이픈은 2022년 10월 첫 일본 정규앨범 '定め (SADAME)'를 냈어요."
-  },
-  {
     "id": "enhypen_m06",
     "category": "활동",
     "text": "엔하이픈의 첫 월드투어(2022) 이름은?",
@@ -565,84 +396,6 @@
     ],
     "answer": "MANIFESTO",
     "explanation": "첫 월드투어는 2022년 'MANIFESTO'예요."
-  },
-  {
-    "id": "enhypen_m07",
-    "category": "활동",
-    "text": "엔하이픈이 2024~2025년에 진행한 월드투어 이름은?",
-    "options": [
-      "WALK THE LINE",
-      "MANIFESTO",
-      "FATE",
-      "BLOOD SAGA"
-    ],
-    "answer": "WALK THE LINE",
-    "explanation": "2024~2025년 월드투어 이름은 'WALK THE LINE'이에요."
-  },
-  {
-    "id": "enhypen_m08",
-    "category": "노래",
-    "text": "웹툰 '다크 문: 달의 제단' OST로 2022년 9월 발표한 엔하이픈의 곡은?",
-    "options": [
-      "One In A Billion",
-      "Polaroid Love",
-      "Fever",
-      "Sweet Venom"
-    ],
-    "answer": "One In A Billion",
-    "explanation": "'One In A Billion'은 2022년 9월 나온 '다크 문' 첫 OST예요."
-  },
-  {
-    "id": "enhypen_m09",
-    "category": "노래",
-    "text": "'One In A Billion'에 이어 '다크 문: 달의 제단'의 두 번째 OST로 2023년 발표된 곡은?",
-    "options": [
-      "Criminal Love",
-      "Sweet Venom",
-      "Bite Me",
-      "Polaroid Love"
-    ],
-    "answer": "Criminal Love",
-    "explanation": "'Criminal Love'는 2023년 7월 나온 '다크 문' 두 번째 OST예요."
-  },
-  {
-    "id": "enhypen_m10",
-    "category": "앨범",
-    "text": "'다크 문' 스페셜 앨범 'MEMORABILIA'(2024)의 타이틀곡은?",
-    "options": [
-      "Fatal Trouble",
-      "Bite Me",
-      "XO (Only If You Say Yes)",
-      "Drunk-Dazed"
-    ],
-    "answer": "Fatal Trouble",
-    "explanation": "2024년 5월 'MEMORABILIA'의 타이틀곡은 'Fatal Trouble'이에요."
-  },
-  {
-    "id": "enhypen_m11",
-    "category": "앨범",
-    "text": "'No Doubt'가 타이틀곡인 엔하이픈의 앨범(2024)은?",
-    "options": [
-      "ROMANCE : UNTOLD -daydream-",
-      "ROMANCE : UNTOLD",
-      "ORANGE BLOOD",
-      "DESIRE : UNLEASH"
-    ],
-    "answer": "ROMANCE : UNTOLD -daydream-",
-    "explanation": "'No Doubt'는 2024년 11월 리패키지 'ROMANCE : UNTOLD -daydream-'의 타이틀곡이에요."
-  },
-  {
-    "id": "enhypen_m12",
-    "category": "앨범",
-    "text": "'Knife'가 타이틀곡인 엔하이픈의 앨범(2026)은?",
-    "options": [
-      "THE SIN : VANISH",
-      "THE SIN : BLISS",
-      "DESIRE : UNLEASH",
-      "ORANGE BLOOD"
-    ],
-    "answer": "THE SIN : VANISH",
-    "explanation": "'Knife'는 2026년 1월 미니 7집 'THE SIN : VANISH'의 타이틀곡이에요."
   },
   {
     "id": "enhypen_m13",
@@ -669,57 +422,5 @@
     ],
     "answer": "Bella Poarch",
     "explanation": "'Sweet Venom' 피처링 버전에는 Bella Poarch가 참여했어요."
-  },
-  {
-    "id": "enhypen_m15",
-    "category": "멤버",
-    "text": "선우의 고향은?",
-    "options": [
-      "수원",
-      "안양",
-      "부산",
-      "광주"
-    ],
-    "answer": "수원",
-    "explanation": "선우는 경기도 수원에서 태어났어요."
-  },
-  {
-    "id": "enhypen_m16",
-    "category": "멤버",
-    "text": "제이크가 어린 시절을 보낸 호주 도시는?",
-    "options": [
-      "브리즈번",
-      "시드니",
-      "멜버른",
-      "퍼스"
-    ],
-    "answer": "브리즈번",
-    "explanation": "제이크는 호주 브리즈번에서 어린 시절을 보냈어요."
-  },
-  {
-    "id": "enhypen_m17",
-    "category": "멤버",
-    "text": "데뷔 전 샤이니 일본 콘서트에 어린이 댄서로 섰던 엔하이픈 멤버는?",
-    "options": [
-      "니키",
-      "정원",
-      "선우",
-      "제이"
-    ],
-    "answer": "니키",
-    "explanation": "니키는 데뷔 전 샤이니 콘서트에서 어린이 백업 댄서로 활동했어요."
-  },
-  {
-    "id": "enhypen_m18",
-    "category": "멤버",
-    "text": "생일이 12월 8일·9일로 하루 차이인 엔하이픈의 두 멤버는?",
-    "options": [
-      "성훈·니키",
-      "제이·제이크",
-      "선우·정원",
-      "정원·니키"
-    ],
-    "answer": "성훈·니키",
-    "explanation": "성훈은 12월 8일, 니키는 12월 9일생이에요."
   }
 ]

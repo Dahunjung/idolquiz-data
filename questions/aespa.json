@@ -242,19 +242,6 @@
     "explanation": "윈터의 본명은 김민정이에요."
   },
   {
-    "id": "aespa_n07",
-    "category": "멤버",
-    "text": "경상남도 양산에서 자란 에스파 멤버는?",
-    "options": [
-      "윈터",
-      "카리나",
-      "지젤",
-      "닝닝"
-    ],
-    "answer": "윈터",
-    "explanation": "윈터는 부산에서 태어나 경상남도 양산에서 자랐어요."
-  },
-  {
     "id": "aespa_n08",
     "category": "그룹",
     "text": "에스파(aespa) 이름 속 'æ'는 무엇을 합친 말일까요?",
@@ -266,32 +253,6 @@
     ],
     "answer": "Avatar X Experience",
     "explanation": "aespa는 'Avatar X Experience'의 æ와 양면을 뜻하는 'aspect'를 합친 이름이에요."
-  },
-  {
-    "id": "aespa_n09",
-    "category": "그룹",
-    "text": "에스파 세계관에서 멤버의 가상 세계 아바타를 부르는 이름은?",
-    "options": [
-      "æ (아이)",
-      "naevis",
-      "SYNK",
-      "REKALL"
-    ],
-    "answer": "æ (아이)",
-    "explanation": "멤버들의 디지털 아바타를 æ(아이)라고 불러요. 예: æ-KARINA."
-  },
-  {
-    "id": "aespa_n10",
-    "category": "그룹",
-    "text": "에스파 세계관에서 아바타 æ들이 존재하는 가상 세계의 이름은?",
-    "options": [
-      "FLAT",
-      "SYNK",
-      "REKALL",
-      "P.O.S"
-    ],
-    "answer": "FLAT",
-    "explanation": "æ들이 사는 가상 세계는 FLAT(플랫)이에요."
   },
   {
     "id": "aespa_n11",
@@ -385,19 +346,6 @@
     "explanation": "2022년 7월 8일 미니앨범 'Girls'의 타이틀곡은 'Girls'예요."
   },
   {
-    "id": "aespa_n18",
-    "category": "활동",
-    "text": "에스파가 처음 코첼라 무대에 오른 해는?",
-    "options": [
-      "2022년",
-      "2021년",
-      "2023년",
-      "2024년"
-    ],
-    "answer": "2022년",
-    "explanation": "2022년 4월 88rising 무대로 코첼라에 출연했어요."
-  },
-  {
     "id": "aespa_n19",
     "category": "활동",
     "text": "에스파의 일본 데뷔 싱글은?",
@@ -424,19 +372,6 @@
     "explanation": "카리나와 윈터는 2021년 12월 SM 프로젝트 그룹 GOT the beat 멤버로 공개됐어요."
   },
   {
-    "id": "aespa_n21",
-    "category": "기록",
-    "text": "에스파가 처음으로 도쿄돔 단독 공연을 연 해는?",
-    "options": [
-      "2023년",
-      "2022년",
-      "2024년",
-      "2025년"
-    ],
-    "answer": "2023년",
-    "explanation": "2023년 8월 도쿄돔에서 이틀간 단독 공연을 열었어요."
-  },
-  {
     "id": "aespa_n22",
     "category": "앨범",
     "text": "2024년 10월에 발매된 미니앨범의 타이틀곡은?",
@@ -450,32 +385,6 @@
     "explanation": "2024년 10월 21일 미니앨범 'Whiplash'를 발매했어요."
   },
   {
-    "id": "aespa_n23",
-    "category": "기록",
-    "text": "에스파가 한국 걸그룹 최초로 출연한 미국 행사는?",
-    "options": [
-      "메이시스 추수감사절 퍼레이드",
-      "슈퍼볼 하프타임 쇼",
-      "그래미 어워즈",
-      "타임스스퀘어 새해 카운트다운"
-    ],
-    "answer": "메이시스 추수감사절 퍼레이드",
-    "explanation": "2021년 한국 걸그룹 최초로 메이시스 추수감사절 퍼레이드 무대에 섰어요."
-  },
-  {
-    "id": "aespa_n24",
-    "category": "앨범",
-    "text": "2025년 9월에 발매된 미니앨범의 타이틀곡은?",
-    "options": [
-      "Rich Man",
-      "Dirty Work",
-      "Whiplash",
-      "Drama"
-    ],
-    "answer": "Rich Man",
-    "explanation": "2025년 9월 5일 미니앨범 'Rich Man'을 발매했어요 ('Dirty Work'는 6월 싱글)."
-  },
-  {
     "id": "aespa_n25",
     "category": "노래",
     "text": "에스파가 영화 '테트리스' OST로 부른 곡은?",
@@ -487,32 +396,6 @@
     ],
     "answer": "Hold on Tight",
     "explanation": "영화 '테트리스'(2023) 사운드트랙에 'Hold on Tight'를 불렀어요."
-  },
-  {
-    "id": "aespa_m01",
-    "category": "데뷔",
-    "text": "에스파의 데뷔 날짜는?",
-    "options": [
-      "2020년 11월 17일",
-      "2020년 10월 20일",
-      "2021년 5월 17일",
-      "2020년 8월 8일"
-    ],
-    "answer": "2020년 11월 17일",
-    "explanation": "에스파는 2020년 11월 17일 'Black Mamba'로 데뷔했어요."
-  },
-  {
-    "id": "aespa_m02",
-    "category": "노래",
-    "text": "에스파가 2021년에 리메이크한 'Forever (약속)'의 원곡자는?",
-    "options": [
-      "유영진",
-      "이수만",
-      "켄지",
-      "박진영"
-    ],
-    "answer": "유영진",
-    "explanation": "'Forever'는 2000년 SM 겨울 앨범에 실린 유영진의 곡을 리메이크한 거예요."
   },
   {
     "id": "aespa_m03",
@@ -539,187 +422,5 @@
     ],
     "answer": "Drama",
     "explanation": "2023년 11월 미니앨범 'Drama'의 타이틀곡은 'Drama'예요."
-  },
-  {
-    "id": "aespa_m05",
-    "category": "노래",
-    "text": "에스파가 2023년 8월에 발표한 영어 디지털 싱글은?",
-    "options": [
-      "Better Things",
-      "Life's Too Short",
-      "Hold on Tight",
-      "Dirty Work"
-    ],
-    "answer": "Better Things",
-    "explanation": "'Better Things'는 2023년 8월에 나온 영어 디지털 싱글이에요."
-  },
-  {
-    "id": "aespa_m06",
-    "category": "앨범",
-    "text": "에스파가 2025년 6월에 발표한 두 번째 싱글 앨범 이름은?",
-    "options": [
-      "Dirty Work",
-      "Rich Man",
-      "Whiplash",
-      "Drama"
-    ],
-    "answer": "Dirty Work",
-    "explanation": "에스파는 2025년 6월 두 번째 싱글 앨범 'Dirty Work'를 발표했어요."
-  },
-  {
-    "id": "aespa_m07",
-    "category": "활동",
-    "text": "에스파의 첫 단독 콘서트 투어 이름은?",
-    "options": [
-      "SYNK : HYPER LINE",
-      "SYNK : PARALLEL LINE",
-      "SYNK : aeXIS LINE",
-      "SYNK : FLAT LINE"
-    ],
-    "answer": "SYNK : HYPER LINE",
-    "explanation": "에스파의 첫 투어는 2023년 'SYNK : HYPER LINE'이에요."
-  },
-  {
-    "id": "aespa_m08",
-    "category": "활동",
-    "text": "에스파의 세 번째 콘서트 투어 이름은?",
-    "options": [
-      "SYNK : aeXIS LINE",
-      "SYNK : HYPER LINE",
-      "SYNK : PARALLEL LINE",
-      "SYNK : KWANGYA LINE"
-    ],
-    "answer": "SYNK : aeXIS LINE",
-    "explanation": "에스파의 세 번째 투어는 2025년 시작한 'SYNK : aeXIS LINE'이에요."
-  },
-  {
-    "id": "aespa_m09",
-    "category": "그룹",
-    "text": "에스파 세계관과 연결된 가상 아이돌의 이름은?",
-    "options": [
-      "나이비스 (nævis)",
-      "æ-카리나",
-      "플랫 (FLAT)",
-      "블랙맘바"
-    ],
-    "answer": "나이비스 (nævis)",
-    "explanation": "나이비스(nævis)는 에스파 세계관과 연결된 가상 아이돌이에요."
-  },
-  {
-    "id": "aespa_m10",
-    "category": "노래",
-    "text": "솔로곡 'UP'으로 첫 솔로 음악방송 1위를 차지한 에스파 멤버는?",
-    "options": [
-      "카리나",
-      "윈터",
-      "지젤",
-      "닝닝"
-    ],
-    "answer": "카리나",
-    "explanation": "카리나는 솔로곡 'UP'으로 2024년 쇼! 음악중심 1위를 했어요."
-  },
-  {
-    "id": "aespa_m11",
-    "category": "노래",
-    "text": "2024년 'SYNK : PARALLEL LINE' 앨범에서 솔로곡 'Spark'를 부른 멤버는?",
-    "options": [
-      "윈터",
-      "카리나",
-      "지젤",
-      "닝닝"
-    ],
-    "answer": "윈터",
-    "explanation": "'Spark'는 윈터가 작사·작곡에 참여한 솔로곡이에요."
-  },
-  {
-    "id": "aespa_m12",
-    "category": "멤버",
-    "text": "데뷔 전 태민의 'Want' 뮤직비디오와 음악방송 무대에 함께한 에스파 멤버는?",
-    "options": [
-      "카리나",
-      "윈터",
-      "지젤",
-      "닝닝"
-    ],
-    "answer": "카리나",
-    "explanation": "카리나는 2019년 연습생 시절 태민의 'Want' 뮤직비디오와 무대에 나왔어요."
-  },
-  {
-    "id": "aespa_m13",
-    "category": "멤버",
-    "text": "경기도 수원에서 태어난 에스파 멤버는?",
-    "options": [
-      "카리나",
-      "윈터",
-      "지젤",
-      "닝닝"
-    ],
-    "answer": "카리나",
-    "explanation": "카리나(유지민)는 수원에서 태어났어요."
-  },
-  {
-    "id": "aespa_m14",
-    "category": "멤버",
-    "text": "지젤의 본명은?",
-    "options": [
-      "우치나가 에리",
-      "나오이 레이",
-      "미나토자키 사나",
-      "닝이줘"
-    ],
-    "answer": "우치나가 에리",
-    "explanation": "지젤의 본명은 우치나가 에리(内永枝利)예요."
-  },
-  {
-    "id": "aespa_m15",
-    "category": "멤버",
-    "text": "닝닝이 태어난 중국의 도시는?",
-    "options": [
-      "하얼빈",
-      "상하이",
-      "베이징",
-      "광저우"
-    ],
-    "answer": "하얼빈",
-    "explanation": "닝닝은 중국 헤이룽장성 하얼빈에서 태어났어요."
-  },
-  {
-    "id": "aespa_m16",
-    "category": "활동",
-    "text": "윈터와 닝닝이 함께 부른 드라마 '우리들의 블루스' OST는?",
-    "options": [
-      "Once Again",
-      "Sad Waltz",
-      "With You",
-      "Voyage"
-    ],
-    "answer": "Once Again",
-    "explanation": "윈터와 닝닝은 2022년 '우리들의 블루스' OST 'Once Again'을 불렀어요."
-  },
-  {
-    "id": "aespa_m17",
-    "category": "멤버",
-    "text": "1월 1일에 태어난 에스파 멤버는?",
-    "options": [
-      "윈터",
-      "카리나",
-      "지젤",
-      "닝닝"
-    ],
-    "answer": "윈터",
-    "explanation": "윈터는 2001년 1월 1일생이에요."
-  },
-  {
-    "id": "aespa_m18",
-    "category": "활동",
-    "text": "카리나가 출연한 2024년 넷플릭스 예능은?",
-    "options": [
-      "미스터리 수사단",
-      "지구오락실",
-      "크라임씬 리턴즈",
-      "솔로지옥"
-    ],
-    "answer": "미스터리 수사단",
-    "explanation": "카리나는 2024년 넷플릭스 예능 '미스터리 수사단'에 출연했어요."
   }
 ]

@@ -96,18 +96,6 @@
     "answer": "I'M FEARLESS"
   },
   {
-    "id": "lesserafim_t02",
-    "category": "멤버",
-    "text": "르세라핌은 모두 몇 명일까요?",
-    "options": [
-      "4명",
-      "5명",
-      "6명",
-      "7명"
-    ],
-    "answer": "5명"
-  },
-  {
     "id": "lesserafim_a01",
     "category": "노래 맞히기",
     "text": "이 노래의 제목은 무엇일까요?",
@@ -162,19 +150,6 @@
     ],
     "answer": "6명",
     "explanation": "르세라핌은 2022년 6인조로 데뷔했어요."
-  },
-  {
-    "id": "lesserafim_n02",
-    "category": "데뷔",
-    "text": "르세라핌이 데뷔한 달은?",
-    "options": [
-      "5월",
-      "3월",
-      "8월",
-      "10월"
-    ],
-    "answer": "5월",
-    "explanation": "르세라핌은 2022년 5월 2일에 데뷔했어요."
   },
   {
     "id": "lesserafim_n03",
@@ -255,19 +230,6 @@
     "explanation": "허윤진은 미국 국적이에요."
   },
   {
-    "id": "lesserafim_n09",
-    "category": "멤버",
-    "text": "카즈하의 출신 도시는?",
-    "options": [
-      "오사카",
-      "도쿄",
-      "후쿠오카",
-      "가고시마"
-    ],
-    "answer": "오사카",
-    "explanation": "카즈하는 일본 오사카 출신이에요."
-  },
-  {
     "id": "lesserafim_n10",
     "category": "멤버",
     "text": "프로듀스48을 거쳐 김채원과 함께 아이즈원으로 활동한 르세라핌 멤버는?",
@@ -281,19 +243,6 @@
     "explanation": "사쿠라와 김채원은 프로듀스48을 통해 아이즈원으로 활동했어요."
   },
   {
-    "id": "lesserafim_n12",
-    "category": "멤버",
-    "text": "허윤진이 데뷔 100일을 기념해 공개한 자작곡은?",
-    "options": [
-      "Raise y_our glass",
-      "I ≠ DOLL",
-      "blessing in disguise",
-      "love you twice"
-    ],
-    "answer": "Raise y_our glass",
-    "explanation": "허윤진은 데뷔 100일을 기념해 자작곡 'Raise y_our glass'를 공개했어요."
-  },
-  {
     "id": "lesserafim_n13",
     "category": "앨범",
     "text": "르세라핌의 첫 정규 앨범은?",
@@ -305,45 +254,6 @@
     ],
     "answer": "UNFORGIVEN",
     "explanation": "르세라핌의 첫 정규 앨범은 2023년 5월 발매된 UNFORGIVEN이에요."
-  },
-  {
-    "id": "lesserafim_n14",
-    "category": "앨범",
-    "text": "미니 2집 ANTIFRAGILE이 발매된 해는?",
-    "options": [
-      "2022년",
-      "2023년",
-      "2024년",
-      "2021년"
-    ],
-    "answer": "2022년",
-    "explanation": "ANTIFRAGILE은 2022년 10월에 발매됐어요."
-  },
-  {
-    "id": "lesserafim_n15",
-    "category": "앨범",
-    "text": "미니 3집 EASY가 발매된 해는?",
-    "options": [
-      "2024년",
-      "2023년",
-      "2025년",
-      "2022년"
-    ],
-    "answer": "2024년",
-    "explanation": "EASY는 2024년 2월에 발매됐어요."
-  },
-  {
-    "id": "lesserafim_n16",
-    "category": "앨범",
-    "text": "2025년 3월에 발매된 르세라핌의 미니앨범은?",
-    "options": [
-      "HOT",
-      "CRAZY",
-      "EASY",
-      "ANTIFRAGILE"
-    ],
-    "answer": "HOT",
-    "explanation": "르세라핌은 2025년 3월 미니 5집 HOT을 발매했어요."
   },
   {
     "id": "lesserafim_n17",
@@ -437,149 +347,6 @@
     "explanation": "르세라핌은 2024년 4월 코첼라 사하라 스테이지에서 공연했어요."
   },
   {
-    "id": "lesserafim_n24",
-    "category": "활동",
-    "text": "르세라핌이 처음으로 도쿄돔에서 공연한 해는?",
-    "options": [
-      "2025년",
-      "2024년",
-      "2023년",
-      "2026년"
-    ],
-    "answer": "2025년",
-    "explanation": "르세라핌은 2025년 11월 첫 도쿄돔 공연을 열었어요."
-  },
-  {
-    "id": "lesserafim_n25",
-    "category": "활동",
-    "text": "2025년 르세라핌 도쿄돔 공연은 어느 투어의 앙코르 공연이었을까요?",
-    "options": [
-      "EASY CRAZY HOT",
-      "FLAME RISES",
-      "UNFORGIVEN",
-      "FEARLESS"
-    ],
-    "answer": "EASY CRAZY HOT",
-    "explanation": "도쿄돔 공연은 'EASY CRAZY HOT' 투어의 앙코르 공연이었어요."
-  },
-  {
-    "id": "lesserafim_m01",
-    "category": "노래",
-    "text": "'Blue Flame'이 처음 실린 르세라핌의 앨범은?",
-    "options": [
-      "FEARLESS",
-      "ANTIFRAGILE",
-      "UNFORGIVEN",
-      "EASY"
-    ],
-    "answer": "FEARLESS",
-    "explanation": "'Blue Flame'은 2022년 데뷔 미니앨범 'FEARLESS'에 실린 곡이에요."
-  },
-  {
-    "id": "lesserafim_m02",
-    "category": "노래",
-    "text": "'이브, 프시케 그리고 푸른 수염의 아내 (Eve, Psyche & the Bluebeard's wife)'가 실린 앨범은?",
-    "options": [
-      "UNFORGIVEN",
-      "ANTIFRAGILE",
-      "EASY",
-      "CRAZY"
-    ],
-    "answer": "UNFORGIVEN",
-    "explanation": "이 곡은 2023년 5월 첫 정규 앨범 'UNFORGIVEN'에 실렸어요."
-  },
-  {
-    "id": "lesserafim_m03",
-    "category": "노래",
-    "text": "'Impurities'와 'No Celestial'이 실린 앨범은?",
-    "options": [
-      "ANTIFRAGILE",
-      "FEARLESS",
-      "EASY",
-      "HOT"
-    ],
-    "answer": "ANTIFRAGILE",
-    "explanation": "두 곡은 2022년 10월 미니 2집 'ANTIFRAGILE'의 수록곡이에요."
-  },
-  {
-    "id": "lesserafim_m04",
-    "category": "노래",
-    "text": "아프로팝 스타일의 'Smart'가 실린 앨범은?",
-    "options": [
-      "EASY",
-      "CRAZY",
-      "ANTIFRAGILE",
-      "UNFORGIVEN"
-    ],
-    "answer": "EASY",
-    "explanation": "'Smart'는 2024년 2월 미니 3집 'EASY'의 4번 트랙이에요."
-  },
-  {
-    "id": "lesserafim_m05",
-    "category": "노래",
-    "text": "2024년 코첼라에서 먼저 선보인 '1-800-hot-n-fun'이 실린 앨범은?",
-    "options": [
-      "CRAZY",
-      "EASY",
-      "HOT",
-      "UNFORGIVEN"
-    ],
-    "answer": "CRAZY",
-    "explanation": "'1-800-hot-n-fun'은 코첼라 무대 뒤 미니 4집 'CRAZY'에 실렸어요."
-  },
-  {
-    "id": "lesserafim_m06",
-    "category": "노래",
-    "text": "미니 4집 수록곡 'Pierrot'가 샘플링한 곡의 원곡 가수는?",
-    "options": [
-      "김완선",
-      "이효리",
-      "엄정화",
-      "보아"
-    ],
-    "answer": "김완선",
-    "explanation": "'Pierrot'는 김완선의 '삐에로는 우릴 보고 웃지'를 샘플링했어요."
-  },
-  {
-    "id": "lesserafim_m07",
-    "category": "노래",
-    "text": "'So Cynical (Badum)' 작사에 참여한 멤버가 아닌 사람은?",
-    "options": [
-      "카즈하",
-      "허윤진",
-      "홍은채",
-      "김채원"
-    ],
-    "answer": "카즈하",
-    "explanation": "'So Cynical (Badum)'은 허윤진·김채원·홍은채가 작사에 참여했어요."
-  },
-  {
-    "id": "lesserafim_m08",
-    "category": "노래",
-    "text": "미니 4집 수록곡 'Crazier'를 프로듀싱한 멤버는?",
-    "options": [
-      "허윤진",
-      "김채원",
-      "사쿠라",
-      "카즈하"
-    ],
-    "answer": "허윤진",
-    "explanation": "허윤진은 'Crazier'를 공동 작사하고 프로듀싱했어요."
-  },
-  {
-    "id": "lesserafim_m09",
-    "category": "앨범",
-    "text": "미니 4집 'CRAZY'가 발매된 때는?",
-    "options": [
-      "2024년 8월",
-      "2024년 2월",
-      "2023년 10월",
-      "2025년 3월"
-    ],
-    "answer": "2024년 8월",
-    "explanation": "'CRAZY'는 2024년 8월 30일에 발매됐어요."
-  },
-  {
     "id": "lesserafim_m10",
     "category": "앨범",
     "text": "르세라핌의 첫 싱글 앨범은?",
@@ -604,19 +371,6 @@
     ],
     "answer": "FLAME RISES",
     "explanation": "르세라핌은 2023년 8월 첫 투어 'FLAME RISES'를 시작했어요."
-  },
-  {
-    "id": "lesserafim_m12",
-    "category": "활동",
-    "text": "2025년 4월 첫 월드투어 'EASY CRAZY HOT'이 시작된 도시는?",
-    "options": [
-      "인천",
-      "서울",
-      "도쿄",
-      "LA"
-    ],
-    "answer": "인천",
-    "explanation": "첫 월드투어는 2025년 4월 19일 인천에서 시작했어요."
   },
   {
     "id": "lesserafim_m13",
@@ -645,32 +399,6 @@
     "explanation": "'LENIVERSE'는 2022년부터 이어진 르세라핌의 주간 자체 예능이에요."
   },
   {
-    "id": "lesserafim_m15",
-    "category": "활동",
-    "text": "일본 싱글 2집 'UNFORGIVEN'에 앞서 선공개된 일본 오리지널곡은?",
-    "options": [
-      "Jewelry",
-      "Choices",
-      "DIFFERENT",
-      "Star Signs"
-    ],
-    "answer": "Jewelry",
-    "explanation": "2023년 7월 'Jewelry'가 일본 싱글 2집의 선공개곡으로 나왔어요."
-  },
-  {
-    "id": "lesserafim_m16",
-    "category": "멤버",
-    "text": "김채원과 카즈하가 태어난 달은?",
-    "options": [
-      "8월",
-      "3월",
-      "10월",
-      "11월"
-    ],
-    "answer": "8월",
-    "explanation": "김채원은 8월 1일, 카즈하는 8월 9일생이에요."
-  },
-  {
     "id": "lesserafim_m17",
     "category": "멤버",
     "text": "허윤진이 데뷔 전 플레디스 연습생으로 출연한 서바이벌 프로그램은?",
@@ -695,18 +423,5 @@
     ],
     "answer": "홍은채",
     "explanation": "홍은채는 2023년 2월부터 2024년 9월까지 뮤직뱅크 MC를 맡았어요."
-  },
-  {
-    "id": "lesserafim_m19",
-    "category": "멤버",
-    "text": "사쿠라의 출신 도시는?",
-    "options": [
-      "가고시마",
-      "후쿠오카",
-      "오사카",
-      "도쿄"
-    ],
-    "answer": "가고시마",
-    "explanation": "사쿠라는 일본 가고시마시에서 태어났어요."
   }
 ]

@@ -1,18 +1,5 @@
 [
   {
-    "id": "plave_q01",
-    "category": "데뷔",
-    "text": "플레이브의 공식 데뷔 날짜는?",
-    "options": [
-      "2023년 3월 12일",
-      "2023년 3월 15일",
-      "2022년 9월 15일",
-      "2023년 5월 25일"
-    ],
-    "answer": "2023년 3월 12일",
-    "explanation": "플레이브는 2023년 3월 12일 싱글 앨범 'ASTERUM'으로 정식 데뷔했어요."
-  },
-  {
     "id": "plave_q02",
     "category": "데뷔",
     "text": "플레이브의 데뷔 타이틀곡은?",
@@ -37,19 +24,6 @@
     ],
     "answer": "ASTERUM",
     "explanation": "2023년 3월 12일 발매된 첫 싱글 앨범 'ASTERUM'으로 데뷔했어요."
-  },
-  {
-    "id": "plave_q04",
-    "category": "노래",
-    "text": "데뷔 싱글 'ASTERUM'에 '기다릴게'와 함께 실린 곡은?",
-    "options": [
-      "Pixel world",
-      "From",
-      "Island",
-      "Rewind"
-    ],
-    "answer": "Pixel world",
-    "explanation": "'ASTERUM'에는 '기다릴게'와 'Pixel world'(그리고 '기다릴게' Inst.)가 실렸어요."
   },
   {
     "id": "plave_q05",
@@ -141,84 +115,6 @@
     ],
     "answer": "예준",
     "explanation": "예준이 2022년 9월 15일 첫 번째 멤버로 공개됐어요."
-  },
-  {
-    "id": "plave_q12",
-    "category": "멤버",
-    "text": "데뷔 전 가장 마지막(다섯 번째)으로 공개된 멤버는?",
-    "options": [
-      "하민",
-      "은호",
-      "밤비",
-      "노아"
-    ],
-    "answer": "하민",
-    "explanation": "하민은 2023년 1월 16일 다섯 번째 멤버로 공개됐어요."
-  },
-  {
-    "id": "plave_q14",
-    "category": "멤버",
-    "text": "노아의 생일은?",
-    "options": [
-      "2월 10일",
-      "9월 12일",
-      "7월 15일",
-      "5월 24일"
-    ],
-    "answer": "2월 10일",
-    "explanation": "노아의 생일은 2월 10일이에요 (프로필 기준 2001년생)."
-  },
-  {
-    "id": "plave_q15",
-    "category": "멤버",
-    "text": "예준의 생일은?",
-    "options": [
-      "9월 12일",
-      "2월 10일",
-      "11월 1일",
-      "7월 15일"
-    ],
-    "answer": "9월 12일",
-    "explanation": "예준의 생일은 9월 12일이에요 (프로필 기준 2001년생)."
-  },
-  {
-    "id": "plave_q16",
-    "category": "멤버",
-    "text": "밤비의 생일은?",
-    "options": [
-      "7월 15일",
-      "5월 24일",
-      "9월 12일",
-      "11월 1일"
-    ],
-    "answer": "7월 15일",
-    "explanation": "밤비의 생일은 7월 15일이에요 (프로필 기준 2002년생)."
-  },
-  {
-    "id": "plave_q17",
-    "category": "멤버",
-    "text": "은호의 생일은?",
-    "options": [
-      "5월 24일",
-      "7월 15일",
-      "2월 10일",
-      "11월 1일"
-    ],
-    "answer": "5월 24일",
-    "explanation": "은호의 생일은 5월 24일이에요 (프로필 기준 2003년생)."
-  },
-  {
-    "id": "plave_q18",
-    "category": "멤버",
-    "text": "하민의 생일은?",
-    "options": [
-      "11월 1일",
-      "5월 24일",
-      "9월 12일",
-      "2월 10일"
-    ],
-    "answer": "11월 1일",
-    "explanation": "하민의 생일은 11월 1일이에요."
   },
   {
     "id": "plave_q20",
@@ -364,19 +260,6 @@
     "explanation": "'왜요 왜요 왜?'는 2023년 5월 25일 선공개된 뒤 미니 1집에 실렸어요."
   },
   {
-    "id": "plave_q33",
-    "category": "앨범",
-    "text": "2024년 2월 26일 발매된 플레이브의 미니 2집 이름은?",
-    "options": [
-      "ASTERUM : 134-1",
-      "ASTERUM : The Shape of Things to Come",
-      "Caligo Pt.2",
-      "HYPERDRIVE"
-    ],
-    "answer": "ASTERUM : 134-1",
-    "explanation": "미니 2집 'ASTERUM : 134-1'은 2024년 2월 26일 발매됐어요."
-  },
-  {
     "id": "plave_q34",
     "category": "노래",
     "text": "미니 2집 'ASTERUM : 134-1'의 타이틀곡은?",
@@ -388,19 +271,6 @@
     ],
     "answer": "WAY 4 LUV",
     "explanation": "미니 2집 타이틀곡은 'WAY 4 LUV'예요."
-  },
-  {
-    "id": "plave_q35",
-    "category": "앨범",
-    "text": "'ASTERUM' 3부작(데뷔 싱글 → 미니 1집 → …)을 마무리한 앨범은?",
-    "options": [
-      "ASTERUM : 134-1",
-      "Caligo Pt.1",
-      "PLBBUU",
-      "ASTERUM"
-    ],
-    "answer": "ASTERUM : 134-1",
-    "explanation": "데뷔 싱글 'ASTERUM', 미니 1집에 이어 미니 2집 'ASTERUM : 134-1'이 아스테룸 3부작의 마지막 앨범이에요."
   },
   {
     "id": "plave_q36",
@@ -416,45 +286,6 @@
     "explanation": "'Merry PLLIstmas'는 2023년 12월 12일 디지털 싱글로 나왔고, 이후 미니 2집에도 실렸어요."
   },
   {
-    "id": "plave_q37",
-    "category": "노래",
-    "text": "다음 중 미니 2집 'ASTERUM : 134-1'의 수록곡이 아닌 것은?",
-    "options": [
-      "여섯 번째 여름",
-      "버추얼 아이돌",
-      "우리 영화",
-      "Watch Me Woo!"
-    ],
-    "answer": "여섯 번째 여름",
-    "explanation": "'여섯 번째 여름'은 미니 1집 타이틀곡이에요."
-  },
-  {
-    "id": "plave_q38",
-    "category": "노래",
-    "text": "2024년 8월 20일 발매된 디지털 싱글은?",
-    "options": [
-      "Pump Up The Volume!",
-      "Dash",
-      "RIZZ",
-      "Watch Me Woo!"
-    ],
-    "answer": "Pump Up The Volume!",
-    "explanation": "'Pump Up The Volume!'은 2024년 8월 20일 디지털 싱글로 나왔어요."
-  },
-  {
-    "id": "plave_q39",
-    "category": "앨범",
-    "text": "2025년 2월 3일 발매된 플레이브의 미니 3집 이름은?",
-    "options": [
-      "Caligo Pt.1",
-      "Caligo Pt.2",
-      "ASTERUM : 134-1",
-      "HYPERDRIVE"
-    ],
-    "answer": "Caligo Pt.1",
-    "explanation": "미니 3집 'Caligo Pt.1'은 2025년 2월 3일 발매됐어요."
-  },
-  {
     "id": "plave_q40",
     "category": "노래",
     "text": "미니 3집 'Caligo Pt.1'의 타이틀곡은?",
@@ -466,136 +297,6 @@
     ],
     "answer": "Dash",
     "explanation": "'Caligo Pt.1'의 타이틀곡은 록 기반의 'Dash'예요."
-  },
-  {
-    "id": "plave_q41",
-    "category": "노래",
-    "text": "다음 중 미니 3집 'Caligo Pt.1'에 실린 곡은?",
-    "options": [
-      "12:32 (A to T)",
-      "여섯 번째 여름",
-      "우리 영화",
-      "봉숭아"
-    ],
-    "answer": "12:32 (A to T)",
-    "explanation": "'Caligo Pt.1'에는 Chroma Drift, Dash, RIZZ, Island, 12:32 (A to T)가 실렸어요."
-  },
-  {
-    "id": "plave_q42",
-    "category": "활동",
-    "text": "2025년 6월 발매된 플레이브의 일본 데뷔 싱글 제목은?",
-    "options": [
-      "かくれんぼ (카쿠렌보)",
-      "Flame",
-      "WAY 4 LUV",
-      "Pixel world"
-    ],
-    "answer": "かくれんぼ (카쿠렌보)",
-    "explanation": "일본 첫 싱글 'かくれんぼ'는 2025년 6월 16일 발매돼 오리콘 일간 싱글 1위에 올랐어요."
-  },
-  {
-    "id": "plave_q43",
-    "category": "앨범",
-    "text": "2025년 11월 10일 발매된 플레이브의 두 번째 싱글 앨범은?",
-    "options": [
-      "PLBBUU",
-      "Caligo Pt.2",
-      "ASTERUM",
-      "HYPERDRIVE"
-    ],
-    "answer": "PLBBUU",
-    "explanation": "두 번째 싱글 앨범 'PLBBUU(플뿌우)'는 2025년 11월 10일 발매됐어요."
-  },
-  {
-    "id": "plave_q44",
-    "category": "노래",
-    "text": "싱글 앨범 'PLBBUU'의 타이틀곡은?",
-    "options": [
-      "BBUU!",
-      "숨바꼭질",
-      "봉숭아",
-      "Dash"
-    ],
-    "answer": "BBUU!",
-    "explanation": "'PLBBUU'의 타이틀곡은 'BBUU!(뿌우)'예요."
-  },
-  {
-    "id": "plave_q45",
-    "category": "활동",
-    "text": "싱글 앨범 'PLBBUU'를 함께 만든 캐릭터 브랜드는?",
-    "options": [
-      "산리오캐릭터즈",
-      "카카오프렌즈",
-      "포켓몬",
-      "라인프렌즈"
-    ],
-    "answer": "산리오캐릭터즈",
-    "explanation": "'PLBBUU'는 산리오캐릭터즈와 컬래버레이션한 앨범이에요."
-  },
-  {
-    "id": "plave_q46",
-    "category": "노래",
-    "text": "다음 중 싱글 앨범 'PLBBUU'에 실린 곡은?",
-    "options": [
-      "봉숭아",
-      "Island",
-      "From",
-      "RIZZ"
-    ],
-    "answer": "봉숭아",
-    "explanation": "'PLBBUU'에는 BBUU!, 숨바꼭질, 봉숭아 세 곡이 실렸어요."
-  },
-  {
-    "id": "plave_q47",
-    "category": "노래",
-    "text": "2026년 4월 발매된 미니 4집 'Caligo Pt.2'의 타이틀곡은?",
-    "options": [
-      "Born Savage",
-      "Lunar Hearts",
-      "Dash",
-      "Star Trace"
-    ],
-    "answer": "Born Savage",
-    "explanation": "'Caligo Pt.2'의 타이틀곡은 'Born Savage'예요."
-  },
-  {
-    "id": "plave_q48",
-    "category": "활동",
-    "text": "미니 4집 선공개곡 '흥흥흥'에 피처링한 가수는?",
-    "options": [
-      "SOLE",
-      "태연",
-      "10CM",
-      "이무진"
-    ],
-    "answer": "SOLE",
-    "explanation": "'흥흥흥 (Hmph!)'은 SOLE이 피처링한 곡이에요."
-  },
-  {
-    "id": "plave_q49",
-    "category": "앨범",
-    "text": "2026년 10월 발매된 플레이브의 미니 5집 이름은?",
-    "options": [
-      "HYPERDRIVE",
-      "Caligo Pt.1",
-      "ASTERUM : 134-1",
-      "PLBBUU"
-    ],
-    "answer": "HYPERDRIVE",
-    "explanation": "미니 5집은 'HYPERDRIVE'예요."
-  },
-  {
-    "id": "plave_q50",
-    "category": "노래",
-    "text": "미니 5집 'HYPERDRIVE'의 타이틀곡은?",
-    "options": [
-      "Star Trace",
-      "Rewind",
-      "The Answer Is Yes",
-      "Born Savage"
-    ],
-    "answer": "Star Trace",
-    "explanation": "'HYPERDRIVE'의 타이틀곡은 'Star Trace'예요."
   },
   {
     "id": "plave_q51",
@@ -624,19 +325,6 @@
     "explanation": "2024년 3월 6일 MBC M '쇼챔피언'에서 'WAY 4 LUV'로 첫 1위를 했어요."
   },
   {
-    "id": "plave_q53",
-    "category": "기록",
-    "text": "플레이브가 첫 음악방송 1위를 한 때는?",
-    "options": [
-      "2024년 3월",
-      "2023년 8월",
-      "2024년 8월",
-      "2025년 2월"
-    ],
-    "answer": "2024년 3월",
-    "explanation": "2024년 3월 6일 '쇼챔피언'에서 첫 1위를 했어요."
-  },
-  {
     "id": "plave_q54",
     "category": "기록",
     "text": "플레이브가 버추얼 아이돌 최초로 지상파 음악방송 1위를 한 프로그램은?",
@@ -663,19 +351,6 @@
     "explanation": "'Caligo Pt.1'은 초동 100만 장을 넘겨 버추얼 아이돌 최초의 밀리언셀러가 됐어요."
   },
   {
-    "id": "plave_q59",
-    "category": "기록",
-    "text": "플레이브 앨범 중 처음으로 미국 빌보드 200에 진입한 앨범은?",
-    "options": [
-      "Caligo Pt.2",
-      "Caligo Pt.1",
-      "ASTERUM : 134-1",
-      "PLBBUU"
-    ],
-    "answer": "Caligo Pt.2",
-    "explanation": "'Caligo Pt.2'가 빌보드 200에 145위로 진입하며 K팝 버추얼 그룹 최초 기록을 세웠어요."
-  },
-  {
     "id": "plave_q60",
     "category": "활동",
     "text": "2023년 12월 플레이브가 버추얼 그룹 최초로 합류한 팬 플랫폼은?",
@@ -687,19 +362,6 @@
     ],
     "answer": "위버스",
     "explanation": "플레이브는 2023년 12월 위버스 합류를 발표했고, 위버스 최초의 버추얼 그룹이 됐어요."
-  },
-  {
-    "id": "plave_q61",
-    "category": "활동",
-    "text": "플레이브가 데뷔 후 처음 부른 드라마 OST는 어떤 작품일까요?",
-    "options": [
-      "나의 해리에게",
-      "선재 업고 튀어",
-      "눈물의 여왕",
-      "사랑의 불시착"
-    ],
-    "answer": "나의 해리에게",
-    "explanation": "2024년 지니 TV 오리지널 '나의 해리에게' OST '달랐을까'가 첫 드라마 OST예요."
   },
   {
     "id": "plave_q62",
@@ -715,32 +377,6 @@
     "explanation": "첫 팬 콘서트 'Hello, Asterum!'은 2024년 4월 13~14일 열렸어요."
   },
   {
-    "id": "plave_q63",
-    "category": "활동",
-    "text": "첫 팬 콘서트 'Hello, Asterum!'(2024년 4월)이 열린 곳은?",
-    "options": [
-      "올림픽홀",
-      "잠실실내체육관",
-      "KSPO DOME",
-      "고척스카이돔"
-    ],
-    "answer": "올림픽홀",
-    "explanation": "'Hello, Asterum!'은 올림픽공원 올림픽홀에서 열렸어요."
-  },
-  {
-    "id": "plave_q64",
-    "category": "활동",
-    "text": "2024년 10월 열린 'Hello, Asterum!' 앙코르 공연 장소는?",
-    "options": [
-      "잠실실내체육관",
-      "올림픽홀",
-      "고척스카이돔",
-      "인스파이어 아레나"
-    ],
-    "answer": "잠실실내체육관",
-    "explanation": "앙코르 공연은 2024년 10월 5~6일 잠실실내체육관에서 열렸어요."
-  },
-  {
     "id": "plave_q65",
     "category": "활동",
     "text": "플레이브의 첫 아시아 투어(2025년) 이름은?",
@@ -752,19 +388,6 @@
     ],
     "answer": "DASH: Quantum Leap",
     "explanation": "2025년 첫 아시아 투어 이름은 'DASH: Quantum Leap'이에요."
-  },
-  {
-    "id": "plave_q67",
-    "category": "활동",
-    "text": "2025년 11월 아시아 투어 'DASH: Quantum Leap' 앙코르 공연이 열린 곳은?",
-    "options": [
-      "고척스카이돔",
-      "KSPO DOME",
-      "잠실실내체육관",
-      "인스파이어 아레나"
-    ],
-    "answer": "고척스카이돔",
-    "explanation": "투어 앙코르 공연은 2025년 11월 고척스카이돔에서 열렸어요."
   },
   {
     "id": "plave_a01",
