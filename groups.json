@@ -119,6 +119,36 @@
     "color": "#1F2937"
   },
   {
+    "id": "bigbang",
+    "name": "BIGBANG",
+    "koName": "빅뱅",
+    "type": "boy",
+    "agency": "YG엔터테인먼트",
+    "debutYear": 2006,
+    "fandom": "V.I.P",
+    "color": "#FACC15"
+  },
+  {
+    "id": "plave",
+    "name": "PLAVE",
+    "koName": "플레이브",
+    "type": "boy",
+    "agency": "블래스트(VLAST)",
+    "debutYear": 2023,
+    "fandom": "플리(PLLI)",
+    "color": "#5B6CFF"
+  },
+  {
+    "id": "alldayproject",
+    "name": "ALLDAY PROJECT",
+    "koName": "올데이 프로젝트",
+    "type": "boy",
+    "agency": "더블랙레이블",
+    "debutYear": 2025,
+    "fandom": "DAY ONE",
+    "color": "#64748B"
+  },
+  {
     "id": "blackpink",
     "name": "BLACKPINK",
     "koName": "블랙핑크",
@@ -236,5 +266,35 @@
     "debutYear": 2024,
     "fandom": "리마인",
     "color": "#FF8FA3"
+  },
+  {
+    "id": "fromis9",
+    "name": "fromis_9",
+    "koName": "프로미스나인",
+    "type": "girl",
+    "agency": "어센드",
+    "debutYear": 2018,
+    "fandom": "flover",
+    "color": "#C084FC"
+  },
+  {
+    "id": "kiiikiii",
+    "name": "KiiiKiii",
+    "koName": "키키",
+    "type": "girl",
+    "agency": "스타쉽엔터테인먼트",
+    "debutYear": 2025,
+    "fandom": "티키 (TiiiKiii)",
+    "color": "#A3D639"
+  },
+  {
+    "id": "newjeans",
+    "name": "NewJeans",
+    "koName": "뉴진스",
+    "type": "girl",
+    "agency": "어도어",
+    "debutYear": 2022,
+    "fandom": "버니즈",
+    "color": "#2B5C9E"
   }
 ]

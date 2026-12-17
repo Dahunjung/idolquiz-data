@@ -1,0 +1,695 @@
+[
+  {
+    "id": "kiiikiii_q01",
+    "category": "데뷔",
+    "text": "키키(KiiiKiii)가 데뷔할 당시 소속사는?",
+    "options": [
+      "스타쉽엔터테인먼트",
+      "JYP엔터테인먼트",
+      "쏘스뮤직",
+      "위에화엔터테인먼트"
+    ],
+    "answer": "스타쉽엔터테인먼트",
+    "explanation": "키키는 아이브의 소속사이기도 한 스타쉽엔터테인먼트에서 데뷔했다."
+  },
+  {
+    "id": "kiiikiii_q02",
+    "category": "데뷔",
+    "text": "키키의 데뷔 앨범 'UNCUT GEM'이 발매된 날짜는?",
+    "options": [
+      "2025년 3월 24일",
+      "2025년 3월 10일",
+      "2025년 4월 5일",
+      "2025년 5월 11일"
+    ],
+    "answer": "2025년 3월 24일",
+    "explanation": "2025년 3월 24일 데뷔 앨범 'UNCUT GEM'을 발매하고 같은 날 쇼케이스를 열었다."
+  },
+  {
+    "id": "kiiikiii_q03",
+    "category": "앨범",
+    "text": "키키의 데뷔 앨범 이름은?",
+    "options": [
+      "UNCUT GEM",
+      "Delulu Pack",
+      "WhyKiiiKiii",
+      "DANCING ALONE"
+    ],
+    "answer": "UNCUT GEM",
+    "explanation": "데뷔 앨범은 'UNCUT GEM'(2025). 'Delulu Pack'은 미니 2집, 'WhyKiiiKiii'는 미니 3집이다."
+  },
+  {
+    "id": "kiiikiii_q04",
+    "category": "데뷔",
+    "text": "데뷔 앨범보다 먼저 선공개 싱글 'I DO ME' 음원이 발매된 날짜는?",
+    "options": [
+      "2025년 2월 24일",
+      "2025년 3월 24일",
+      "2025년 2월 10일",
+      "2025년 1월 24일"
+    ],
+    "answer": "2025년 2월 24일",
+    "explanation": "'I DO ME'는 2025년 2월 24일 선공개 싱글로 발매됐다."
+  },
+  {
+    "id": "kiiikiii_q06",
+    "category": "멤버",
+    "text": "데뷔 당시 키키의 멤버 수는?",
+    "options": [
+      "5명",
+      "4명",
+      "6명",
+      "7명"
+    ],
+    "answer": "5명",
+    "explanation": "데뷔 멤버는 지유, 이솔, 수이, 하음, 키야 5명이다."
+  },
+  {
+    "id": "kiiikiii_q07",
+    "category": "앨범",
+    "text": "데뷔 앨범 'UNCUT GEM'에 실린 곡 수는?",
+    "options": [
+      "6곡",
+      "4곡",
+      "5곡",
+      "8곡"
+    ],
+    "answer": "6곡",
+    "explanation": "'UNCUT GEM'은 I DO ME, DEBUT SONG, GROUNDWORK, THERE THEY GO, BTG, ONE OFF 6곡으로 구성됐다."
+  },
+  {
+    "id": "kiiikiii_q09",
+    "category": "노래",
+    "text": "데뷔 앨범 수록곡 'BTG'는 무엇의 줄임말일까요?",
+    "options": [
+      "BEEN THAT GIRL",
+      "BORN TO GROOVE",
+      "BEYOND THE GAME",
+      "BEST THING GIRL"
+    ],
+    "answer": "BEEN THAT GIRL",
+    "explanation": "'BTG'의 정식 제목은 'BTG (BEEN THAT GIRL)'로, 힙합과 EDM을 섞은 곡이다."
+  },
+  {
+    "id": "kiiikiii_q10",
+    "category": "활동",
+    "text": "'I DO ME'에 이어 데뷔 앨범 활동곡으로 뮤직비디오가 앨범과 함께 공개된 곡은?",
+    "options": [
+      "BTG",
+      "ONE OFF",
+      "GROUNDWORK",
+      "THERE THEY GO"
+    ],
+    "answer": "BTG",
+    "explanation": "데뷔 쇼케이스에서 멤버들은 'I DO ME'에 이어 쿨한 매력의 'BTG'로 활동한다고 밝혔고, 'BTG' 뮤직비디오는 3월 24일 앨범과 함께 공개됐다."
+  },
+  {
+    "id": "kiiikiii_q11",
+    "category": "노래",
+    "text": "2025년 2월 23일, 데뷔 전 축하 콘셉트 뮤직비디오가 먼저 공개된 데뷔 앨범 수록곡은?",
+    "options": [
+      "DEBUT SONG",
+      "ONE OFF",
+      "THERE THEY GO",
+      "GROUNDWORK"
+    ],
+    "answer": "DEBUT SONG",
+    "explanation": "'DEBUT SONG' 뮤직비디오가 2025년 2월 23일 선공개됐다."
+  },
+  {
+    "id": "kiiikiii_q12",
+    "category": "활동",
+    "text": "키키가 선공개곡 'I DO ME' 무대를 처음 선보인 음악 프로그램은?",
+    "options": [
+      "엠카운트다운",
+      "뮤직뱅크",
+      "쇼! 음악중심",
+      "인기가요"
+    ],
+    "answer": "엠카운트다운",
+    "explanation": "2025년 2월 27일 Mnet '엠카운트다운'에서 'I DO ME' 무대를 처음 공개했다."
+  },
+  {
+    "id": "kiiikiii_q13",
+    "category": "기록",
+    "text": "키키가 처음으로 음악방송 1위를 차지한 프로그램은?",
+    "options": [
+      "쇼! 음악중심",
+      "쇼! 챔피언",
+      "엠카운트다운",
+      "뮤직뱅크"
+    ],
+    "answer": "쇼! 음악중심",
+    "explanation": "2025년 4월 5일 MBC '쇼! 음악중심'에서 'I DO ME'로 첫 1위를 했다."
+  },
+  {
+    "id": "kiiikiii_q14",
+    "category": "기록",
+    "text": "키키에게 첫 음악방송 1위를 안겨 준 곡은?",
+    "options": [
+      "I DO ME",
+      "BTG",
+      "DEBUT SONG",
+      "DANCING ALONE"
+    ],
+    "answer": "I DO ME",
+    "explanation": "데뷔곡 'I DO ME'로 2025년 4월 5일 '쇼! 음악중심' 1위를 차지했다."
+  },
+  {
+    "id": "kiiikiii_q15",
+    "category": "데뷔",
+    "text": "키키의 데뷔 쇼케이스가 열린 곳은?",
+    "options": [
+      "블루스퀘어 마스터카드홀",
+      "예스24 라이브홀",
+      "올림픽공원 올림픽홀",
+      "고척스카이돔"
+    ],
+    "answer": "블루스퀘어 마스터카드홀",
+    "explanation": "2025년 3월 24일 서울 한남동 블루스퀘어 마스터카드홀에서 데뷔 쇼케이스를 열었다."
+  },
+  {
+    "id": "kiiikiii_q16",
+    "category": "데뷔",
+    "text": "키키는 스타쉽엔터테인먼트가 아이브 이후 약 몇 년 만에 선보인 걸그룹일까요?",
+    "options": [
+      "약 4년",
+      "약 2년",
+      "약 6년",
+      "약 8년"
+    ],
+    "answer": "약 4년",
+    "explanation": "키키는 2021년 데뷔한 아이브 이후 약 4년 만의 스타쉽 걸그룹이다."
+  },
+  {
+    "id": "kiiikiii_q17",
+    "category": "기록",
+    "text": "데뷔 앨범 'UNCUT GEM'의 써클 주간 앨범 차트 최고 순위는?",
+    "options": [
+      "1위",
+      "3위",
+      "5위",
+      "10위"
+    ],
+    "answer": "1위",
+    "explanation": "'UNCUT GEM'은 발매 주(2025년 3월 23~29일) 써클 주간 앨범 차트 1위에 올랐다."
+  },
+  {
+    "id": "kiiikiii_q19",
+    "category": "멤버",
+    "text": "데뷔 당시 키키의 맏언니(2005년생)는?",
+    "options": [
+      "이솔",
+      "지유",
+      "수이",
+      "하음"
+    ],
+    "answer": "이솔",
+    "explanation": "2005년생 이솔이 맏언니이고 지유·수이·하음은 2006년생, 키야는 2010년생이다."
+  },
+  {
+    "id": "kiiikiii_q20",
+    "category": "멤버",
+    "text": "키키의 막내는?",
+    "options": [
+      "키야",
+      "하음",
+      "수이",
+      "지유"
+    ],
+    "answer": "키야",
+    "explanation": "2010년생 키야가 막내다."
+  },
+  {
+    "id": "kiiikiii_q21",
+    "category": "멤버",
+    "text": "데뷔 당시 2006년생 멤버는 몇 명이었을까요?",
+    "options": [
+      "3명",
+      "1명",
+      "2명",
+      "4명"
+    ],
+    "answer": "3명",
+    "explanation": "지유, 수이, 하음 세 명이 2006년생이다."
+  },
+  {
+    "id": "kiiikiii_q23",
+    "category": "멤버",
+    "text": "키키의 리더는?",
+    "options": [
+      "지유",
+      "이솔",
+      "수이",
+      "키야"
+    ],
+    "answer": "지유",
+    "explanation": "지유는 데뷔 인터뷰에서 나이로는 둘째이자 팀의 리더라고 소개했다."
+  },
+  {
+    "id": "kiiikiii_q29",
+    "category": "멤버",
+    "text": "키키 멤버 중 가장 마지막으로 합류한 연습생은?",
+    "options": [
+      "키야",
+      "하음",
+      "수이",
+      "이솔"
+    ],
+    "answer": "키야",
+    "explanation": "막내 키야가 마지막으로 합류한 연습생이다."
+  },
+  {
+    "id": "kiiikiii_q30",
+    "category": "팬덤",
+    "text": "키키의 공식 팬덤명은?",
+    "options": [
+      "티키",
+      "키링",
+      "키위",
+      "티티"
+    ],
+    "answer": "티키",
+    "explanation": "공식 팬덤(팬클럽)명은 '티키(TiiiKiii)'다."
+  },
+  {
+    "id": "kiiikiii_q31",
+    "category": "팬덤",
+    "text": "팬덤명 '티키(TiiiKiii)'의 유래가 된 말은?",
+    "options": [
+      "티키타카",
+      "티켓",
+      "티타임",
+      "티아라"
+    ],
+    "answer": "티키타카",
+    "explanation": "손발이 척척 맞는 '티키타카'처럼 키키와 호흡하며 웃음을 나누는 팬이라는 뜻이다."
+  },
+  {
+    "id": "kiiikiii_q32",
+    "category": "데뷔",
+    "text": "그룹 이름 '키키'가 본뜬 소리는?",
+    "options": [
+      "키득키득 웃는 소리",
+      "새가 우는 소리",
+      "문 여는 소리",
+      "박수 소리"
+    ],
+    "answer": "키득키득 웃는 소리",
+    "explanation": "'키키'는 웃음소리를 흉내 낸 말로, 웃음과 즐거움을 잃지 않겠다는 뜻을 담았다."
+  },
+  {
+    "id": "kiiikiii_q33",
+    "category": "노래",
+    "text": "2025년 8월 6일 발매된 키키의 첫 디지털 싱글 타이틀곡은?",
+    "options": [
+      "DANCING ALONE",
+      "To Me From Me",
+      "Go On",
+      "Strawberry Cheesegame"
+    ],
+    "answer": "DANCING ALONE",
+    "explanation": "첫 디지털 싱글 'DANCING ALONE'은 2025년 8월 6일 발매됐다."
+  },
+  {
+    "id": "kiiikiii_q34",
+    "category": "노래",
+    "text": "디지털 싱글 'DANCING ALONE'의 수록곡 'Strawberry Cheesegame'의 한국어 제목은?",
+    "options": [
+      "딸기게임",
+      "치즈게임",
+      "딸기우유",
+      "딸기치즈케이크"
+    ],
+    "answer": "딸기게임",
+    "explanation": "수록곡 'Strawberry Cheesegame(딸기게임)'은 친구 사이의 질투와 호감을 담은 곡이다."
+  },
+  {
+    "id": "kiiikiii_q35",
+    "category": "노래",
+    "text": "2025년 11월 발매된 키키의 'To Me From Me'를 프로듀싱한 사람은?",
+    "options": [
+      "타블로",
+      "박진영",
+      "지코",
+      "라도"
+    ],
+    "answer": "타블로",
+    "explanation": "에픽하이 타블로가 프로듀싱한 곡이다."
+  },
+  {
+    "id": "kiiikiii_q36",
+    "category": "활동",
+    "text": "키키가 주인공으로 등장한 카카오엔터테인먼트 웹소설 제목은?",
+    "options": [
+      "Dear.X: 내일의 내가 오늘의 나에게",
+      "선재 업고 튀어",
+      "키키의 비밀일기",
+      "Uncut Gem: 원석"
+    ],
+    "answer": "Dear.X: 내일의 내가 오늘의 나에게",
+    "explanation": "웹소설 'Dear.X: 내일의 내가 오늘의 나에게'의 주인공이 키키이고, 'To Me From Me'가 이 작품의 OST다."
+  },
+  {
+    "id": "kiiikiii_q37",
+    "category": "활동",
+    "text": "웹소설 'Dear.X'가 독점 공개된 플랫폼은?",
+    "options": [
+      "카카오페이지",
+      "네이버 시리즈",
+      "리디",
+      "문피아"
+    ],
+    "answer": "카카오페이지",
+    "explanation": "카카오엔터테인먼트와 함께한 이 웹소설은 카카오페이지에서 공개됐다."
+  },
+  {
+    "id": "kiiikiii_q38",
+    "category": "앨범",
+    "text": "키키의 두 번째 미니앨범(EP) 이름은?",
+    "options": [
+      "Delulu Pack",
+      "UNCUT GEM",
+      "WhyKiiiKiii",
+      "Underdogs"
+    ],
+    "answer": "Delulu Pack",
+    "explanation": "미니 2집 'Delulu Pack'은 2026년 1월 26일 발매됐다."
+  },
+  {
+    "id": "kiiikiii_q39",
+    "category": "앨범",
+    "text": "미니 2집 'Delulu Pack'이 발매된 날짜는?",
+    "options": [
+      "2026년 1월 26일",
+      "2025년 11월 4일",
+      "2026년 3월 24일",
+      "2026년 8월 10일"
+    ],
+    "answer": "2026년 1월 26일",
+    "explanation": "'Delulu Pack'과 타이틀곡 '404 (New Era)'는 2026년 1월 26일 발매됐다."
+  },
+  {
+    "id": "kiiikiii_q40",
+    "category": "노래",
+    "text": "'404 (New Era)'의 제목 '404'가 따온 것은?",
+    "options": [
+      "웹 오류 코드 '404 Not Found'",
+      "숙소 호수 404호",
+      "데뷔 400일",
+      "4월 4일"
+    ],
+    "answer": "웹 오류 코드 '404 Not Found'",
+    "explanation": "HTTP '404 Not Found' 오류를 경계 너머의 자유를 뜻하는 비유로 썼다."
+  },
+  {
+    "id": "kiiikiii_q41",
+    "category": "기록",
+    "text": "'404 (New Era)'로 컴백 후 처음 음악방송 1위를 한 프로그램은?",
+    "options": [
+      "쇼! 챔피언",
+      "인기가요",
+      "뮤직뱅크",
+      "더쇼"
+    ],
+    "answer": "쇼! 챔피언",
+    "explanation": "2026년 2월 4일 MBC M '쇼! 챔피언'에서 컴백 첫 1위를 했다."
+  },
+  {
+    "id": "kiiikiii_q42",
+    "category": "기록",
+    "text": "키키에게 데뷔 첫 멜론 TOP100 1위를 안긴 곡은?",
+    "options": [
+      "404 (New Era)",
+      "I DO ME",
+      "DANCING ALONE",
+      "Pop Off Pop Off"
+    ],
+    "answer": "404 (New Era)",
+    "explanation": "'404 (New Era)'가 발매 약 보름 만인 2026년 2월 멜론 TOP100 1위에 올랐다."
+  },
+  {
+    "id": "kiiikiii_q43",
+    "category": "기록",
+    "text": "미국 빌보드 스태프가 뽑은 '2026 최고의 K팝 노래(현재까지)' 목록에서 '404 (New Era)'의 순위는?",
+    "options": [
+      "1위",
+      "3위",
+      "5위",
+      "10위"
+    ],
+    "answer": "1위",
+    "explanation": "빌보드의 2026년 중간 결산 스태프 선정 목록에서 '404 (New Era)'가 1위를 했다."
+  },
+  {
+    "id": "kiiikiii_q44",
+    "category": "수상",
+    "text": "제69회 그래미 어워드에 신설된 '베스트 아시안 팝 뮤직 퍼포먼스' 부문 후보에 오른 키키의 곡은?",
+    "options": [
+      "404 (New Era)",
+      "I DO ME",
+      "Pop Off Pop Off",
+      "DANCING ALONE"
+    ],
+    "answer": "404 (New Era)",
+    "explanation": "2026년 11월 발표된 후보에서 '404 (New Era)'가 키키의 첫 그래미 후보가 됐다."
+  },
+  {
+    "id": "kiiikiii_q45",
+    "category": "수상",
+    "text": "그래미 '베스트 아시안 팝 뮤직 퍼포먼스' 부문에 키키와 함께 후보에 오른 같은 소속사 그룹은?",
+    "options": [
+      "아이브",
+      "몬스타엑스",
+      "우주소녀",
+      "크래비티"
+    ],
+    "answer": "아이브",
+    "explanation": "같은 스타쉽 소속 아이브의 'BANG BANG'도 후보에 올랐다."
+  },
+  {
+    "id": "kiiikiii_q46",
+    "category": "앨범",
+    "text": "다음 중 미니 2집 'Delulu Pack'에 실리지 않은 곡은?",
+    "options": [
+      "GROUNDWORK",
+      "Delulu",
+      "Underdogs",
+      "멍냥"
+    ],
+    "answer": "GROUNDWORK",
+    "explanation": "'GROUNDWORK'는 데뷔 앨범 'UNCUT GEM' 수록곡이다. 'Delulu Pack'에는 Delulu, 404 (New Era), Underdogs, 멍냥, Dizzy, To Me From Me가 실렸다."
+  },
+  {
+    "id": "kiiikiii_q47",
+    "category": "노래",
+    "text": "2026년 8월 발매된 미니 3집 'WhyKiiiKiii'의 타이틀곡은?",
+    "options": [
+      "Pop Off Pop Off",
+      "Ever2Late!",
+      "Sweet Sour",
+      "Blue Hour"
+    ],
+    "answer": "Pop Off Pop Off",
+    "explanation": "'WhyKiiiKiii'(2026년 8월 10일)의 타이틀곡은 'Pop Off Pop Off'다."
+  },
+  {
+    "id": "kiiikiii_q48",
+    "category": "노래",
+    "text": "미니 3집 수록곡 'Candy Pink Magic Hole Flip Phone'의 한국어 부제는?",
+    "options": [
+      "나 어떡해",
+      "너 어때",
+      "나 몰라",
+      "어쩌라고"
+    ],
+    "answer": "나 어떡해",
+    "explanation": "곡 제목은 'Candy Pink Magic Hole Flip Phone (나 어떡해)'이며 스톱모션 영상이 먼저 공개됐다."
+  },
+  {
+    "id": "kiiikiii_q49",
+    "category": "활동",
+    "text": "키키의 첫 단독 팬콘서트 이름은?",
+    "options": [
+      "KiiiKiii FesTiiival",
+      "KiiiKiii Party Time",
+      "TiiiKiii Day",
+      "UNCUT GEM LIVE"
+    ],
+    "answer": "KiiiKiii FesTiiival",
+    "explanation": "첫 팬콘서트 'KiiiKiii FesTiiival'을 서울 블루스퀘어에서 열었다."
+  },
+  {
+    "id": "kiiikiii_q50",
+    "category": "활동",
+    "text": "첫 팬콘서트 'KiiiKiii FesTiiival' 서울 공연이 열린 시기는?",
+    "options": [
+      "2026년 5월",
+      "2025년 8월",
+      "2025년 12월",
+      "2026년 10월"
+    ],
+    "answer": "2026년 5월",
+    "explanation": "2026년 5월 16~17일 서울 블루스퀘어 우리WON뱅킹홀에서 열렸다."
+  },
+  {
+    "id": "kiiikiii_q51",
+    "category": "활동",
+    "text": "2026년 10월 'KiiiKiii FesTiiival JAPAN Edition'이 열린 도쿄 공연장은?",
+    "options": [
+      "Zepp Haneda",
+      "도쿄돔",
+      "닛폰 부도칸",
+      "요코하마 아레나"
+    ],
+    "answer": "Zepp Haneda",
+    "explanation": "2026년 10월 25일 도쿄 Zepp Haneda에서 열렸고 전석 매진됐다."
+  },
+  {
+    "id": "kiiikiii_q52",
+    "category": "활동",
+    "text": "키키가 2026년 서울색 홍보대사로 알린 2026년 서울색의 이름은?",
+    "options": [
+      "모닝옐로우",
+      "스카이블루",
+      "체리핑크",
+      "포레스트그린"
+    ],
+    "answer": "모닝옐로우",
+    "explanation": "2026년 1월 서울시 서울색 홍보대사로 위촉돼 '모닝옐로우'를 알렸다."
+  },
+  {
+    "id": "kiiikiii_q53",
+    "category": "활동",
+    "text": "2026년 7월 키키는 서울 어느 구의 홍보대사로 위촉됐을까요?",
+    "options": [
+      "강남구",
+      "마포구",
+      "성동구",
+      "종로구"
+    ],
+    "answer": "강남구",
+    "explanation": "강남구가 민선 9기 첫 홍보대사로 키키를 위촉했고 임기는 2년이다."
+  },
+  {
+    "id": "kiiikiii_q54",
+    "category": "활동",
+    "text": "키키의 자체 예능 콘텐츠 이름은?",
+    "options": [
+      "키키팡팡",
+      "키키톡톡",
+      "키키로그",
+      "키키랜드"
+    ],
+    "answer": "키키팡팡",
+    "explanation": "데뷔 100일 무렵 공식 유튜브에서 자체 콘텐츠 '키키팡팡'을 시작했다."
+  },
+  {
+    "id": "kiiikiii_q55",
+    "category": "활동",
+    "text": "'키키팡팡' 시즌1 첫 화에서 멤버들이 떠난 곳은?",
+    "options": [
+      "시골(촌캉스)",
+      "제주도 바다",
+      "놀이공원",
+      "캠핑장"
+    ],
+    "answer": "시골(촌캉스)",
+    "explanation": "1화 제목은 '유기농 아이돌의 동물농장 촌캉스, 키키 시골에 가다'였다."
+  },
+  {
+    "id": "kiiikiii_q57",
+    "category": "수상",
+    "text": "키키가 'AAA 2025'에서 신인상과 베스트 퍼포먼스를 받은 시상식이 열린 도시는?",
+    "options": [
+      "가오슝",
+      "도쿄",
+      "방콕",
+      "마카오"
+    ],
+    "answer": "가오슝",
+    "explanation": "AAA 2025는 2025년 12월 6일 대만 가오슝 국가체육장에서 열렸다."
+  },
+  {
+    "id": "kiiikiii_q58",
+    "category": "수상",
+    "text": "'2025 멜론뮤직어워드(MMA2025)'에서 키키가 '올해의 뮤직비디오'상을 받은 곡은?",
+    "options": [
+      "I DO ME",
+      "BTG",
+      "DANCING ALONE",
+      "DEBUT SONG"
+    ],
+    "answer": "I DO ME",
+    "explanation": "MMA2025에서 데뷔곡 'I DO ME'로 올해의 뮤직비디오상을 받았다."
+  },
+  {
+    "id": "kiiikiii_q59",
+    "category": "수상",
+    "text": "2025년 제34회 서울가요대상 신인상에 이어, 2026년 제35회 서울가요대상에서 키키가 받은 상은?",
+    "options": [
+      "본상",
+      "대상",
+      "신인상",
+      "인기상"
+    ],
+    "answer": "본상",
+    "explanation": "2026년 6월 제35회 서울가요대상에서 본상을 받아 2년 연속 수상했다."
+  },
+  {
+    "id": "kiiikiii_q61",
+    "category": "활동",
+    "text": "막내 키야가 KBS 유튜브 '리무진서비스'에서 이무진과 듀엣으로 부른 원더걸스 노래는?",
+    "options": [
+      "Why So Lonely",
+      "Tell Me",
+      "Nobody",
+      "So Hot"
+    ],
+    "answer": "Why So Lonely",
+    "explanation": "2025년 8월 '리무진서비스'에서 이무진과 원더걸스 'Why So Lonely'를 함께 불렀다."
+  },
+  {
+    "id": "kiiikiii_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "I DO ME",
+      "BTG",
+      "DANCING ALONE",
+      "DEBUT SONG"
+    ],
+    "answer": "I DO ME",
+    "audio": "audio/kiiikiii_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "kiiikiii_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "404 (New Era)",
+      "Pop Off Pop Off",
+      "Delulu",
+      "Underdogs"
+    ],
+    "answer": "404 (New Era)",
+    "audio": "audio/kiiikiii_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "kiiikiii_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "I DO ME",
+      "404 (New Era)",
+      "DANCING ALONE",
+      "Pop Off Pop Off"
+    ],
+    "answer": "I DO ME",
+    "image": "images/kiiikiii_mv1.jpg"
+  }
+]

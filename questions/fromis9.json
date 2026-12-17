@@ -1,0 +1,799 @@
+[
+  {
+    "id": "fromis9_q01",
+    "category": "데뷔",
+    "text": "프로미스나인의 정식 데뷔일은 언제일까요?",
+    "options": [
+      "2018년 1월 24일",
+      "2017년 11월 30일",
+      "2018년 6월 5일",
+      "2018년 3월 14일"
+    ],
+    "answer": "2018년 1월 24일",
+    "explanation": "2018년 1월 24일 첫 미니앨범 'To. Heart'로 정식 데뷔했습니다."
+  },
+  {
+    "id": "fromis9_q02",
+    "category": "앨범",
+    "text": "프로미스나인의 데뷔 앨범(첫 미니앨범) 이름은?",
+    "options": [
+      "To. Heart",
+      "To. Day",
+      "From.9",
+      "FUN FACTORY"
+    ],
+    "answer": "To. Heart",
+    "explanation": "첫 미니앨범 'To. Heart'로 데뷔했고, 써클(가온) 앨범 차트 4위로 진입했습니다."
+  },
+  {
+    "id": "fromis9_q03",
+    "category": "노래",
+    "text": "프로미스나인의 데뷔 타이틀곡은?",
+    "options": [
+      "To Heart",
+      "유리구두",
+      "두근두근 (DKDK)",
+      "LOVE BOMB"
+    ],
+    "answer": "To Heart",
+    "explanation": "데뷔 미니앨범 'To. Heart'의 타이틀곡은 동명의 'To Heart'입니다."
+  },
+  {
+    "id": "fromis9_q04",
+    "category": "데뷔",
+    "text": "프로미스나인 멤버를 뽑은 서바이벌 프로그램은?",
+    "options": [
+      "아이돌학교",
+      "식스틴",
+      "프로듀스 101",
+      "믹스나인"
+    ],
+    "answer": "아이돌학교",
+    "explanation": "2017년 Mnet '아이돌학교'에서 시청자 투표로 9명이 선발되었습니다."
+  },
+  {
+    "id": "fromis9_q05",
+    "category": "데뷔",
+    "text": "'아이돌학교'를 방송한 채널은?",
+    "options": [
+      "Mnet",
+      "JTBC",
+      "KBS2",
+      "SBS"
+    ],
+    "answer": "Mnet",
+    "explanation": "'아이돌학교'는 2017년 7월~9월 Mnet에서 방송되었습니다."
+  },
+  {
+    "id": "fromis9_q06",
+    "category": "멤버",
+    "text": "프로미스나인 데뷔 당시 멤버 수는?",
+    "options": [
+      "9명",
+      "8명",
+      "7명",
+      "5명"
+    ],
+    "answer": "9명",
+    "explanation": "아이돌학교 최종 9명으로 데뷔했고, 팀명의 숫자 9도 여기서 나왔습니다."
+  },
+  {
+    "id": "fromis9_q07",
+    "category": "멤버",
+    "text": "'아이돌학교' 최종 순위 1위로 프로미스나인에 합류한 멤버는?",
+    "options": [
+      "노지선",
+      "송하영",
+      "이새롬",
+      "이채영"
+    ],
+    "answer": "노지선",
+    "explanation": "최종회 투표에서 노지선이 1위, 송하영 2위, 이새롬 3위였습니다."
+  },
+  {
+    "id": "fromis9_q08",
+    "category": "멤버",
+    "text": "'아이돌학교' 최종 순위 2위를 차지한 멤버는?",
+    "options": [
+      "송하영",
+      "박지원",
+      "이나경",
+      "백지헌"
+    ],
+    "answer": "송하영",
+    "explanation": "송하영은 1위 노지선과 근소한 차이로 최종 2위를 기록했습니다."
+  },
+  {
+    "id": "fromis9_q09",
+    "category": "멤버",
+    "text": "'아이돌학교'에서 최종 9위로 마지막 데뷔 자리를 차지한 멤버는?",
+    "options": [
+      "장규리",
+      "백지헌",
+      "이서연",
+      "박지원"
+    ],
+    "answer": "장규리",
+    "explanation": "최종 9위는 장규리, 8위는 백지헌, 7위는 이서연이었습니다."
+  },
+  {
+    "id": "fromis9_q10",
+    "category": "데뷔",
+    "text": "'아이돌학교'에 참가한 참가자 수는?",
+    "options": [
+      "41명",
+      "101명",
+      "50명",
+      "36명"
+    ],
+    "answer": "41명",
+    "explanation": "41명의 참가자 가운데 9명이 프로미스나인으로 데뷔했습니다."
+  },
+  {
+    "id": "fromis9_q11",
+    "category": "데뷔",
+    "text": "'아이돌학교'에서 담임선생님을 맡은 사람은?",
+    "options": [
+      "김희철",
+      "이순재",
+      "바다",
+      "장진영"
+    ],
+    "answer": "김희철",
+    "explanation": "슈퍼주니어 김희철이 담임선생님이었고, 교장은 배우 이순재였습니다."
+  },
+  {
+    "id": "fromis9_q12",
+    "category": "데뷔",
+    "text": "'아이돌학교'의 교장 선생님 역할을 맡은 배우는?",
+    "options": [
+      "이순재",
+      "신구",
+      "김영철",
+      "최불암"
+    ],
+    "answer": "이순재",
+    "explanation": "원로 배우 이순재가 아이돌학교 교장을 맡았습니다."
+  },
+  {
+    "id": "fromis9_q13",
+    "category": "노래",
+    "text": "프로미스나인이 정식 데뷔 전 발표한 프리데뷔 싱글은?",
+    "options": [
+      "유리구두",
+      "To Heart",
+      "CLOVER",
+      "물들어"
+    ],
+    "answer": "유리구두",
+    "explanation": "2017년 11월 30일 프리데뷔 싱글 '유리구두'를 발표했습니다."
+  },
+  {
+    "id": "fromis9_q14",
+    "category": "활동",
+    "text": "프리데뷔곡 '유리구두'를 처음 선보인 무대는?",
+    "options": [
+      "2017 MAMA",
+      "2017 멜론뮤직어워드",
+      "2018 골든디스크",
+      "KCON 2017"
+    ],
+    "answer": "2017 MAMA",
+    "explanation": "2017년 11월 29일 일본에서 열린 MAMA에서 첫 무대를 가졌고 다음 날 음원이 나왔습니다."
+  },
+  {
+    "id": "fromis9_q15",
+    "category": "활동",
+    "text": "아이돌학교가 끝난 뒤 2017년 방송된 프로미스나인의 데뷔 전 리얼리티는?",
+    "options": [
+      "프로미스의 방",
+      "채널 나인",
+      "프로미스나인 쇼",
+      "아이돌룸"
+    ],
+    "answer": "프로미스의 방",
+    "explanation": "Mnet '프로미스의 방'(2017.10~11) 마지막 회 이후 팀명이 fromis_9으로 바뀌었습니다."
+  },
+  {
+    "id": "fromis9_q16",
+    "category": "데뷔",
+    "text": "팀명 'fromis_9'의 'fromis'가 뜻하는 것은?",
+    "options": [
+      "From Idol School",
+      "From Miss",
+      "Forever Promise",
+      "Friends of Music"
+    ],
+    "answer": "From Idol School",
+    "explanation": "'From Idol School'의 줄임말로, 한국어로 '프로미스(약속)'처럼 들립니다."
+  },
+  {
+    "id": "fromis9_q17",
+    "category": "팬덤",
+    "text": "프로미스나인의 공식 팬덤명은?",
+    "options": [
+      "플로버",
+      "플로리",
+      "프롬",
+      "나인즈"
+    ],
+    "answer": "플로버",
+    "explanation": "팬덤명은 flover(플로버)입니다."
+  },
+  {
+    "id": "fromis9_q18",
+    "category": "팬덤",
+    "text": "팬덤명 '플로버(flover)'에 들어 있는 식물 이름은?",
+    "options": [
+      "클로버",
+      "라벤더",
+      "튤립",
+      "데이지"
+    ],
+    "answer": "클로버",
+    "explanation": "fromis_9의 f와 클로버(clover)를 합친 이름으로, 'lover'의 뜻도 담겨 있습니다."
+  },
+  {
+    "id": "fromis9_q19",
+    "category": "멤버",
+    "text": "데뷔 당시 프로미스나인의 막내 멤버는?",
+    "options": [
+      "백지헌",
+      "이나경",
+      "이채영",
+      "이서연"
+    ],
+    "answer": "백지헌",
+    "explanation": "백지헌은 2003년 4월 17일생으로 팀의 막내입니다."
+  },
+  {
+    "id": "fromis9_q20",
+    "category": "멤버",
+    "text": "데뷔 당시 프로미스나인의 리더를 맡은 멤버는?",
+    "options": [
+      "이새롬",
+      "송하영",
+      "노지선",
+      "장규리"
+    ],
+    "answer": "이새롬",
+    "explanation": "이새롬이 데뷔 때부터 2024년까지 리더를 맡았습니다."
+  },
+  {
+    "id": "fromis9_q21",
+    "category": "멤버",
+    "text": "데뷔 전 트와이스를 탄생시킨 서바이벌 '식스틴'에 출연했던 멤버는?",
+    "options": [
+      "박지원",
+      "송하영",
+      "이나경",
+      "노지선"
+    ],
+    "answer": "박지원",
+    "explanation": "박지원은 JYP 연습생 시절 '식스틴'에 출연했고, 이후 아이돌학교를 거쳐 데뷔했습니다."
+  },
+  {
+    "id": "fromis9_q23",
+    "category": "멤버",
+    "text": "박지원의 출신 지역은?",
+    "options": [
+      "부산",
+      "광주",
+      "대구",
+      "인천"
+    ],
+    "answer": "부산",
+    "explanation": "박지원은 1998년 3월 20일 부산에서 태어났습니다."
+  },
+  {
+    "id": "fromis9_q24",
+    "category": "멤버",
+    "text": "백지헌의 출신 지역은?",
+    "options": [
+      "전라남도 보성",
+      "경상북도 포항",
+      "광주광역시",
+      "강원도 춘천"
+    ],
+    "answer": "전라남도 보성",
+    "explanation": "백지헌은 전라남도 보성 출신입니다."
+  },
+  {
+    "id": "fromis9_q25",
+    "category": "멤버",
+    "text": "이채영의 출신 지역은?",
+    "options": [
+      "경상북도 포항",
+      "부산",
+      "전라남도 보성",
+      "제주"
+    ],
+    "answer": "경상북도 포항",
+    "explanation": "이채영은 2000년 5월 14일 경북 포항에서 태어났습니다."
+  },
+  {
+    "id": "fromis9_q26",
+    "category": "멤버",
+    "text": "송하영의 생일은?",
+    "options": [
+      "9월 29일",
+      "3월 20일",
+      "5월 14일",
+      "6월 1일"
+    ],
+    "answer": "9월 29일",
+    "explanation": "송하영은 1997년 9월 29일 광주에서 태어났습니다."
+  },
+  {
+    "id": "fromis9_q27",
+    "category": "노래",
+    "text": "두 번째 미니앨범 'To. Day'(2018)의 타이틀곡은?",
+    "options": [
+      "두근두근 (DKDK)",
+      "To Heart",
+      "LOVE BOMB",
+      "FUN!"
+    ],
+    "answer": "두근두근 (DKDK)",
+    "explanation": "2018년 6월 5일 발매한 'To. Day'의 타이틀곡은 '두근두근 (DKDK)'입니다."
+  },
+  {
+    "id": "fromis9_q28",
+    "category": "노래",
+    "text": "2018년 10월 스페셜 싱글 'From.9'의 타이틀곡은?",
+    "options": [
+      "LOVE BOMB",
+      "DANCING QUEEN",
+      "물들어",
+      "FUN!"
+    ],
+    "answer": "LOVE BOMB",
+    "explanation": "'From.9'(2018.10.10)의 타이틀곡은 'LOVE BOMB'입니다."
+  },
+  {
+    "id": "fromis9_q29",
+    "category": "노래",
+    "text": "첫 싱글 앨범 'FUN FACTORY'(2019)의 타이틀곡은?",
+    "options": [
+      "FUN!",
+      "LOVE RUMPUMPUM",
+      "FLY HIGH",
+      "WE GO"
+    ],
+    "answer": "FUN!",
+    "explanation": "2019년 6월 4일 발매한 'FUN FACTORY'의 타이틀곡은 'FUN!'입니다."
+  },
+  {
+    "id": "fromis9_q30",
+    "category": "노래",
+    "text": "세 번째 미니앨범 'My Little Society'(2020)의 타이틀곡은?",
+    "options": [
+      "Feel Good (SECRET CODE)",
+      "Weather",
+      "별의 밤",
+      "Somebody to love"
+    ],
+    "answer": "Feel Good (SECRET CODE)",
+    "explanation": "2020년 9월 16일 발매, 타이틀곡은 'Feel Good (SECRET CODE)'입니다."
+  },
+  {
+    "id": "fromis9_q31",
+    "category": "노래",
+    "text": "싱글 앨범 '9 Way Ticket'(2021)의 타이틀곡은?",
+    "options": [
+      "WE GO",
+      "Airplane Mode",
+      "Promise",
+      "Talk & Talk"
+    ],
+    "answer": "WE GO",
+    "explanation": "2021년 5월 17일 발매한 '9 Way Ticket'의 타이틀곡은 'WE GO'입니다."
+  },
+  {
+    "id": "fromis9_q32",
+    "category": "기록",
+    "text": "프로미스나인에게 첫 음악방송 1위를 안겨 준 곡은?",
+    "options": [
+      "Talk & Talk",
+      "WE GO",
+      "DM",
+      "Feel Good (SECRET CODE)"
+    ],
+    "answer": "Talk & Talk",
+    "explanation": "2021년 9월 7일 SBS MTV '더 쇼'에서 'Talk & Talk'로 첫 1위를 했습니다."
+  },
+  {
+    "id": "fromis9_q33",
+    "category": "기록",
+    "text": "프로미스나인이 첫 음악방송 1위를 차지한 프로그램은?",
+    "options": [
+      "더 쇼",
+      "쇼 챔피언",
+      "엠카운트다운",
+      "인기가요"
+    ],
+    "answer": "더 쇼",
+    "explanation": "'Talk & Talk'로 SBS MTV '더 쇼'에서 데뷔 첫 1위를 했습니다."
+  },
+  {
+    "id": "fromis9_q35",
+    "category": "노래",
+    "text": "네 번째 미니앨범 'Midnight Guest'(2022)의 타이틀곡은?",
+    "options": [
+      "DM",
+      "Escape Room",
+      "Hush Hush",
+      "0g"
+    ],
+    "answer": "DM",
+    "explanation": "2022년 1월 17일 발매한 'Midnight Guest'의 타이틀곡은 'DM'입니다."
+  },
+  {
+    "id": "fromis9_q36",
+    "category": "앨범",
+    "text": "'Stay This Way'가 타이틀곡인 앨범은?",
+    "options": [
+      "From Our Memento Box",
+      "Midnight Guest",
+      "Unlock My World",
+      "My Little Society"
+    ],
+    "answer": "From Our Memento Box",
+    "explanation": "2022년 6월 27일 발매한 다섯 번째 미니앨범 'From Our Memento Box'의 타이틀곡입니다."
+  },
+  {
+    "id": "fromis9_q38",
+    "category": "앨범",
+    "text": "2023년 발매한 프로미스나인의 첫 정규 앨범은?",
+    "options": [
+      "Unlock My World",
+      "Glow ME",
+      "From Our 20's",
+      "Supersonic"
+    ],
+    "answer": "Unlock My World",
+    "explanation": "2023년 6월 5일 정규 1집 'Unlock My World'를 발매했습니다."
+  },
+  {
+    "id": "fromis9_q39",
+    "category": "노래",
+    "text": "정규 1집 'Unlock My World'의 타이틀곡은?",
+    "options": [
+      "#menow",
+      "Attitude",
+      "Wishlist",
+      "Prom Night"
+    ],
+    "answer": "#menow",
+    "explanation": "정규 1집의 타이틀곡은 '#menow'로, 더 쇼에서 1위를 했습니다."
+  },
+  {
+    "id": "fromis9_q40",
+    "category": "앨범",
+    "text": "'Supersonic'(2024)은 어떤 형태로 발매되었을까요?",
+    "options": [
+      "싱글 앨범",
+      "정규 앨범",
+      "미니 앨범",
+      "디지털 싱글"
+    ],
+    "answer": "싱글 앨범",
+    "explanation": "2024년 8월 12일 다섯 번째 싱글 앨범 'Supersonic'으로 발매되었습니다."
+  },
+  {
+    "id": "fromis9_q42",
+    "category": "활동",
+    "text": "프로미스나인이 플레디스엔터테인먼트로 소속을 옮긴다고 발표된 해는?",
+    "options": [
+      "2021년",
+      "2019년",
+      "2020년",
+      "2022년"
+    ],
+    "answer": "2021년",
+    "explanation": "2021년 8월 16일 플레디스로 이적한다는 발표가 나왔습니다."
+  },
+  {
+    "id": "fromis9_q43",
+    "category": "멤버",
+    "text": "장규리가 프로미스나인을 떠난 시기는?",
+    "options": [
+      "2022년 7월",
+      "2021년 12월",
+      "2023년 1월",
+      "2024년 12월"
+    ],
+    "answer": "2022년 7월",
+    "explanation": "2022년 7월 28일 발표 후 7월 31일 계약 만료로 팀을 떠났습니다."
+  },
+  {
+    "id": "fromis9_q44",
+    "category": "활동",
+    "text": "2018년 Mnet '프로듀스48'에 참가한 프로미스나인 멤버는?",
+    "options": [
+      "장규리",
+      "노지선",
+      "이서연",
+      "이나경"
+    ],
+    "answer": "장규리",
+    "explanation": "장규리가 2018년 '프로듀스48'에 참가해 그 기간 팀은 8인으로 활동했습니다."
+  },
+  {
+    "id": "fromis9_q45",
+    "category": "활동",
+    "text": "플레디스로 옮기기 전 2018년 9월부터 프로미스나인을 매니지먼트한 회사는?",
+    "options": [
+      "오프더레코드",
+      "스톤뮤직",
+      "하이브",
+      "스타쉽"
+    ],
+    "answer": "오프더레코드",
+    "explanation": "2018년 9월부터 오프더레코드 엔터테인먼트가 활동을 맡았습니다."
+  },
+  {
+    "id": "fromis9_q46",
+    "category": "활동",
+    "text": "프로미스나인 데뷔 당시(2018년 1월) 매니지먼트를 맡은 회사는?",
+    "options": [
+      "스톤뮤직엔터테인먼트",
+      "오프더레코드",
+      "플레디스",
+      "어센드"
+    ],
+    "answer": "스톤뮤직엔터테인먼트",
+    "explanation": "데뷔 때는 CJ E&M 계열 스톤뮤직엔터테인먼트가 매니지먼트했습니다."
+  },
+  {
+    "id": "fromis9_q47",
+    "category": "활동",
+    "text": "2025년 1월 송하영·박지원·이채영·이나경·백지헌 5명이 전속계약을 맺은 회사는?",
+    "options": [
+      "어센드",
+      "플레디스",
+      "오프더레코드",
+      "스톤뮤직"
+    ],
+    "answer": "어센드",
+    "explanation": "2025년 1월 26일 5명이 어센드(ASND)와 전속계약을 맺고 프로미스나인으로 활동을 이어 갔습니다."
+  },
+  {
+    "id": "fromis9_q48",
+    "category": "활동",
+    "text": "프로미스나인과 플레디스의 전속계약이 끝난 날은?",
+    "options": [
+      "2024년 12월 31일",
+      "2024년 7월 31일",
+      "2025년 1월 26일",
+      "2023년 12월 31일"
+    ],
+    "answer": "2024년 12월 31일",
+    "explanation": "플레디스는 그룹의 전속계약이 2024년 12월 31일 종료된다고 밝혔습니다."
+  },
+  {
+    "id": "fromis9_q49",
+    "category": "노래",
+    "text": "2025년 여섯 번째 미니앨범 'From Our 20's'의 타이틀곡은?",
+    "options": [
+      "LIKE YOU BETTER",
+      "REBELUTIONAL",
+      "MERRY GO ROUND",
+      "STRAWBERRY MIMOSA"
+    ],
+    "answer": "LIKE YOU BETTER",
+    "explanation": "2025년 6월 25일 발매, 타이틀곡 'LIKE YOU BETTER'로 뮤직뱅크 1위를 했습니다."
+  },
+  {
+    "id": "fromis9_q50",
+    "category": "노래",
+    "text": "2025년 12월 프로미스나인이 리메이크한 '하얀 그리움'의 원곡 가수는?",
+    "options": [
+      "김민종",
+      "김건모",
+      "신승훈",
+      "조성모"
+    ],
+    "answer": "김민종",
+    "explanation": "김민종이 2001년 발표한 '하얀 그리움'을 리메이크했고, 김민종이 뮤직비디오에 카메오로 나왔습니다."
+  },
+  {
+    "id": "fromis9_q51",
+    "category": "노래",
+    "text": "2026년 7월 발매한 정규 2집 'Glow ME'의 타이틀곡은?",
+    "options": [
+      "Vitamin ME",
+      "Pocket Treat",
+      "Blue Heart",
+      "Wonderland"
+    ],
+    "answer": "Vitamin ME",
+    "explanation": "정규 2집 'Glow ME'(2026.7.21)의 타이틀곡은 'Vitamin ME'로, 음악방송 3관왕을 했습니다."
+  },
+  {
+    "id": "fromis9_q52",
+    "category": "활동",
+    "text": "2022년 열린 프로미스나인의 첫 단독 콘서트 이름은?",
+    "options": [
+      "LOVE FROM.",
+      "FROM NOW.",
+      "NOW TOMORROW",
+      "FROMIS DAY"
+    ],
+    "answer": "LOVE FROM.",
+    "explanation": "2022년 9~10월 KBS 아레나에서 첫 단독 콘서트 'LOVE FROM.'을 열었습니다."
+  },
+  {
+    "id": "fromis9_q53",
+    "category": "활동",
+    "text": "2024년 1월 단독 콘서트 'FROM NOW.'가 열린 장소는?",
+    "options": [
+      "장충체육관",
+      "KBS 아레나",
+      "올림픽홀",
+      "고척스카이돔"
+    ],
+    "answer": "장충체육관",
+    "explanation": "2024년 1월 27~28일 장충체육관에서 열린 두 번째 단독 콘서트로, 전석 매진되었습니다."
+  },
+  {
+    "id": "fromis9_q54",
+    "category": "활동",
+    "text": "2025년 시작한 프로미스나인의 첫 월드 투어 이름은?",
+    "options": [
+      "NOW TOMORROW",
+      "LOVE FROM.",
+      "FROM NOW.",
+      "Glow ME"
+    ],
+    "answer": "NOW TOMORROW",
+    "explanation": "2025년 8월 서울 장충체육관을 시작으로 미국·일본 등을 도는 첫 월드 투어 'NOW TOMORROW'를 열었습니다."
+  },
+  {
+    "id": "fromis9_q56",
+    "category": "활동",
+    "text": "군인들에게 특히 인기가 많아 프로미스나인이 얻은 별명은?",
+    "options": [
+      "군통령",
+      "걸크러시 여왕",
+      "음원 깡패",
+      "국민 여동생"
+    ],
+    "answer": "군통령",
+    "explanation": "군 장병들 사이 인기로 '군통령'이라는 별명을 얻었습니다."
+  },
+  {
+    "id": "fromis9_q57",
+    "category": "수상",
+    "text": "2018 Asia Artist Awards(AAA)에서 프로미스나인이 받은 상은?",
+    "options": [
+      "라이징상",
+      "대상",
+      "베스트 퍼포먼스상",
+      "인기상"
+    ],
+    "answer": "라이징상",
+    "explanation": "2018 AAA에서 라이징상(Rising Award)을 받았습니다."
+  },
+  {
+    "id": "fromis9_q58",
+    "category": "앨범",
+    "text": "두 번째 미니앨범 'To. Day'에 실린 곡이 아닌 것은?",
+    "options": [
+      "물들어",
+      "CLOVER",
+      "22세기 소녀",
+      "FIRST LOVE"
+    ],
+    "answer": "물들어",
+    "explanation": "'물들어'는 스페셜 싱글 'From.9' 수록곡입니다. CLOVER·22세기 소녀·FIRST LOVE는 'To. Day' 수록곡입니다."
+  },
+  {
+    "id": "fromis9_q59",
+    "category": "앨범",
+    "text": "'LOVE RUMPUMPUM'이 실린 앨범은?",
+    "options": [
+      "FUN FACTORY",
+      "9 Way Ticket",
+      "From.9",
+      "To. Heart"
+    ],
+    "answer": "FUN FACTORY",
+    "explanation": "'FUN FACTORY'에는 FUN!, LOVE RUMPUMPUM, FLY HIGH가 실렸습니다."
+  },
+  {
+    "id": "fromis9_q60",
+    "category": "앨범",
+    "text": "'Airplane Mode'와 'Promise'가 실린 싱글 앨범은?",
+    "options": [
+      "9 Way Ticket",
+      "FUN FACTORY",
+      "Supersonic",
+      "Talk & Talk"
+    ],
+    "answer": "9 Way Ticket",
+    "explanation": "'9 Way Ticket'에는 Airplane Mode, WE GO, Promise가 실렸습니다."
+  },
+  {
+    "id": "fromis9_q61",
+    "category": "앨범",
+    "text": "'Beat the Heat'와 'Take A Chance'가 실린 앨범은?",
+    "options": [
+      "Supersonic",
+      "Unlock My World",
+      "From Our 20's",
+      "From Our Memento Box"
+    ],
+    "answer": "Supersonic",
+    "explanation": "2024년 싱글 앨범 'Supersonic' 수록곡입니다."
+  },
+  {
+    "id": "fromis9_q62",
+    "category": "활동",
+    "text": "프로미스나인이 부른 드라마 '크레이지 러브' OST는?",
+    "options": [
+      "Stay Alive",
+      "Love Me Back",
+      "Star",
+      "Stay This Way"
+    ],
+    "answer": "Stay Alive",
+    "explanation": "2022년 '크레이지 러브' OST Part.2로 'Stay Alive'를 불렀습니다."
+  },
+  {
+    "id": "fromis9_q65",
+    "category": "기록",
+    "text": "'하얀 그리움'으로 처음 1위를 한 음악방송은?",
+    "options": [
+      "뮤직뱅크",
+      "엠카운트다운",
+      "인기가요",
+      "더 쇼"
+    ],
+    "answer": "뮤직뱅크",
+    "explanation": "2025년 12월 26일 KBS2 '뮤직뱅크'에서 1위를 했고, 2026년 1월 '음악중심'에서도 1위를 했습니다."
+  },
+  {
+    "id": "fromis9_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Stay This Way",
+      "DM",
+      "Talk & Talk",
+      "WE GO"
+    ],
+    "answer": "Stay This Way",
+    "audio": "audio/fromis9_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "fromis9_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Supersonic",
+      "#menow",
+      "LIKE YOU BETTER",
+      "Feel Good (SECRET CODE)"
+    ],
+    "answer": "Supersonic",
+    "audio": "audio/fromis9_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "fromis9_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "DM",
+      "LOVE BOMB",
+      "Talk & Talk",
+      "FUN!"
+    ],
+    "answer": "DM",
+    "image": "images/fromis9_mv1.jpg"
+  }
+]

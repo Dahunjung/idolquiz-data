@@ -1,0 +1,812 @@
+[
+  {
+    "id": "newjeans_q01",
+    "category": "데뷔",
+    "text": "뉴진스가 'Attention' 뮤직비디오를 기습 공개하며 데뷔한 날짜는?",
+    "options": [
+      "2022년 7월 22일",
+      "2022년 6월 22일",
+      "2022년 5월 2일",
+      "2022년 9월 1일"
+    ],
+    "answer": "2022년 7월 22일",
+    "explanation": "2022년 7월 22일 멤버 공개 없이 'Attention' 뮤직비디오를 기습 공개하며 데뷔했다."
+  },
+  {
+    "id": "newjeans_q02",
+    "category": "데뷔",
+    "text": "뉴진스가 가장 먼저 공개한 데뷔곡은?",
+    "options": [
+      "Attention",
+      "Hype Boy",
+      "Cookie",
+      "Hurt"
+    ],
+    "answer": "Attention",
+    "explanation": "7월 22일 'Attention', 다음 날 'Hype Boy' 뮤직비디오가 공개되었다."
+  },
+  {
+    "id": "newjeans_q03",
+    "category": "앨범",
+    "text": "2022년 8월 1일 발매된 뉴진스의 데뷔 EP 이름은?",
+    "options": [
+      "New Jeans",
+      "Get Up",
+      "OMG",
+      "Bunnies"
+    ],
+    "answer": "New Jeans",
+    "explanation": "데뷔 EP는 그룹 이름과 같은 'New Jeans'다."
+  },
+  {
+    "id": "newjeans_q04",
+    "category": "앨범",
+    "text": "데뷔 EP 'New Jeans'에 실린 곡은 모두 몇 곡일까요?",
+    "options": [
+      "3곡",
+      "4곡",
+      "5곡",
+      "6곡"
+    ],
+    "answer": "4곡",
+    "explanation": "Attention, Hype Boy, Cookie, Hurt 네 곡이 실렸다."
+  },
+  {
+    "id": "newjeans_q05",
+    "category": "앨범",
+    "text": "다음 중 데뷔 EP 'New Jeans'에 실리지 않은 곡은?",
+    "options": [
+      "Ditto",
+      "Hurt",
+      "Cookie",
+      "Hype Boy"
+    ],
+    "answer": "Ditto",
+    "explanation": "'Ditto'는 2022년 12월 선공개되어 싱글 음반 'OMG'에 실렸다."
+  },
+  {
+    "id": "newjeans_q06",
+    "category": "데뷔",
+    "text": "뉴진스가 데뷔할 때 소속된 하이브 산하 레이블은?",
+    "options": [
+      "어도어",
+      "쏘스뮤직",
+      "빌리프랩",
+      "플레디스"
+    ],
+    "answer": "어도어",
+    "explanation": "뉴진스는 하이브 산하 레이블 어도어(ADOR)에서 데뷔했다."
+  },
+  {
+    "id": "newjeans_q07",
+    "category": "멤버",
+    "text": "뉴진스의 데뷔 당시 멤버 수는?",
+    "options": [
+      "4명",
+      "5명",
+      "6명",
+      "7명"
+    ],
+    "answer": "5명",
+    "explanation": "데뷔 당시 민지·하니·다니엘·해린·혜인 5명이었다."
+  },
+  {
+    "id": "newjeans_q08",
+    "category": "멤버",
+    "text": "데뷔 당시 뉴진스의 맏언니(가장 나이가 많은 멤버)는?",
+    "options": [
+      "민지",
+      "하니",
+      "다니엘",
+      "해린"
+    ],
+    "answer": "민지",
+    "explanation": "민지는 2004년 5월 7일생으로 가장 나이가 많다 (하니 2004년 10월, 다니엘 2005년)."
+  },
+  {
+    "id": "newjeans_q09",
+    "category": "멤버",
+    "text": "2008년생으로 데뷔 당시 뉴진스의 막내였던 멤버는?",
+    "options": [
+      "혜인",
+      "해린",
+      "다니엘",
+      "하니"
+    ],
+    "answer": "혜인",
+    "explanation": "혜인은 2008년 4월 21일생으로 막내다."
+  },
+  {
+    "id": "newjeans_q10",
+    "category": "멤버",
+    "text": "민지가 태어난 도시는?",
+    "options": [
+      "춘천",
+      "강릉",
+      "원주",
+      "속초"
+    ],
+    "answer": "춘천",
+    "explanation": "민지(김민지)는 강원도 춘천시에서 태어났다."
+  },
+  {
+    "id": "newjeans_q11",
+    "category": "멤버",
+    "text": "하니가 태어난 도시는?",
+    "options": [
+      "멜버른",
+      "시드니",
+      "브리즈번",
+      "호찌민"
+    ],
+    "answer": "멜버른",
+    "explanation": "하니는 오스트레일리아 빅토리아주 멜버른에서 태어난 베트남계 호주인이다."
+  },
+  {
+    "id": "newjeans_q12",
+    "category": "멤버",
+    "text": "하니는 어느 나라 출신 부모를 둔 호주인일까요?",
+    "options": [
+      "베트남",
+      "태국",
+      "필리핀",
+      "인도네시아"
+    ],
+    "answer": "베트남",
+    "explanation": "하니는 베트남계 오스트레일리아인으로, 베트남식 이름은 팜응옥헌이다."
+  },
+  {
+    "id": "newjeans_q13",
+    "category": "멤버",
+    "text": "다니엘이 태어난 곳은?",
+    "options": [
+      "호주 뉴캐슬",
+      "호주 시드니",
+      "호주 멜버른",
+      "뉴질랜드 오클랜드"
+    ],
+    "answer": "호주 뉴캐슬",
+    "explanation": "다니엘은 오스트레일리아 뉴사우스웨일스주 뉴캐슬에서 태어났다."
+  },
+  {
+    "id": "newjeans_q14",
+    "category": "멤버",
+    "text": "혜인이 2017년 'U.Jeong'이라는 이름으로 활동한 어린이 걸그룹은?",
+    "options": [
+      "유쏘걸",
+      "위키미키",
+      "우주소녀",
+      "프로미스나인"
+    ],
+    "answer": "유쏘걸",
+    "explanation": "혜인은 2017년 11월 어린이 그룹 유쏘걸(U.SSO Girl)에 합류해 2018년까지 활동했다."
+  },
+  {
+    "id": "newjeans_q15",
+    "category": "멤버",
+    "text": "해린이 소속사에 들어오게 된 방법은?",
+    "options": [
+      "길거리 캐스팅",
+      "글로벌 오디션",
+      "오디션 프로그램",
+      "연습생 이적"
+    ],
+    "answer": "길거리 캐스팅",
+    "explanation": "해린은 2019년 말 길거리 캐스팅으로 발탁되어 2020년 초 회사에 들어왔다."
+  },
+  {
+    "id": "newjeans_q16",
+    "category": "멤버",
+    "text": "데뷔 전 BTS 'Permission to Dance' 뮤직비디오에 출연한 두 멤버는?",
+    "options": [
+      "민지·하니",
+      "해린·혜인",
+      "다니엘·혜인",
+      "민지·해린"
+    ],
+    "answer": "민지·하니",
+    "explanation": "민지와 하니는 2021년 BTS 'Permission to Dance' 뮤직비디오에 출연했다."
+  },
+  {
+    "id": "newjeans_q17",
+    "category": "멤버",
+    "text": "2023년 디즈니 실사 영화 '인어공주' 한국어 더빙판에서 에리얼 목소리를 맡은 멤버는?",
+    "options": [
+      "다니엘",
+      "하니",
+      "민지",
+      "해린"
+    ],
+    "answer": "다니엘",
+    "explanation": "다니엘이 한국어 더빙판 에리얼을 맡아 'Part of Your World' 한국어 버전도 불렀다."
+  },
+  {
+    "id": "newjeans_q18",
+    "category": "멤버",
+    "text": "'Hype Boy' 작사에 참여한 멤버는?",
+    "options": [
+      "하니",
+      "민지",
+      "다니엘",
+      "혜인"
+    ],
+    "answer": "하니",
+    "explanation": "'Hype Boy' 작사에는 Gigi, Ylva Dimberg와 함께 하니가 이름을 올렸다."
+  },
+  {
+    "id": "newjeans_q19",
+    "category": "멤버",
+    "text": "데뷔곡 'Attention' 작사에 참여한 멤버는?",
+    "options": [
+      "다니엘",
+      "하니",
+      "해린",
+      "민지"
+    ],
+    "answer": "다니엘",
+    "explanation": "'Attention' 작사에는 Gigi, Duckbay와 함께 다니엘이 참여했다."
+  },
+  {
+    "id": "newjeans_q20",
+    "category": "멤버",
+    "text": "2023년 4월 디올(Dior) 앰배서더로 발탁된 멤버는?",
+    "options": [
+      "해린",
+      "민지",
+      "하니",
+      "혜인"
+    ],
+    "answer": "해린",
+    "explanation": "해린은 2023년 4월 디올의 주얼리·패션·뷰티 앰배서더가 되었다."
+  },
+  {
+    "id": "newjeans_q21",
+    "category": "멤버",
+    "text": "샤넬(Chanel)의 앰배서더로 활동한 멤버는?",
+    "options": [
+      "민지",
+      "하니",
+      "해린",
+      "다니엘"
+    ],
+    "answer": "민지",
+    "explanation": "민지는 샤넬 코리아 앰배서더를 거쳐 하우스 앰배서더가 되었다."
+  },
+  {
+    "id": "newjeans_q22",
+    "category": "멤버",
+    "text": "데뷔 당시 뉴진스의 공식 리더는?",
+    "options": [
+      "공식 리더 없음",
+      "민지",
+      "하니",
+      "다니엘"
+    ],
+    "answer": "공식 리더 없음",
+    "explanation": "뉴진스는 공식 리더와 정해진 포지션 없이 데뷔했다."
+  },
+  {
+    "id": "newjeans_q23",
+    "category": "팬덤",
+    "text": "뉴진스 공식 팬덤 이름은?",
+    "options": [
+      "버니즈",
+      "토끼즈",
+      "진즈",
+      "뉴비즈"
+    ],
+    "answer": "버니즈",
+    "explanation": "공식 팬덤명은 '버니즈(Bunnies)'다."
+  },
+  {
+    "id": "newjeans_q24",
+    "category": "팬덤",
+    "text": "팬덤명 '버니즈'와 공식 응원봉이 공개된 시점은?",
+    "options": [
+      "데뷔 50일",
+      "데뷔 100일",
+      "데뷔 200일",
+      "데뷔 1주년"
+    ],
+    "answer": "데뷔 100일",
+    "explanation": "2022년 10월 29일 데뷔 100일을 맞아 팬덤명과 응원봉을 공개했다."
+  },
+  {
+    "id": "newjeans_q25",
+    "category": "팬덤",
+    "text": "'Ditto' 뮤직비디오 속 여섯 번째 인물의 이름은? (팬덤명 '버니즈'에서 따옴)",
+    "options": [
+      "반희수",
+      "반하니",
+      "박희수",
+      "반수희"
+    ],
+    "answer": "반희수",
+    "explanation": "팬덤명이 '버니즈'로 정해진 뒤 이 인물에게 '반희수'라는 이름이 붙었다."
+  },
+  {
+    "id": "newjeans_q26",
+    "category": "노래",
+    "text": "'Ditto' 뮤직비디오에서 고등학생 멤버들이 일상을 찍는 기기는?",
+    "options": [
+      "캠코더",
+      "폴라로이드 카메라",
+      "스마트폰",
+      "필름 카메라"
+    ],
+    "answer": "캠코더",
+    "explanation": "'Ditto' 뮤직비디오는 캠코더로 일상을 찍는 고등학생들의 모습을 담았다."
+  },
+  {
+    "id": "newjeans_q27",
+    "category": "앨범",
+    "text": "선공개곡 'Ditto'가 수록된 뉴진스의 첫 싱글 음반은?",
+    "options": [
+      "OMG",
+      "Get Up",
+      "How Sweet",
+      "New Jeans"
+    ],
+    "answer": "OMG",
+    "explanation": "'Ditto'(2022.12.19)와 'OMG'(2023.1.2)가 싱글 음반 'OMG'에 실렸다."
+  },
+  {
+    "id": "newjeans_q28",
+    "category": "앨범",
+    "text": "싱글 음반 'OMG'가 발매된 날짜는?",
+    "options": [
+      "2023년 1월 2일",
+      "2022년 12월 19일",
+      "2023년 3월 1일",
+      "2022년 11월 11일"
+    ],
+    "answer": "2023년 1월 2일",
+    "explanation": "타이틀곡 'OMG'는 2023년 1월 2일 발매되었다. 12월 19일은 'Ditto' 선공개일."
+  },
+  {
+    "id": "newjeans_q30",
+    "category": "기록",
+    "text": "뉴진스 곡 중 처음으로 미국 빌보드 핫 100에 진입한 곡은?",
+    "options": [
+      "Ditto",
+      "OMG",
+      "Hype Boy",
+      "Attention"
+    ],
+    "answer": "Ditto",
+    "explanation": "'Ditto'가 핫 100에 96위로 처음 진입해 82위까지 올랐다."
+  },
+  {
+    "id": "newjeans_q31",
+    "category": "노래",
+    "text": "'OMG' 뮤직비디오의 주된 배경은?",
+    "options": [
+      "정신병원",
+      "고등학교",
+      "수영장",
+      "놀이공원"
+    ],
+    "answer": "정신병원",
+    "explanation": "멤버들이 정신병원 환자로 나오며, 박찬욱 감독의 '사이보그지만 괜찮아'를 오마주했다."
+  },
+  {
+    "id": "newjeans_q32",
+    "category": "노래",
+    "text": "'OMG' 뮤직비디오에서 하니가 자신을 소개하는 이름은?",
+    "options": [
+      "시리",
+      "빅스비",
+      "알렉사",
+      "지니"
+    ],
+    "answer": "시리",
+    "explanation": "하니는 자신을 시리(Siri)라고 소개한다."
+  },
+  {
+    "id": "newjeans_q33",
+    "category": "기록",
+    "text": "뉴진스가 처음 음악방송 1위를 차지한 프로그램은?",
+    "options": [
+      "엠카운트다운",
+      "쇼챔피언",
+      "뮤직뱅크",
+      "인기가요"
+    ],
+    "answer": "엠카운트다운",
+    "explanation": "2022년 8월 18일 엠넷 '엠카운트다운'에서 'Attention'으로 첫 1위를 했다."
+  },
+  {
+    "id": "newjeans_q34",
+    "category": "앨범",
+    "text": "2023년 7월 21일(데뷔 1주년 하루 전) 발매된 뉴진스의 두 번째 EP는?",
+    "options": [
+      "Get Up",
+      "How Sweet",
+      "OMG",
+      "NJWMX"
+    ],
+    "answer": "Get Up",
+    "explanation": "두 번째 EP 'Get Up'은 데뷔 1주년 하루 전인 2023년 7월 21일 나왔다."
+  },
+  {
+    "id": "newjeans_q35",
+    "category": "기록",
+    "text": "EP 'Get Up'은 미국 빌보드 200에서 몇 위로 데뷔했을까요?",
+    "options": [
+      "1위",
+      "2위",
+      "5위",
+      "10위"
+    ],
+    "answer": "1위",
+    "explanation": "'Get Up'은 빌보드 200 1위로 데뷔해 뉴진스의 첫 1위 앨범이 되었다."
+  },
+  {
+    "id": "newjeans_q36",
+    "category": "기록",
+    "text": "'Get Up'보다 먼저 빌보드 200 1위를 한 케이팝 걸그룹은?",
+    "options": [
+      "블랙핑크",
+      "트와이스",
+      "에스파",
+      "르세라핌"
+    ],
+    "answer": "블랙핑크",
+    "explanation": "뉴진스는 블랙핑크에 이어 빌보드 200 정상에 오른 두 번째 케이팝 걸그룹이 되었다."
+  },
+  {
+    "id": "newjeans_q37",
+    "category": "노래",
+    "text": "EP 'Get Up' 발매 전인 2023년 7월 7일 선공개된 곡은?",
+    "options": [
+      "Super Shy",
+      "ETA",
+      "Cool With You",
+      "ASAP"
+    ],
+    "answer": "Super Shy",
+    "explanation": "'Super Shy'가 수록곡 'New Jeans'와 함께 7월 7일 선공개되었다."
+  },
+  {
+    "id": "newjeans_q41",
+    "category": "노래",
+    "text": "'ETA' 뮤직비디오를 촬영한 장비는?",
+    "options": [
+      "아이폰 14 Pro",
+      "캠코더",
+      "필름 카메라",
+      "갤럭시 S23"
+    ],
+    "answer": "아이폰 14 Pro",
+    "explanation": "'ETA' 뮤직비디오는 애플과 협업해 아이폰 14 Pro로 촬영했다."
+  },
+  {
+    "id": "newjeans_q42",
+    "category": "노래",
+    "text": "곡 'New Jeans' 뮤직비디오에서 협업한 애니메이션은?",
+    "options": [
+      "파워퍼프걸",
+      "스폰지밥",
+      "핑크퐁",
+      "짱구는 못말려"
+    ],
+    "answer": "파워퍼프걸",
+    "explanation": "방영 25주년을 맞은 '파워퍼프걸'과 협업한 애니메이션 뮤직비디오였다."
+  },
+  {
+    "id": "newjeans_q43",
+    "category": "앨범",
+    "text": "EP 'Get Up' 수록곡 중 길이가 1분도 안 되는 곡은?",
+    "options": [
+      "Get Up",
+      "ASAP",
+      "ETA",
+      "New Jeans"
+    ],
+    "answer": "Get Up",
+    "explanation": "타이틀과 같은 이름의 곡 'Get Up'은 36초 길이다."
+  },
+  {
+    "id": "newjeans_q45",
+    "category": "활동",
+    "text": "뉴진스가 2023년 8월 첫 미국 공연을 펼친 음악 축제는?",
+    "options": [
+      "롤라팔루자",
+      "코첼라",
+      "글래스턴베리",
+      "서머 소닉"
+    ],
+    "answer": "롤라팔루자",
+    "explanation": "2023년 8월 시카고 롤라팔루자가 첫 미국 공연이었다. 서머 소닉은 같은 달 일본 공연."
+  },
+  {
+    "id": "newjeans_q46",
+    "category": "활동",
+    "text": "뉴진스의 2023년 곡 'GODS'는 어떤 대회의 주제가일까요?",
+    "options": [
+      "리그 오브 레전드 월드 챔피언십",
+      "항저우 아시안게임",
+      "FIFA 여자 월드컵",
+      "파리 올림픽"
+    ],
+    "answer": "리그 오브 레전드 월드 챔피언십",
+    "explanation": "'GODS'는 라이엇 게임즈와 함께한 2023 LoL 월드 챔피언십 공식 주제가다."
+  },
+  {
+    "id": "newjeans_q47",
+    "category": "활동",
+    "text": "'GODS' 뮤직비디오는 어떤 프로게이머의 이야기를 담았을까요?",
+    "options": [
+      "데프트",
+      "페이커",
+      "쵸비",
+      "룰러"
+    ],
+    "answer": "데프트",
+    "explanation": "데프트(김혁규)가 롤을 처음 접한 시절부터 2022 월즈 우승까지의 여정을 그렸다."
+  },
+  {
+    "id": "newjeans_q48",
+    "category": "활동",
+    "text": "2023년 4월 공개된 코카콜라 협업곡은?",
+    "options": [
+      "Zero",
+      "ETA",
+      "Cookie",
+      "ASAP"
+    ],
+    "answer": "Zero",
+    "explanation": "코카콜라와 협업한 'Zero'가 2023년 4월 공개되었다."
+  },
+  {
+    "id": "newjeans_q49",
+    "category": "노래",
+    "text": "드라마 '마이 데몬' OST로 부른 뉴진스의 곡은?",
+    "options": [
+      "우리의 밤은 당신의 낮보다 아름답다",
+      "Beautiful Restriction",
+      "Zero",
+      "Hurt"
+    ],
+    "answer": "우리의 밤은 당신의 낮보다 아름답다",
+    "explanation": "2023년 11월 SBS '마이 데몬' OST로 발표했다."
+  },
+  {
+    "id": "newjeans_q50",
+    "category": "노래",
+    "text": "넷플릭스 시리즈 '너의 시간 속으로' OST로 부른 뉴진스의 곡은?",
+    "options": [
+      "Beautiful Restriction",
+      "우리의 밤은 당신의 낮보다 아름답다",
+      "Cool With You",
+      "Bubble Gum"
+    ],
+    "answer": "Beautiful Restriction",
+    "explanation": "2023년 9월 '너의 시간 속으로' OST 'Beautiful Restriction'을 발표했다."
+  },
+  {
+    "id": "newjeans_q51",
+    "category": "앨범",
+    "text": "2023년 12월 발매된 뉴진스의 첫 리믹스 앨범은?",
+    "options": [
+      "NJWMX",
+      "NJZ",
+      "Get Up Remix",
+      "Bunnies Mix"
+    ],
+    "answer": "NJWMX",
+    "explanation": "첫 리믹스 앨범 'NJWMX'가 2023년 12월 19일 나왔다."
+  },
+  {
+    "id": "newjeans_q52",
+    "category": "노래",
+    "text": "2024년 5월 24일 발매된 'How Sweet'와 함께 실린 곡은?",
+    "options": [
+      "Bubble Gum",
+      "Right Now",
+      "ETA",
+      "Cookie"
+    ],
+    "answer": "Bubble Gum",
+    "explanation": "더블 싱글 'How Sweet'에는 'How Sweet'와 'Bubble Gum'이 실렸다."
+  },
+  {
+    "id": "newjeans_q53",
+    "category": "노래",
+    "text": "어도어가 소개한 'How Sweet'의 장르는?",
+    "options": [
+      "마이애미 베이스",
+      "저지 클럽",
+      "뉴 잭 스윙",
+      "하우스"
+    ],
+    "answer": "마이애미 베이스",
+    "explanation": "어도어 보도자료에서 'How Sweet'를 마이애미 베이스 곡으로 소개했다."
+  },
+  {
+    "id": "newjeans_q54",
+    "category": "활동",
+    "text": "2024년 6월 21일 발매된 뉴진스의 일본 데뷔 싱글 타이틀곡은?",
+    "options": [
+      "Supernatural",
+      "Right Now",
+      "How Sweet",
+      "Bubble Gum"
+    ],
+    "answer": "Supernatural",
+    "explanation": "일본 데뷔 싱글 'Supernatural'(커플링 'Right Now')이 2024년 6월 21일 나왔다."
+  },
+  {
+    "id": "newjeans_q55",
+    "category": "노래",
+    "text": "'Supernatural' 작곡·작사에 참여한 미국 프로듀서는?",
+    "options": [
+      "퍼렐 윌리엄스",
+      "브루노 마스",
+      "맥스 마틴",
+      "마크 론슨"
+    ],
+    "answer": "퍼렐 윌리엄스",
+    "explanation": "250이 프로듀싱하고 퍼렐 윌리엄스가 공동 작곡·작사로 참여했다."
+  },
+  {
+    "id": "newjeans_q56",
+    "category": "활동",
+    "text": "일본 싱글 'Right Now' 애니메이션 뮤직비디오와 음반 아트워크를 함께 만든 일본 아티스트는?",
+    "options": [
+      "무라카미 다카시",
+      "쿠사마 야요이",
+      "나라 요시토모",
+      "미야자키 하야오"
+    ],
+    "answer": "무라카미 다카시",
+    "explanation": "무라카미 다카시가 'Right Now' 영상과 CD 아트워크 작업에 참여했다."
+  },
+  {
+    "id": "newjeans_q57",
+    "category": "활동",
+    "text": "2024년 6월 뉴진스가 첫 일본 팬미팅 'Bunnies Camp 2024'를 연 공연장은?",
+    "options": [
+      "도쿄돔",
+      "교세라돔 오사카",
+      "사이타마 슈퍼 아레나",
+      "닛폰 부도칸"
+    ],
+    "answer": "도쿄돔",
+    "explanation": "2024년 6월 26~27일 도쿄돔에서 팬미팅을 열었다."
+  },
+  {
+    "id": "newjeans_q58",
+    "category": "활동",
+    "text": "도쿄돔 팬미팅에서 하니가 솔로로 불러 화제가 된 마쓰다 세이코의 곡은?",
+    "options": [
+      "푸른 산호초",
+      "붉은 스위트피",
+      "여름의 문",
+      "바람이 일다"
+    ],
+    "answer": "푸른 산호초",
+    "explanation": "하니는 마쓰다 세이코의 '푸른 산호초(青い珊瑚礁)'를 불렀다."
+  },
+  {
+    "id": "newjeans_q60",
+    "category": "노래",
+    "text": "'Attention', 'Hype Boy', 'Ditto'를 프로듀싱한 프로듀서는?",
+    "options": [
+      "250",
+      "피독",
+      "텐조와 타스코",
+      "슬로우 래빗"
+    ],
+    "answer": "250",
+    "explanation": "프로듀서 250이 세 곡을 모두 프로듀싱했다."
+  },
+  {
+    "id": "newjeans_q61",
+    "category": "노래",
+    "text": "'Hype Boy' 멤버 중심 뮤직비디오는 몇 가지 버전으로 공개되었을까요?",
+    "options": [
+      "2가지",
+      "3가지",
+      "4가지",
+      "5가지"
+    ],
+    "answer": "4가지",
+    "explanation": "민지, 혜인, 하니, 해린·다니엘 버전으로 네 편이 공개되었다."
+  },
+  {
+    "id": "newjeans_q63",
+    "category": "수상",
+    "text": "2023 MAMA 어워즈에서 '올해의 노래'를 받은 뉴진스 곡은?",
+    "options": [
+      "Ditto",
+      "OMG",
+      "Super Shy",
+      "Hype Boy"
+    ],
+    "answer": "Ditto",
+    "explanation": "2023 MAMA에서 'Ditto'로 올해의 노래, 그룹으로 올해의 아티스트를 받았다."
+  },
+  {
+    "id": "newjeans_q66",
+    "category": "수상",
+    "text": "2024년 빌보드 위민 인 뮤직에서 뉴진스가 케이팝 아티스트 최초로 받은 상은?",
+    "options": [
+      "올해의 그룹",
+      "라이징 스타",
+      "올해의 여성",
+      "임팩트 어워드"
+    ],
+    "answer": "올해의 그룹",
+    "explanation": "2024년 3월 6일 시상식에서 케이팝 최초로 '올해의 그룹'을 받았다."
+  },
+  {
+    "id": "newjeans_q67",
+    "category": "수상",
+    "text": "2023년 'Ditto'가 우수작품상을 받은 일본 시상식은?",
+    "options": [
+      "일본 레코드 대상",
+      "일본 골드디스크 대상",
+      "MTV VMAJ",
+      "베스트 아티스트"
+    ],
+    "answer": "일본 레코드 대상",
+    "explanation": "'Ditto'는 2023년 일본 레코드 대상 우수작품상을 받았다."
+  },
+  {
+    "id": "newjeans_q68",
+    "category": "수상",
+    "text": "2023년 제20회 한국대중음악상에서 '최우수 케이팝 음반'을 받은 앨범은?",
+    "options": [
+      "New Jeans",
+      "OMG",
+      "Get Up",
+      "NJWMX"
+    ],
+    "answer": "New Jeans",
+    "explanation": "데뷔 EP 'New Jeans'가 제20회 한국대중음악상 최우수 케이팝 음반을 받았다."
+  },
+  {
+    "id": "newjeans_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Hype Boy",
+      "Attention",
+      "Cookie",
+      "Hurt"
+    ],
+    "answer": "Hype Boy",
+    "audio": "audio/newjeans_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "newjeans_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Super Shy",
+      "ETA",
+      "Cool With You",
+      "ASAP"
+    ],
+    "answer": "Super Shy",
+    "audio": "audio/newjeans_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "newjeans_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "Ditto",
+      "OMG",
+      "Hype Boy",
+      "Attention"
+    ],
+    "answer": "Ditto",
+    "image": "images/newjeans_mv1.jpg"
+  }
+]

@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "bigbang_q01",
+    "category": "데뷔",
+    "text": "빅뱅의 데뷔일로 알려진 날짜는?",
+    "options": [
+      "2006년 8월 19일",
+      "2006년 5월 20일",
+      "2007년 8월 16일",
+      "2005년 8월 19일"
+    ],
+    "answer": "2006년 8월 19일",
+    "explanation": "빅뱅은 2006년 8월 19일 서울 올림픽체조경기장에서 열린 YG 패밀리 10주년 콘서트에서 데뷔했습니다."
+  },
+  {
+    "id": "bigbang_q02",
+    "category": "데뷔",
+    "text": "빅뱅이 데뷔 무대를 가진 공연은?",
+    "options": [
+      "YG 패밀리 10주년 콘서트",
+      "MAMA 시상식",
+      "드림콘서트",
+      "SBS 가요대전"
+    ],
+    "answer": "YG 패밀리 10주년 콘서트",
+    "explanation": "2006년 8월 YG 패밀리 10주년 콘서트(올림픽체조경기장)가 빅뱅의 데뷔 무대였습니다."
+  },
+  {
+    "id": "bigbang_q03",
+    "category": "데뷔",
+    "text": "빅뱅 데뷔 당시 멤버 수는?",
+    "options": [
+      "5명",
+      "4명",
+      "6명",
+      "7명"
+    ],
+    "answer": "5명",
+    "explanation": "지드래곤, 태양, T.O.P, 대성, 승리 5명으로 데뷔했습니다."
+  },
+  {
+    "id": "bigbang_q04",
+    "category": "데뷔",
+    "text": "빅뱅 데뷔 당시 소속사는?",
+    "options": [
+      "YG엔터테인먼트",
+      "SM엔터테인먼트",
+      "JYP엔터테인먼트",
+      "DSP미디어"
+    ],
+    "answer": "YG엔터테인먼트",
+    "explanation": "빅뱅은 YG엔터테인먼트에서 데뷔했습니다."
+  },
+  {
+    "id": "bigbang_q05",
+    "category": "데뷔",
+    "text": "데뷔 전 빅뱅 멤버 선발 과정을 담아 2006년 방송된 다큐멘터리 제목은?",
+    "options": [
+      "리얼다큐 빅뱅",
+      "빅뱅 서바이벌 위너",
+      "YG 프로젝트 X",
+      "빅뱅 리얼리티 쇼"
+    ],
+    "answer": "리얼다큐 빅뱅",
+    "explanation": "《리얼다큐 빅뱅》은 2006년 7월부터 곰TV와 MTV 코리아에서 방송됐습니다."
+  },
+  {
+    "id": "bigbang_q07",
+    "category": "데뷔",
+    "text": "《리얼다큐 빅뱅》에서 탈락해 빅뱅으로 데뷔하지 못한 연습생은?",
+    "options": [
+      "장현승",
+      "이기광",
+      "양요섭",
+      "강승윤"
+    ],
+    "answer": "장현승",
+    "explanation": "장현승이 탈락하고 승리가 마지막 오디션을 거쳐 합류했습니다."
+  },
+  {
+    "id": "bigbang_q08",
+    "category": "데뷔",
+    "text": "빅뱅의 첫 정규 앨범 제목은?",
+    "options": [
+      "BIGBANG Vol.1 – Since 2007",
+      "Remember",
+      "MADE",
+      "Always"
+    ],
+    "answer": "BIGBANG Vol.1 – Since 2007",
+    "explanation": "2006년 발매된 첫 정규 앨범은 《BIGBANG Vol.1 – Since 2007》입니다."
+  },
+  {
+    "id": "bigbang_q09",
+    "category": "멤버",
+    "text": "빅뱅의 리더는?",
+    "options": [
+      "지드래곤",
+      "태양",
+      "T.O.P",
+      "대성"
+    ],
+    "answer": "지드래곤",
+    "explanation": "지드래곤이 빅뱅의 리더이자 래퍼입니다."
+  },
+  {
+    "id": "bigbang_q10",
+    "category": "멤버",
+    "text": "지드래곤의 본명은?",
+    "options": [
+      "권지용",
+      "동영배",
+      "최승현",
+      "강대성"
+    ],
+    "answer": "권지용",
+    "explanation": "지드래곤의 본명은 권지용입니다."
+  },
+  {
+    "id": "bigbang_q11",
+    "category": "멤버",
+    "text": "태양의 본명은?",
+    "options": [
+      "동영배",
+      "권지용",
+      "강대성",
+      "최승현"
+    ],
+    "answer": "동영배",
+    "explanation": "태양의 본명은 동영배입니다."
+  },
+  {
+    "id": "bigbang_q12",
+    "category": "멤버",
+    "text": "T.O.P의 본명은?",
+    "options": [
+      "최승현",
+      "이승현",
+      "권지용",
+      "동영배"
+    ],
+    "answer": "최승현",
+    "explanation": "T.O.P의 본명은 최승현입니다."
+  },
+  {
+    "id": "bigbang_q13",
+    "category": "멤버",
+    "text": "대성의 본명은?",
+    "options": [
+      "강대성",
+      "동대성",
+      "최대성",
+      "권대성"
+    ],
+    "answer": "강대성",
+    "explanation": "대성의 본명은 강대성입니다."
+  },
+  {
+    "id": "bigbang_q14",
+    "category": "멤버",
+    "text": "지드래곤의 생일은?",
+    "options": [
+      "8월 18일",
+      "5월 18일",
+      "4월 26일",
+      "11월 4일"
+    ],
+    "answer": "8월 18일",
+    "explanation": "지드래곤은 1988년 8월 18일생입니다."
+  },
+  {
+    "id": "bigbang_q15",
+    "category": "멤버",
+    "text": "태양의 생일은?",
+    "options": [
+      "5월 18일",
+      "8월 18일",
+      "4월 26일",
+      "11월 4일"
+    ],
+    "answer": "5월 18일",
+    "explanation": "태양은 1988년 5월 18일생입니다."
+  },
+  {
+    "id": "bigbang_q16",
+    "category": "멤버",
+    "text": "대성의 생일은?",
+    "options": [
+      "4월 26일",
+      "5월 18일",
+      "8월 18일",
+      "11월 4일"
+    ],
+    "answer": "4월 26일",
+    "explanation": "대성은 1989년 4월 26일생입니다."
+  },
+  {
+    "id": "bigbang_q17",
+    "category": "멤버",
+    "text": "데뷔 당시 멤버 중 가장 먼저(1987년) 태어난 멤버는?",
+    "options": [
+      "T.O.P",
+      "지드래곤",
+      "태양",
+      "대성"
+    ],
+    "answer": "T.O.P",
+    "explanation": "T.O.P는 1987년 11월 4일생으로, 1988년생인 지드래곤·태양보다 먼저 태어났습니다."
+  },
+  {
+    "id": "bigbang_q18",
+    "category": "멤버",
+    "text": "'지드래곤'이라는 이름의 유래로 알려진 것은?",
+    "options": [
+      "본명 '지용'의 '지'(G)와 '용'(Dragon)",
+      "좋아하는 영화 제목",
+      "별자리",
+      "데뷔 전 크루 이름"
+    ],
+    "answer": "본명 '지용'의 '지'(G)와 '용'(Dragon)",
+    "explanation": "'지'를 영어 G로, '용'을 Dragon으로 바꾼 이름입니다."
+  },
+  {
+    "id": "bigbang_q19",
+    "category": "멤버",
+    "text": "태양의 예명 '태양'은 무엇을 뜻할까요?",
+    "options": [
+      "해(Sun)",
+      "왕관",
+      "용",
+      "별"
+    ],
+    "answer": "해(Sun)",
+    "explanation": "태양은 '해(Sun)'라는 뜻이며, 일본에서는 SOL이라는 이름도 씁니다."
+  },
+  {
+    "id": "bigbang_q20",
+    "category": "멤버",
+    "text": "대성이 일본 활동에서 쓰는 이름은?",
+    "options": [
+      "D-Lite",
+      "SOL",
+      "Tempo",
+      "D-Day"
+    ],
+    "answer": "D-Lite",
+    "explanation": "대성은 일본에서 D-Lite라는 이름으로 활동했습니다."
+  },
+  {
+    "id": "bigbang_q21",
+    "category": "멤버",
+    "text": "T.O.P가 YG에 들어오기 전 언더그라운드 래퍼로 쓰던 이름은?",
+    "options": [
+      "Tempo",
+      "Tablo",
+      "Topper",
+      "Tiger"
+    ],
+    "answer": "Tempo",
+    "explanation": "T.O.P는 데뷔 전 Tempo라는 이름으로 언더그라운드 래퍼로 활동했습니다."
+  },
+  {
+    "id": "bigbang_q22",
+    "category": "멤버",
+    "text": "지드래곤이 여섯 살 때 활동한 어린이 그룹은?",
+    "options": [
+      "꼬마 룰라",
+      "꼬마 서태지",
+      "꼬마 지누션",
+      "꼬마 쿨"
+    ],
+    "answer": "꼬마 룰라",
+    "explanation": "지드래곤은 여섯 살에 꼬마 룰라로 활동했습니다."
+  },
+  {
+    "id": "bigbang_q23",
+    "category": "멤버",
+    "text": "지드래곤이 YG에 오기 전 연습생으로 약 5년간 있었던 소속사는?",
+    "options": [
+      "SM엔터테인먼트",
+      "JYP엔터테인먼트",
+      "DSP미디어",
+      "큐브엔터테인먼트"
+    ],
+    "answer": "SM엔터테인먼트",
+    "explanation": "지드래곤은 8살부터 13살까지 SM엔터테인먼트에서 연습생 생활을 했습니다."
+  },
+  {
+    "id": "bigbang_q24",
+    "category": "멤버",
+    "text": "태양이 초등학교 6학년 때 '꼬마 션'으로 출연한 뮤직비디오는 누구의 노래일까요?",
+    "options": [
+      "지누션",
+      "원타임",
+      "세븐",
+      "휘성"
+    ],
+    "answer": "지누션",
+    "explanation": "태양은 지누션의 'A-Yo' 뮤직비디오에 꼬마 션으로 출연했습니다."
+  },
+  {
+    "id": "bigbang_q25",
+    "category": "멤버",
+    "text": "대성이 노래 말고 빅뱅에서 맡는 악기로 알려진 것은?",
+    "options": [
+      "드럼",
+      "기타",
+      "피아노",
+      "베이스"
+    ],
+    "answer": "드럼",
+    "explanation": "대성은 보컬이자 드러머로 소개됩니다."
+  },
+  {
+    "id": "bigbang_q26",
+    "category": "노래",
+    "text": "빅뱅 첫 1위곡으로 알려진 '거짓말'이 실린 앨범은?",
+    "options": [
+      "Always",
+      "Hot Issue",
+      "Stand Up",
+      "Remember"
+    ],
+    "answer": "Always",
+    "explanation": "'거짓말'은 2007년 8월 발매된 EP 《Always》의 타이틀곡입니다."
+  },
+  {
+    "id": "bigbang_q27",
+    "category": "노래",
+    "text": "'거짓말'의 작곡을 맡은 멤버는?",
+    "options": [
+      "지드래곤",
+      "태양",
+      "T.O.P",
+      "대성"
+    ],
+    "answer": "지드래곤",
+    "explanation": "'거짓말'은 지드래곤이 작곡했습니다."
+  },
+  {
+    "id": "bigbang_q28",
+    "category": "노래",
+    "text": "2007년 EP 《Hot Issue》의 타이틀곡은?",
+    "options": [
+      "마지막 인사",
+      "거짓말",
+      "하루하루",
+      "붉은 노을"
+    ],
+    "answer": "마지막 인사",
+    "explanation": "《Hot Issue》(2007년 11월)의 타이틀곡은 '마지막 인사'입니다."
+  },
+  {
+    "id": "bigbang_q29",
+    "category": "노래",
+    "text": "2008년 EP 《Stand Up》의 타이틀곡은?",
+    "options": [
+      "하루하루",
+      "마지막 인사",
+      "붉은 노을",
+      "천국"
+    ],
+    "answer": "하루하루",
+    "explanation": "《Stand Up》(2008년 8월 8일)의 타이틀곡은 '하루하루'입니다."
+  },
+  {
+    "id": "bigbang_q30",
+    "category": "노래",
+    "text": "'하루하루'를 지드래곤과 함께 작곡한 일본 프로듀서는?",
+    "options": [
+      "DAISHI DANCE",
+      "나카타 야스타카",
+      "테디",
+      "쿠보타 토시노부"
+    ],
+    "answer": "DAISHI DANCE",
+    "explanation": "'하루하루'는 지드래곤과 DAISHI DANCE가 공동 작곡했습니다."
+  },
+  {
+    "id": "bigbang_q31",
+    "category": "노래",
+    "text": "'하루하루' 뮤직비디오에서 지드래곤의 여자친구 역으로 나온 배우는?",
+    "options": [
+      "박민영",
+      "한채영",
+      "김태희",
+      "신민아"
+    ],
+    "answer": "박민영",
+    "explanation": "'하루하루' 뮤직비디오에는 배우 박민영이 출연했습니다."
+  },
+  {
+    "id": "bigbang_q32",
+    "category": "노래",
+    "text": "2008년 정규 2집 《Remember》의 타이틀곡은?",
+    "options": [
+      "붉은 노을",
+      "하루하루",
+      "거짓말",
+      "Tonight"
+    ],
+    "answer": "붉은 노을",
+    "explanation": "《Remember》의 타이틀곡 '붉은 노을'은 이문세의 1988년 곡을 리메이크했습니다."
+  },
+  {
+    "id": "bigbang_q33",
+    "category": "노래",
+    "text": "빅뱅의 '붉은 노을'은 원래 누구의 노래를 리메이크한 곡일까요?",
+    "options": [
+      "이문세",
+      "조용필",
+      "신승훈",
+      "김건모"
+    ],
+    "answer": "이문세",
+    "explanation": "'붉은 노을'은 이문세의 1988년 곡을 리메이크했습니다."
+  },
+  {
+    "id": "bigbang_q34",
+    "category": "노래",
+    "text": "2012년 EP 《Alive》의 선공개곡은?",
+    "options": [
+      "BLUE",
+      "Fantastic Baby",
+      "Bad Boy",
+      "Monster"
+    ],
+    "answer": "BLUE",
+    "explanation": "'BLUE'가 2012년 2월 22일 먼저 공개됐습니다."
+  },
+  {
+    "id": "bigbang_q35",
+    "category": "노래",
+    "text": "2012년 리패키지 《Still Alive》에서 새로 공개된 타이틀곡은?",
+    "options": [
+      "Monster",
+      "Fantastic Baby",
+      "BLUE",
+      "Bad Boy"
+    ],
+    "answer": "Monster",
+    "explanation": "2012년 6월 3일 발매된 《Still Alive》의 리드 싱글은 'Monster'입니다."
+  },
+  {
+    "id": "bigbang_q36",
+    "category": "노래",
+    "text": "《Alive》 앨범 마지막 트랙 '날개'는 어느 멤버의 솔로곡일까요?",
+    "options": [
+      "대성",
+      "태양",
+      "승리",
+      "T.O.P"
+    ],
+    "answer": "대성",
+    "explanation": "'날개(Wings)'는 대성의 솔로곡입니다."
+  },
+  {
+    "id": "bigbang_q37",
+    "category": "노래",
+    "text": "2015년 프로젝트 싱글 《M》의 타이틀곡 두 곡은?",
+    "options": [
+      "Loser와 BAE BAE",
+      "뱅뱅뱅과 WE LIKE 2 PARTY",
+      "IF YOU와 맨정신",
+      "우리 사랑하지 말아요와 쩔어"
+    ],
+    "answer": "Loser와 BAE BAE",
+    "explanation": "2015년 5월 1일 발매된 《M》의 타이틀곡은 'Loser'와 'BAE BAE'입니다."
+  },
+  {
+    "id": "bigbang_q38",
+    "category": "노래",
+    "text": "'뱅뱅뱅 (BANG BANG BANG)'이 실린 2015년 프로젝트 싱글은?",
+    "options": [
+      "A",
+      "M",
+      "D",
+      "E"
+    ],
+    "answer": "A",
+    "explanation": "2015년 6월 1일 발매된 《A》에 '뱅뱅뱅'과 'WE LIKE 2 PARTY'가 실렸습니다."
+  },
+  {
+    "id": "bigbang_q39",
+    "category": "노래",
+    "text": "2015년 《E》에 실린 '쩔어'를 부른 유닛은?",
+    "options": [
+      "GD&TOP",
+      "GD X 태양",
+      "빅뱅 전원",
+      "태양 솔로"
+    ],
+    "answer": "GD&TOP",
+    "explanation": "'쩔어'는 GD&TOP의 5년 만의 신곡으로 소개됐습니다."
+  },
+  {
+    "id": "bigbang_q40",
+    "category": "노래",
+    "text": "정규 3집 《MADE》(2016년 12월)에서 새로 공개된 타이틀곡 두 곡은?",
+    "options": [
+      "에라 모르겠다와 Last Dance",
+      "Loser와 BAE BAE",
+      "IF YOU와 맨정신",
+      "꽃 길과 봄여름가을겨울"
+    ],
+    "answer": "에라 모르겠다와 Last Dance",
+    "explanation": "《MADE》 정규 앨범과 함께 '에라 모르겠다(FXXK IT)'와 'Last Dance'가 공개됐습니다."
+  },
+  {
+    "id": "bigbang_q41",
+    "category": "노래",
+    "text": "2018년 3월 13일, 멤버들의 입대를 앞두고 발표한 싱글은?",
+    "options": [
+      "꽃 길",
+      "Last Dance",
+      "Still Life",
+      "IF YOU"
+    ],
+    "answer": "꽃 길",
+    "explanation": "'꽃 길(Flower Road)'은 2018년 3월 13일 발매됐습니다."
+  },
+  {
+    "id": "bigbang_q42",
+    "category": "노래",
+    "text": "2022년 4월 5일 4년 만에 발표한 싱글 '봄여름가을겨울'의 영어 제목은?",
+    "options": [
+      "Still Life",
+      "Flower Road",
+      "Last Dance",
+      "Seasons"
+    ],
+    "answer": "Still Life",
+    "explanation": "'봄여름가을겨울 (Still Life)'은 2022년 4월 5일 발매됐습니다."
+  },
+  {
+    "id": "bigbang_q43",
+    "category": "앨범",
+    "text": "빅뱅 정규 3집 《MADE》의 발매일은?",
+    "options": [
+      "2016년 12월 13일",
+      "2015년 8월 5일",
+      "2017년 12월 13일",
+      "2016년 8월 19일"
+    ],
+    "answer": "2016년 12월 13일",
+    "explanation": "《MADE》는 2016년 12월 13일 발매됐습니다."
+  },
+  {
+    "id": "bigbang_q44",
+    "category": "앨범",
+    "text": "2015년 《MADE》 프로젝트에서 매달 한 장씩 낸 싱글 앨범은 모두 몇 장일까요?",
+    "options": [
+      "4장",
+      "3장",
+      "5장",
+      "6장"
+    ],
+    "answer": "4장",
+    "explanation": "《M》《A》《D》《E》 4장을 5월부터 8월까지 매달 발매했습니다."
+  },
+  {
+    "id": "bigbang_q45",
+    "category": "앨범",
+    "text": "2011년 2월 24일 발매된 미니앨범과 타이틀곡의 이름은?",
+    "options": [
+      "Tonight",
+      "Alive",
+      "Remember",
+      "Always"
+    ],
+    "answer": "Tonight",
+    "explanation": "EP 《Tonight》의 타이틀곡도 'Tonight'입니다."
+  },
+  {
+    "id": "bigbang_q46",
+    "category": "앨범",
+    "text": "2011년 12월 일본에서 발매된 빅뱅의 베스트 앨범 제목은?",
+    "options": [
+      "The Best of Big Bang",
+      "Number 1",
+      "Big Bang 2",
+      "For the World"
+    ],
+    "answer": "The Best of Big Bang",
+    "explanation": "《The Best of Big Bang》은 2011년 12월 14일 발매됐습니다."
+  },
+  {
+    "id": "bigbang_q47",
+    "category": "기록",
+    "text": "《Alive》가 미국 빌보드 200에서 세운 기록은?",
+    "options": [
+      "한국어 앨범 최초 진입",
+      "1위 데뷔",
+      "10위권 진입",
+      "가장 긴 차트 진입"
+    ],
+    "answer": "한국어 앨범 최초 진입",
+    "explanation": "《Alive》는 한국어 앨범으로는 처음 빌보드 200에 진입했습니다(150위)."
+  },
+  {
+    "id": "bigbang_q48",
+    "category": "기록",
+    "text": "'Fantastic Baby' 뮤직비디오가 세운 기록은?",
+    "options": [
+      "K팝 그룹 최초 유튜브 3억 뷰",
+      "K팝 최초 유튜브 10억 뷰",
+      "최초의 4K 뮤직비디오",
+      "가장 짧은 뮤직비디오"
+    ],
+    "answer": "K팝 그룹 최초 유튜브 3억 뷰",
+    "explanation": "'Fantastic Baby'는 K팝 그룹 뮤직비디오로는 처음 3억 뷰를 넘었습니다."
+  },
+  {
+    "id": "bigbang_q49",
+    "category": "기록",
+    "text": "2015년 《M》《A》《D》《E》가 가온 디지털 차트에서 세운 기록은?",
+    "options": [
+      "4개월 연속 월간 1위",
+      "4주 연속 주간 1위",
+      "1년 내내 1위",
+      "전곡 차트 진입 실패"
+    ],
+    "answer": "4개월 연속 월간 1위",
+    "explanation": "네 장이 모두 월간 차트 1위를 해 처음으로 4개월 연속 월간 1위를 차지했습니다."
+  },
+  {
+    "id": "bigbang_q50",
+    "category": "기록",
+    "text": "2012년 12월 빅뱅이 약 2만 4천 명을 모은 영국 공연장은?",
+    "options": [
+      "웸블리 아레나",
+      "O2 아레나",
+      "로열 앨버트 홀",
+      "하이드 파크"
+    ],
+    "answer": "웸블리 아레나",
+    "explanation": "당시 영국에서 열린 한국 가수 공연 중 가장 큰 규모였습니다."
+  },
+  {
+    "id": "bigbang_q53",
+    "category": "수상",
+    "text": "2011년 MTV 유럽 뮤직 어워드(EMA)에서 빅뱅이 받은 상은?",
+    "options": [
+      "Best Worldwide Act",
+      "Best New Act",
+      "Best Pop",
+      "Best Live Act"
+    ],
+    "answer": "Best Worldwide Act",
+    "explanation": "빅뱅은 2011 MTV EMA에서 한국 가수 최초로 Best Worldwide Act를 받았습니다."
+  },
+  {
+    "id": "bigbang_q54",
+    "category": "수상",
+    "text": "제30회 골든디스크 어워즈에서 올해의 노래상(음원 대상)을 받은 빅뱅의 곡은?",
+    "options": [
+      "Loser",
+      "뱅뱅뱅",
+      "BAE BAE",
+      "우리 사랑하지 말아요"
+    ],
+    "answer": "Loser",
+    "explanation": "'Loser'가 제30회 골든디스크 올해의 노래상을 받았습니다."
+  },
+  {
+    "id": "bigbang_q55",
+    "category": "수상",
+    "text": "2015 MAMA에서 올해의 노래상을 받은 빅뱅의 곡은?",
+    "options": [
+      "뱅뱅뱅",
+      "Loser",
+      "IF YOU",
+      "에라 모르겠다"
+    ],
+    "answer": "뱅뱅뱅",
+    "explanation": "'뱅뱅뱅 (BANG BANG BANG)'이 2015 MAMA 올해의 노래상을 받았습니다."
+  },
+  {
+    "id": "bigbang_q56",
+    "category": "활동",
+    "text": "2010년 결성된 지드래곤과 T.O.P의 유닛 이름은?",
+    "options": [
+      "GD&TOP",
+      "GD X 태양",
+      "TOP&GD",
+      "빅뱅 유닛 1"
+    ],
+    "answer": "GD&TOP",
+    "explanation": "GD&TOP은 2010년 12월 24일 앨범 《GD & TOP》을 냈습니다."
+  },
+  {
+    "id": "bigbang_q57",
+    "category": "활동",
+    "text": "GD&TOP의 'Oh Yeah'에 피처링한 가수는?",
+    "options": [
+      "박봄",
+      "씨엘",
+      "산다라박",
+      "이하이"
+    ],
+    "answer": "박봄",
+    "explanation": "'Oh Yeah'는 2NE1 박봄이 피처링했습니다."
+  },
+  {
+    "id": "bigbang_q58",
+    "category": "활동",
+    "text": "2014년 11월 지드래곤과 태양이 함께 발표한 곡은?",
+    "options": [
+      "GOOD BOY",
+      "High High",
+      "Knock Out",
+      "Zutter"
+    ],
+    "answer": "GOOD BOY",
+    "explanation": "GD X 태양의 'GOOD BOY'는 빌보드 월드 디지털 송 차트 1위로 데뷔했습니다."
+  },
+  {
+    "id": "bigbang_q59",
+    "category": "활동",
+    "text": "태양의 첫 미니앨범 《Hot》(2008)의 타이틀곡은?",
+    "options": [
+      "나만 바라봐",
+      "눈, 코, 입",
+      "Wedding Dress",
+      "Ringa Linga"
+    ],
+    "answer": "나만 바라봐",
+    "explanation": "태양의 솔로 데뷔 EP 《Hot》의 타이틀곡은 '나만 바라봐'입니다."
+  },
+  {
+    "id": "bigbang_q60",
+    "category": "활동",
+    "text": "지드래곤의 첫 솔로 정규 앨범(2009)의 제목은?",
+    "options": [
+      "Heartbreaker",
+      "Coup d'Etat",
+      "One of a Kind",
+      "Übermensch"
+    ],
+    "answer": "Heartbreaker",
+    "explanation": "지드래곤은 2009년 8월 18일 《Heartbreaker》로 솔로 데뷔했습니다."
+  },
+  {
+    "id": "bigbang_q61",
+    "category": "활동",
+    "text": "2014년 태양의 정규 2집 《RISE》의 타이틀곡은?",
+    "options": [
+      "눈, 코, 입",
+      "나만 바라봐",
+      "I Need a Girl",
+      "Darling"
+    ],
+    "answer": "눈, 코, 입",
+    "explanation": "'눈, 코, 입'은 MAMA·멜론뮤직어워드·골든디스크에서 올해의 노래상을 받았습니다."
+  },
+  {
+    "id": "bigbang_q62",
+    "category": "활동",
+    "text": "대성이 2008년 처음 발표한 트로트 솔로곡은?",
+    "options": [
+      "날 봐, 귀순",
+      "대박이야",
+      "한도초과",
+      "Falling Slowly"
+    ],
+    "answer": "날 봐, 귀순",
+    "explanation": "대성은 2008년 트로트 곡 '날 봐, 귀순'을 발표했습니다."
+  },
+  {
+    "id": "bigbang_q63",
+    "category": "활동",
+    "text": "대성이 2008~2010년 고정 출연한 SBS 예능은?",
+    "options": [
+      "패밀리가 떴다",
+      "1박 2일",
+      "무한도전",
+      "런닝맨"
+    ],
+    "answer": "패밀리가 떴다",
+    "explanation": "대성은 《패밀리가 떴다》(2008~2010)에 고정 출연했습니다."
+  },
+  {
+    "id": "bigbang_q64",
+    "category": "활동",
+    "text": "대성이 2008년 출연한 한국 뮤지컬은?",
+    "options": [
+      "캣츠",
+      "맘마미아",
+      "오페라의 유령",
+      "지킬 앤 하이드"
+    ],
+    "answer": "캣츠",
+    "explanation": "대성은 2008년 뮤지컬 《캣츠》에서 럼 텀 터거 역을 맡았습니다."
+  },
+  {
+    "id": "bigbang_q65",
+    "category": "활동",
+    "text": "T.O.P가 출연한 2010년 한국전쟁 영화는?",
+    "options": [
+      "포화 속으로",
+      "태극기 휘날리며",
+      "고지전",
+      "인천상륙작전"
+    ],
+    "answer": "포화 속으로",
+    "explanation": "T.O.P는 2010년 영화 《포화 속으로》에 출연했습니다."
+  },
+  {
+    "id": "bigbang_q66",
+    "category": "활동",
+    "text": "T.O.P가 2013년 발표한 솔로 싱글은?",
+    "options": [
+      "DOOM DADA",
+      "Turn It Up",
+      "Heartbreaker",
+      "Ringa Linga"
+    ],
+    "answer": "DOOM DADA",
+    "explanation": "'DOOM DADA'는 2013년 발표한 T.O.P의 솔로곡입니다. 'Turn It Up'은 2010년 곡입니다."
+  },
+  {
+    "id": "bigbang_q67",
+    "category": "활동",
+    "text": "지드래곤이 2016년 10월 스타일리스트와 함께 만든 패션 브랜드는?",
+    "options": [
+      "PEACEMINUSONE",
+      "AMBUSH",
+      "ADER ERROR",
+      "CHROME HEARTS"
+    ],
+    "answer": "PEACEMINUSONE",
+    "explanation": "지드래곤은 2016년 10월 브랜드 피스마이너스원을 시작했습니다."
+  },
+  {
+    "id": "bigbang_q68",
+    "category": "활동",
+    "text": "2016년 개봉한 빅뱅의 첫 영화(공연 다큐멘터리) 제목은?",
+    "options": [
+      "BIGBANG MADE",
+      "BIGBANG ALIVE",
+      "BIGBANG 10",
+      "BIGBANG FOREVER"
+    ],
+    "answer": "BIGBANG MADE",
+    "explanation": "영화 《BIGBANG MADE》는 MADE 월드투어 뒷이야기를 담았습니다."
+  },
+  {
+    "id": "bigbang_q69",
+    "category": "활동",
+    "text": "2015~2016년 빅뱅 월드투어 이름은?",
+    "options": [
+      "MADE WORLD TOUR",
+      "ALIVE GALAXY TOUR",
+      "XX : COSMOS",
+      "LAST DANCE TOUR"
+    ],
+    "answer": "MADE WORLD TOUR",
+    "explanation": "MADE 월드투어에는 약 150만 명이 모였습니다."
+  },
+  {
+    "id": "bigbang_q70",
+    "category": "활동",
+    "text": "2012~2013년 빅뱅의 첫 월드투어 이름은?",
+    "options": [
+      "ALIVE GALAXY TOUR",
+      "MADE WORLD TOUR",
+      "0.TO.10",
+      "Electric Love Tour"
+    ],
+    "answer": "ALIVE GALAXY TOUR",
+    "explanation": "ALIVE GALAXY TOUR는 13개국 이상 21개 도시에서 약 80만 명을 모았습니다."
+  },
+  {
+    "id": "bigbang_q71",
+    "category": "활동",
+    "text": "2016년 데뷔 10주년을 기념한 빅뱅 투어 이름은?",
+    "options": [
+      "0.TO.10",
+      "10th BANG",
+      "X TOUR",
+      "BIG SHOW 10"
+    ],
+    "answer": "0.TO.10",
+    "explanation": "0.TO.10은 2016년 7월부터 2017년 1월까지 열렸습니다."
+  },
+  {
+    "id": "bigbang_q72",
+    "category": "활동",
+    "text": "2018년 2월 27일 입대한 빅뱅 멤버는?",
+    "options": [
+      "지드래곤",
+      "T.O.P",
+      "태양",
+      "대성"
+    ],
+    "answer": "지드래곤",
+    "explanation": "지드래곤은 2018년 2월 27일 입대했습니다. 태양·대성은 3월, T.O.P는 2017년 2월이었습니다."
+  },
+  {
+    "id": "bigbang_q73",
+    "category": "활동",
+    "text": "2024년 11월 빅뱅 세 멤버가 7년 만에 함께 깜짝 무대를 선보인 곳은?",
+    "options": [
+      "2024 MAMA 오사카",
+      "2024 멜론뮤직어워드",
+      "코첼라 2024",
+      "YG 콘서트"
+    ],
+    "answer": "2024 MAMA 오사카",
+    "explanation": "2024년 11월 23일 MAMA 오사카 지드래곤 무대에 태양·대성이 함께했습니다."
+  },
+  {
+    "id": "bigbang_q74",
+    "category": "활동",
+    "text": "빅뱅이 2026년 4월 무대에 선 미국 음악 축제는?",
+    "options": [
+      "코첼라",
+      "롤라팔루자",
+      "글래스턴베리",
+      "울트라 뮤직 페스티벌"
+    ],
+    "answer": "코첼라",
+    "explanation": "빅뱅은 2026년 4월 지드래곤·태양·대성 3인으로 코첼라 무대에 섰습니다."
+  },
+  {
+    "id": "bigbang_q75",
+    "category": "활동",
+    "text": "빅뱅이 데뷔 20주년인 2026년 8월 19일 발표한 디지털 싱글은?",
+    "options": [
+      "BiiiG",
+      "기립 (GiiiRIP)",
+      "꽃 길",
+      "Still Life"
+    ],
+    "answer": "BiiiG",
+    "explanation": "'BiiiG'는 데뷔 20주년 기념일 오후 6시에 공개됐습니다."
+  },
+  {
+    "id": "bigbang_q76",
+    "category": "활동",
+    "text": "2026년 11월 20일 발표한 빅뱅 신곡 '기립 (GiiiRIP)'이 인터폴레이션한 곡은?",
+    "options": [
+      "Kelis - Milkshake",
+      "Missy Elliott - Get Ur Freak On",
+      "Usher - Yeah!",
+      "Pharrell - Happy"
+    ],
+    "answer": "Kelis - Milkshake",
+    "explanation": "'기립'은 Kelis의 'Milkshake' 일부 요소를 재해석했습니다."
+  },
+  {
+    "id": "bigbang_q77",
+    "category": "활동",
+    "text": "2026년 시작한 빅뱅 20주년 월드투어 이름은?",
+    "options": [
+      "XX : COSMOS",
+      "MADE",
+      "ALIVE GALAXY",
+      "0.TO.10"
+    ],
+    "answer": "XX : COSMOS",
+    "explanation": "《BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS>》는 2026년 8월 고양종합운동장에서 시작했습니다."
+  },
+  {
+    "id": "bigbang_q78",
+    "category": "팬덤",
+    "text": "빅뱅의 공식 팬덤 이름은?",
+    "options": [
+      "V.I.P",
+      "BLINK",
+      "ELF",
+      "Inner Circle"
+    ],
+    "answer": "V.I.P",
+    "explanation": "빅뱅 팬덤은 V.I.P입니다."
+  },
+  {
+    "id": "bigbang_q79",
+    "category": "팬덤",
+    "text": "빅뱅 공식 응원봉의 애칭은?",
+    "options": [
+      "뱅봉",
+      "빅봉",
+      "왕관봉",
+      "노랑봉"
+    ],
+    "answer": "뱅봉",
+    "explanation": "빅뱅 응원봉은 '뱅봉'이라 불리며 노란 불빛을 냅니다."
+  },
+  {
+    "id": "bigbang_q80",
+    "category": "팬덤",
+    "text": "뱅봉이 내는 불빛의 색은?",
+    "options": [
+      "노란색",
+      "분홍색",
+      "파란색",
+      "초록색"
+    ],
+    "answer": "노란색",
+    "explanation": "뱅봉의 노란 불빛이 공연장을 채우는 모습이 빅뱅 공연의 상징입니다."
+  },
+  {
+    "id": "bigbang_a01",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "Fantastic Baby",
+      "BLUE",
+      "Bad Boy",
+      "Monster"
+    ],
+    "answer": "Fantastic Baby",
+    "audio": "audio/bigbang_song1.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "bigbang_a02",
+    "category": "노래 맞히기",
+    "text": "이 노래의 제목은 무엇일까요?",
+    "options": [
+      "거짓말",
+      "마지막 인사",
+      "하루하루",
+      "붉은 노을"
+    ],
+    "answer": "거짓말",
+    "audio": "audio/bigbang_song2.mp3",
+    "audioStart": 0,
+    "audioSeconds": 5
+  },
+  {
+    "id": "bigbang_i01",
+    "category": "사진",
+    "text": "사진 속 장면은 어떤 노래의 뮤직비디오일까요?",
+    "options": [
+      "뱅뱅뱅 (BANG BANG BANG)",
+      "Loser",
+      "BAE BAE",
+      "IF YOU"
+    ],
+    "answer": "뱅뱅뱅 (BANG BANG BANG)",
+    "image": "images/bigbang_mv1.jpg"
+  }
+]
